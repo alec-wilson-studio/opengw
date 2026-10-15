@@ -1,0 +1,18 @@
+# Game data never enters git (see the project notes). Extracted data lives in
+# ~/.local/share/opengw/, outside the repo.
+data/*
+!data/opengw-core
+# data/opengw-core is a symlink to godot/opengw-core (packed into the game as res://opengw-core)
+scratch/
+extracted/
+refsrc/
+*.dat
+*.snapshot
+*.bin
+*.dds
+__pycache__/
+cache/
+*.f32
+*.ffna
+*.atex
+*.png
