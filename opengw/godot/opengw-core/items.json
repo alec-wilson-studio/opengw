@@ -1,0 +1,58 @@
+[
+  {
+    "id": "starter_bow", "name": "Starter Bow", "slot": "weapon", "weapon_type": "bow", "bow_type": "recurve",
+    "damage_type": "piercing", "damage_min": 3, "damage_max": 5, "attribute": "Marksmanship", "requirement": null,
+    "two_handed": true, "attack_interval_s": 2.475, "range_inches": 1273, "arrow_flight_time_s": 0.40, "arc": "low",
+    "note": "Pre-war primary Rangers start with it in inventory. Recurve stats from the Bow page (the Longbow page rounds attack speed to 2.4 s; Bow and Attack speed pages say 2.475 s)."
+  },
+  {"id": "armor_head", "label": "Starter armor (head)", "slot": "head", "armor": 10, "armor_bonus": {"elemental": 30}},
+  {"id": "armor_chest", "label": "Starter armor (chest)", "slot": "chest", "armor": 10, "armor_bonus": {"elemental": 30}},
+  {"id": "armor_hands", "label": "Starter armor (hands)", "slot": "hands", "armor": 10, "armor_bonus": {"elemental": 30}},
+  {"id": "armor_legs", "label": "Starter armor (legs)", "slot": "legs", "armor": 10, "armor_bonus": {"elemental": 30}},
+  {"id": "armor_feet", "label": "Starter armor (feet)", "slot": "feet", "armor": 10, "armor_bonus": {"elemental": 30}},
+  {
+    "id": "starter_melee", "name": "Melee stand-in", "slot": "weapon", "weapon_type": "melee",
+    "damage_type": "slashing", "damage_min": 3, "damage_max": 5, "attribute": null, "requirement": null,
+    "two_handed": false, "attack_interval_s": 1.33, "range_inches": 144, "arrow_flight_time_s": 0.0, "status": "guess",
+    "note": "Engine default, not game data. Engine stand-in for professions with no starting weapon in the user's files (melee). Unsourced numbers; a content pack replaces it."
+  },
+  {
+    "id": "starter_caster", "name": "Caster stand-in", "slot": "weapon", "weapon_type": "caster",
+    "damage_type": "magic", "damage_min": 3, "damage_max": 5, "attribute": null, "requirement": null,
+    "two_handed": false, "attack_interval_s": 1.75, "range_inches": 1000, "arrow_flight_time_s": 0.5, "status": "guess",
+    "note": "Engine default, not game data. Engine stand-in for caster professions (a short-range magic bolt). Unsourced numbers; a content pack replaces it."
+  },
+  {
+    "id": "starter_daggers", "name": "Daggers stand-in", "slot": "weapon", "weapon_type": "daggers", "weapon_bit": 8,
+    "damage_type": "piercing", "damage_min": 2, "damage_max": 4, "attribute": null, "requirement": null, "hits": 2,
+    "two_handed": false, "attack_interval_s": 1.33, "range_inches": 144, "arrow_flight_time_s": 0.0, "status": "guess",
+    "note": "Engine default, not game data. Stand-in for professions whose starting weapon isn't in the user's files: fast melee, two hits per attack. Unsourced numbers."
+  },
+  {
+    "id": "starter_scythe", "name": "Scythe stand-in", "slot": "weapon", "weapon_type": "scythe", "weapon_bit": 32,
+    "damage_type": "slashing", "damage_min": 3, "damage_max": 6, "attribute": null, "requirement": null, "cleave": 3,
+    "two_handed": true, "attack_interval_s": 1.5, "range_inches": 144, "arrow_flight_time_s": 0.0, "status": "guess",
+    "note": "Engine default, not game data. Stand-in: melee that hits the target and up to two foes adjacent to it. Unsourced numbers."
+  },
+  {
+    "id": "starter_spear", "name": "Spear stand-in", "slot": "weapon", "weapon_type": "spear", "weapon_bit": 64,
+    "damage_type": "piercing", "damage_min": 3, "damage_max": 5, "attribute": null, "requirement": null,
+    "two_handed": false, "attack_interval_s": 1.5, "range_inches": 1000, "arrow_flight_time_s": 0.5, "status": "guess",
+    "note": "Engine default, not game data. Stand-in: a thrown spear (ranged). Unsourced numbers."
+  },
+  {"id": "consumable_24860", "name": "Armor_Of_Salvation", "slot": "consumable", "model_id": 24860, "effect_name": "Armor_of_Salvation_item_effect", "effect": 2520, "listed": "party-wide; halves critical hits; no record yet"},
+  {"id": "consumable_24859", "name": "Essence_Of_Celerity", "slot": "consumable", "model_id": 24859, "effect_name": "Essence_of_Celerity_item_effect", "effect": 2522, "listed": "party-wide; skill recharge; no record yet"},
+  {"id": "consumable_24861", "name": "Grail_Of_Might", "slot": "consumable", "model_id": 24861, "effect_name": "Grail_of_Might_item_effect", "effect": 2521, "listed": "party-wide; no record yet"},
+  {"id": "consumable_22269", "name": "Birthday_Cupcake", "slot": "consumable", "model_id": 22269, "effect_name": "Birthday_Cupcake_skill", "effect": 1945},
+  {"id": "consumable_31151", "name": "Blue_Rock_Candy", "slot": "consumable", "model_id": 31151, "effect_name": "Blue_Rock_Candy_Rush", "effect": 2971},
+  {"id": "consumable_17061", "name": "Bowl_Of_Skalefin_Soup", "slot": "consumable", "model_id": 17061, "effect_name": "Skale_Vigor", "effect": 1681},
+  {"id": "consumable_28431", "name": "Candy_Apple", "slot": "consumable", "model_id": 28431, "effect_name": "Candy_Apple_skill", "effect": 2605},
+  {"id": "consumable_28432", "name": "Candy_Corn", "slot": "consumable", "model_id": 28432, "effect_name": "Candy_Corn_skill", "effect": 2604},
+  {"id": "consumable_17060", "name": "Drake_Kabob", "slot": "consumable", "model_id": 17060, "effect_name": "Drake_Skin", "effect": 1680},
+  {"id": "consumable_22752", "name": "Golden_Egg", "slot": "consumable", "model_id": 22752, "effect_name": "Golden_Egg_skill", "effect": 1934},
+  {"id": "consumable_31152", "name": "Green_Rock_Candy", "slot": "consumable", "model_id": 31152, "effect_name": "Green_Rock_Candy_Rush", "effect": 2972},
+  {"id": "consumable_17062", "name": "Pahnai_Salad", "slot": "consumable", "model_id": 17062, "effect_name": "Pahnai_Salad_item_effect", "effect": 1682},
+  {"id": "consumable_31153", "name": "Red_Rock_Candy", "slot": "consumable", "model_id": 31153, "effect_name": "Red_Rock_Candy_Rush", "effect": 2973},
+  {"id": "consumable_28436", "name": "Slice_Of_Pumpkin_Pie", "slot": "consumable", "model_id": 28436, "effect_name": "Pie_Induced_Ecstasy", "effect": 2649},
+  {"id": "consumable_35121", "name": "War_Supplies", "slot": "consumable", "model_id": 35121, "effect_name": "Well_Supplied", "effect": 3174}
+]

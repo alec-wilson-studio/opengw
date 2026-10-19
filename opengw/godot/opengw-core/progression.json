@@ -1,0 +1,456 @@
+{
+  "levels": [
+    {
+      "level": 0,
+      "base_health": null,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 0,
+      "damage_multiplier": 0.354,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": 0
+    },
+    {
+      "level": 1,
+      "base_health": 100,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 3,
+      "damage_multiplier": 0.372,
+      "total_xp": 0,
+      "xp_to_next": 2000,
+      "attribute_points": 0
+    },
+    {
+      "level": 2,
+      "base_health": 120,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 6,
+      "damage_multiplier": 0.392,
+      "total_xp": 2000,
+      "xp_to_next": 2600,
+      "attribute_points": 5
+    },
+    {
+      "level": 3,
+      "base_health": 140,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 9,
+      "damage_multiplier": 0.413,
+      "total_xp": 4600,
+      "xp_to_next": 3200,
+      "attribute_points": 10
+    },
+    {
+      "level": 4,
+      "base_health": 160,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 12,
+      "damage_multiplier": 0.435,
+      "total_xp": 7800,
+      "xp_to_next": 3800,
+      "attribute_points": 15
+    },
+    {
+      "level": 5,
+      "base_health": 180,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 15,
+      "damage_multiplier": 0.459,
+      "total_xp": 11600,
+      "xp_to_next": 4400,
+      "attribute_points": 20
+    },
+    {
+      "level": 6,
+      "base_health": 200,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 18,
+      "damage_multiplier": 0.483,
+      "total_xp": 16000,
+      "xp_to_next": 5000,
+      "attribute_points": 25
+    },
+    {
+      "level": 7,
+      "base_health": 220,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 21,
+      "damage_multiplier": 0.509,
+      "total_xp": 21000,
+      "xp_to_next": 5600,
+      "attribute_points": 30
+    },
+    {
+      "level": 8,
+      "base_health": 240,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 24,
+      "damage_multiplier": 0.536,
+      "total_xp": 26600,
+      "xp_to_next": 6200,
+      "attribute_points": 35
+    },
+    {
+      "level": 9,
+      "base_health": 260,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 27,
+      "damage_multiplier": 0.564,
+      "total_xp": 32800,
+      "xp_to_next": 6800,
+      "attribute_points": 40
+    },
+    {
+      "level": 10,
+      "base_health": 280,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 30,
+      "damage_multiplier": 0.595,
+      "total_xp": 39600,
+      "xp_to_next": 7400,
+      "attribute_points": 45
+    },
+    {
+      "level": 11,
+      "base_health": 300,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 33,
+      "damage_multiplier": 0.626,
+      "total_xp": 47000,
+      "xp_to_next": 8000,
+      "attribute_points": 55
+    },
+    {
+      "level": 12,
+      "base_health": 320,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 36,
+      "damage_multiplier": 0.66,
+      "total_xp": 55000,
+      "xp_to_next": 8600,
+      "attribute_points": 65
+    },
+    {
+      "level": 13,
+      "base_health": 340,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 39,
+      "damage_multiplier": 0.695,
+      "total_xp": 63600,
+      "xp_to_next": 9200,
+      "attribute_points": 75
+    },
+    {
+      "level": 14,
+      "base_health": 360,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 42,
+      "damage_multiplier": 0.732,
+      "total_xp": 72800,
+      "xp_to_next": 9800,
+      "attribute_points": 85
+    },
+    {
+      "level": 15,
+      "base_health": 380,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 45,
+      "damage_multiplier": 0.771,
+      "total_xp": 82600,
+      "xp_to_next": 10400,
+      "attribute_points": 95
+    },
+    {
+      "level": 16,
+      "base_health": 400,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 48,
+      "damage_multiplier": 0.812,
+      "total_xp": 93000,
+      "xp_to_next": 11000,
+      "attribute_points": 110
+    },
+    {
+      "level": 17,
+      "base_health": 420,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 51,
+      "damage_multiplier": 0.856,
+      "total_xp": 104000,
+      "xp_to_next": 11600,
+      "attribute_points": 125
+    },
+    {
+      "level": 18,
+      "base_health": 440,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 54,
+      "damage_multiplier": 0.901,
+      "total_xp": 115600,
+      "xp_to_next": 12200,
+      "attribute_points": 140
+    },
+    {
+      "level": 19,
+      "base_health": 460,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 57,
+      "damage_multiplier": 0.949,
+      "total_xp": 127800,
+      "xp_to_next": 12800,
+      "attribute_points": 155
+    },
+    {
+      "level": 20,
+      "base_health": 480,
+      "hard_mode_bonus_health": null,
+      "npc_base_armor": 60,
+      "damage_multiplier": 1.0,
+      "total_xp": 140600,
+      "xp_to_next": 13400,
+      "attribute_points": 170
+    },
+    {
+      "level": 21,
+      "base_health": 500,
+      "hard_mode_bonus_health": 20,
+      "npc_base_armor": 63,
+      "damage_multiplier": 1.053,
+      "total_xp": null,
+      "xp_to_next": 14000,
+      "attribute_points": null
+    },
+    {
+      "level": 22,
+      "base_health": 520,
+      "hard_mode_bonus_health": 40,
+      "npc_base_armor": 66,
+      "damage_multiplier": 1.11,
+      "total_xp": null,
+      "xp_to_next": 14600,
+      "attribute_points": null
+    },
+    {
+      "level": 23,
+      "base_health": 540,
+      "hard_mode_bonus_health": 60,
+      "npc_base_armor": 69,
+      "damage_multiplier": 1.169,
+      "total_xp": null,
+      "xp_to_next": 15000,
+      "attribute_points": null
+    },
+    {
+      "level": 24,
+      "base_health": 560,
+      "hard_mode_bonus_health": 80,
+      "npc_base_armor": 72,
+      "damage_multiplier": 1.23,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 25,
+      "base_health": 580,
+      "hard_mode_bonus_health": 100,
+      "npc_base_armor": 75,
+      "damage_multiplier": 1.3,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 26,
+      "base_health": 600,
+      "hard_mode_bonus_health": 120,
+      "npc_base_armor": 78,
+      "damage_multiplier": 1.366,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 27,
+      "base_health": 620,
+      "hard_mode_bonus_health": 140,
+      "npc_base_armor": 81,
+      "damage_multiplier": 1.439,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 28,
+      "base_health": 640,
+      "hard_mode_bonus_health": 160,
+      "npc_base_armor": 84,
+      "damage_multiplier": 1.516,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 29,
+      "base_health": 660,
+      "hard_mode_bonus_health": 180,
+      "npc_base_armor": 87,
+      "damage_multiplier": 1.597,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 30,
+      "base_health": 680,
+      "hard_mode_bonus_health": 200,
+      "npc_base_armor": 90,
+      "damage_multiplier": 1.682,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 31,
+      "base_health": 700,
+      "hard_mode_bonus_health": 220,
+      "npc_base_armor": 93,
+      "damage_multiplier": 1.772,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 32,
+      "base_health": 720,
+      "hard_mode_bonus_health": 240,
+      "npc_base_armor": 96,
+      "damage_multiplier": 1.866,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 33,
+      "base_health": 740,
+      "hard_mode_bonus_health": 260,
+      "npc_base_armor": 99,
+      "damage_multiplier": 1.966,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 34,
+      "base_health": 760,
+      "hard_mode_bonus_health": 280,
+      "npc_base_armor": 102,
+      "damage_multiplier": 2.071,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 36,
+      "base_health": 800,
+      "hard_mode_bonus_health": 320,
+      "npc_base_armor": 108,
+      "damage_multiplier": 2.297,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 38,
+      "base_health": 840,
+      "hard_mode_bonus_health": 360,
+      "npc_base_armor": 114,
+      "damage_multiplier": 2.549,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 40,
+      "base_health": 880,
+      "hard_mode_bonus_health": 400,
+      "npc_base_armor": 120,
+      "damage_multiplier": 2.828,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    },
+    {
+      "level": 42,
+      "base_health": 920,
+      "hard_mode_bonus_health": 440,
+      "npc_base_armor": 126,
+      "damage_multiplier": 3.138,
+      "total_xp": null,
+      "xp_to_next": null,
+      "attribute_points": null
+    }
+  ],
+  "attribute_costs": [
+    {
+      "rank": 1,
+      "cost": 1,
+      "total": 1
+    },
+    {
+      "rank": 2,
+      "cost": 2,
+      "total": 3
+    },
+    {
+      "rank": 3,
+      "cost": 3,
+      "total": 6
+    },
+    {
+      "rank": 4,
+      "cost": 4,
+      "total": 10
+    },
+    {
+      "rank": 5,
+      "cost": 5,
+      "total": 15
+    },
+    {
+      "rank": 6,
+      "cost": 6,
+      "total": 21
+    },
+    {
+      "rank": 7,
+      "cost": 7,
+      "total": 28
+    },
+    {
+      "rank": 8,
+      "cost": 9,
+      "total": 37
+    },
+    {
+      "rank": 9,
+      "cost": 11,
+      "total": 48
+    },
+    {
+      "rank": 10,
+      "cost": 13,
+      "total": 61
+    },
+    {
+      "rank": 11,
+      "cost": 16,
+      "total": 77
+    },
+    {
+      "rank": 12,
+      "cost": 20,
+      "total": 97
+    }
+  ]
+}

@@ -1,0 +1,1422 @@
+{
+  "map": "map146",
+  "frame": "game units, +x east, +y north (game native, as props and pathing; y negated 2026-10-14 from the old +y south frame); height is snapped to terrain at load (godot/game.gd). wiki_px = pixel on the 350x428 wiki map (seat-qa/wiki/Lakeside_County_map.jpg); fit wiki_px = 0.85*cell + (30,-43), checked by overlay on QA's top-down render (plaza, city walls, river, lake shore line up).",
+  "accuracy": "about \u00b1500 game units (\u00b15 wiki px). Fine for spawn groups; nudge by eye in the running game.",
+  "placements": [
+    {
+      "id": "player_start",
+      "kind": "player",
+      "ref_xy": [
+        7319,
+        3343
+      ],
+      "wiki_px": [
+        258,
+        145
+      ],
+      "note": "Just outside the map148 portal on the road (M1a spawns at the gate).",
+      "facing": "south"
+    },
+    {
+      "id": "npc1",
+      "kind": "npc",
+      "ref_xy": [
+        6641,
+        2778
+      ],
+      "wiki_px": [
+        252,
+        150
+      ],
+      "note": "War Preparations: trainer stands directly outside the gate. Placed beside the player start.",
+      "ref": "npcs.json"
+    },
+    {
+      "id": "shrine_city_gate",
+      "kind": "shrine",
+      "ref_xy": [
+        6500,
+        4200
+      ],
+      "wiki_px": [
+        277,
+        117
+      ],
+      "note": "Shrine icon by the map148 entrance on the wiki map (map page: shrine near entrance to map148). Moved 2026-10-14 (impl, designer flag) from 9464,6505, which falls inside the map148 zone box, to the map146 side of the south-west gate."
+    },
+    {
+      "id": "shrine_map146_2",
+      "kind": "shrine",
+      "ref_xy": [
+        -15044,
+        -9080
+      ],
+      "wiki_px": [
+        60,
+        255
+      ],
+      "note": "Shrine icon in the map146 village on the wiki map."
+    },
+    {
+      "id": "skale_group_1",
+      "kind": "foe_group",
+      "ref_xy": [
+        8674,
+        -3998
+      ],
+      "wiki_px": [
+        270,
+        210
+      ],
+      "note": "North bank of the river south of the gate (Ranger Test: 'head south towards the river').",
+      "members": [
+        [
+          "foe35504",
+          3
+        ],
+        [
+          "foe35509",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "skale_group_2",
+      "kind": "foe_group",
+      "ref_xy": [
+        3027,
+        -5692
+      ],
+      "wiki_px": [
+        220,
+        225
+      ],
+      "note": "Further along the river road, west of group 1. Broodcaller here aggroes the group (foes.json).",
+      "members": [
+        [
+          "foe35504",
+          2
+        ],
+        [
+          "foe35511",
+          1
+        ],
+        [
+          "foe35509",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "foe48828",
+      "kind": "foe",
+      "ref_xy": [
+        10933,
+        -11339
+      ],
+      "wiki_px": [
+        290,
+        275
+      ],
+      "note": "Across the river (south bank) in the woods, where fleeing skale lead (Ranger Test). Exact spot is a guess within that area.",
+      "members": [
+        [
+          "foe48828",
+          1
+        ],
+        [
+          "foe35504",
+          2
+        ]
+      ],
+      "condition": "primary Ranger, Ranger Test active"
+    },
+    {
+      "id": "grawl_group_1",
+      "kind": "foe_group",
+      "ref_xy": [
+        -8267,
+        2778
+      ],
+      "wiki_px": [
+        120,
+        150
+      ],
+      "note": "Western hills between map160 portal and the plaza, off the roads. Wiki gives no map146 spot; chosen away from the M1a route.",
+      "members": [
+        [
+          "foex1",
+          2
+        ],
+        [
+          "foe18225",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "bandit_group_1",
+      "kind": "foe_group",
+      "ref_xy": [
+        -6573,
+        -14163
+      ],
+      "wiki_px": [
+        135,
+        300
+      ],
+      "note": "On the road from the river crossing toward the map146 village. Wiki gives no spot; bandits roam roads.",
+      "members": [
+        [
+          "foe45433",
+          2
+        ],
+        [
+          "foe49996",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "portal_map146_map148",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map146",
+      "ref_xy": [
+        6800,
+        4850
+      ],
+      "to": "map148",
+      "arrive_xy": [
+        9781.19,
+        7863.19
+      ],
+      "arrive_yaw": 0,
+      "note": "milestone: the arrival the real game gives in map148 (protocol notes, the fast-travel load: 0x196's vec2 (9781.19, 7863.19), plane 0, map 148; jobs/live-log-1.report.md 'Fast travel, receive side'). The hand-picked first value (6900, 5500; a top-down fit at the south-west gate) lies in no trapezoid of the map's pathing: author spawned in a wall (11-09, the client path-finding failed on every click and W). The portal walk from 146 is not in a log; the one live arrival is taken for it (its yaw is not in the log, 0 stands and main.gd turns a spawn that faces a wall). 3,400 units from the portal back (7378, 5429): no bounce. arrivaltest keeps every arrival on the main piece of its map's pathing."
+    },
+    {
+      "id": "portal_map148_map146",
+      "kind": "portal",
+      "hand_arrive": "GWToolbox's arrival lies inside the outpost's own zone polygon: it would zone straight back",
+      "map": "map148",
+      "to": "map146",
+      "arrive_xy": [
+        7319,
+        3343
+      ],
+      "arrive_yaw": 180,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction). Arrival in map146 = player_start, by npc1."
+    },
+    {
+      "id": "portal_map146_map162",
+      "kind": "portal",
+      "hand_arrive": "milestone: GWToolbox's arrival (-17120, 17020) lies in no trapezoid of map162's pathing (the client could not path from it); moved 22 units to the nearest spot of the main piece (lead 11-09)",
+      "arrive_xy": [
+        -17142.17,
+        17021.05
+      ],
+      "map": "map146",
+      "to": "map162",
+      "arrive_yaw": -120,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction). Arrival = the map146 icon on the map162 map (portal_map162_map146), moved 1,400 units east down its road. The arrival point is GWToolbox's `to` for this direction (portal_connections.json); protocol notesput it within about 460 units of the real one on 164>146 and 164>145, the rest are SUSPECTED. Any older arrival sentence above is superseded."
+    },
+    {
+      "id": "portal_map162_map146",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map162",
+      "ref_xy": [
+        -16130,
+        16790
+      ],
+      "wiki_px_rv": [
+        155,
+        66
+      ],
+      "to": "map146",
+      "arrive_xy": [
+        4700,
+        -23950
+      ],
+      "arrive_yaw": -45,
+      "note": "map162 frame: same game axes, map file 113437 bounds x -30720..33792, y -18432..21504. Fit for the 700x448 wiki map (Pre-Searing_Regent_Valley_map.jpg): cell = 0.96*wiki_px + (3,-8) (mapx3 and map161 icons line up on a top-down render). wiki_px_rv 155,66 is the map146 icon, on the road at a gate prop (about -16270,16760); the portal point is 150 units in front of it because the prop's collision stops the player 300 units out. Arrival in map146 = the south road, 660 units up from its portal (a tree-root prop further up blocks straight-line walks)."
+    },
+    {
+      "id": "portal_map146_map161",
+      "kind": "portal",
+      "map": "map146",
+      "to": "map161",
+      "arrive_yaw": 180,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction). The arrival point is GWToolbox's `to` for this direction (portal_connections.json); SUSPECTED except 164>146 and 164>145, which protocol notesconfirm."
+    },
+    {
+      "id": "portal_map161_map146",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map161",
+      "ref_xy": [
+        11800,
+        24250
+      ],
+      "to": "map146",
+      "arrive_xy": [
+        -17000,
+        -24250
+      ],
+      "arrive_yaw": -90,
+      "note": "WF frame: bounds +-24576 (512x512). Road end at the north edge below the wiki map's map146 icon (wiki_px 357,30; fit render = 2.2*wiki_px + (468,34) on a 2.17 px/cell top-down)."
+    },
+    {
+      "id": "portal_map162_map161",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map162",
+      "ref_xy": [
+        -25330,
+        -13000
+      ],
+      "to": "map161",
+      "arrive_xy": [
+        18230,
+        -9430
+      ],
+      "arrive_yaw": 90,
+      "note": "RV wiki map's map161 icon (wiki_px 55,388), on the road. Same world point as portal_map161_map162 (WF = RV + 46060,3070); arrival is on the WF side, 2,500 units west."
+    },
+    {
+      "id": "portal_map161_map162",
+      "kind": "portal",
+      "hand_arrive": "milestone: GWToolbox's arrival (-26040, -13185) lies in no trapezoid of map162's pathing (the client could not path from it); moved 57 units to the nearest spot of the main piece (lead 11-09)",
+      "arrive_xy": [
+        -26096.83,
+        -13208.52
+      ],
+      "map": "map161",
+      "to": "map162",
+      "arrive_yaw": -30,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction). Arrival is on the RV side, 1,900 units north-east up the road. The arrival point is GWToolbox's `to` for this direction (portal_connections.json); protocol notesput it within about 460 units of the real one on 164>146 and 164>145, the rest are SUSPECTED. Any older arrival sentence above is superseded."
+    },
+    {
+      "id": "npc3",
+      "kind": "npc",
+      "map": "map162",
+      "ref_xy": [
+        -16340,
+        10540
+      ],
+      "wiki_px_region": [
+        366,
+        232
+      ],
+      "ref": "npcs.json",
+      "note": "Wiki location map (Master_Ranger_Nente / Jarrel_the_Tamer_map1). Region wiki maps (Ivor_Trueshot_map.jpg etc., 845x566, ~1 px per 96-unit cell): game x = 94.3*px - 50869, y = -94.1*py + 32398 in the RV frame (fit on the RV map146, mapx3 and WF portals, residuals < 260); snapped to the nearest pathing cell."
+    },
+    {
+      "id": "npc4",
+      "kind": "npc",
+      "map": "map162",
+      "ref_xy": [
+        -4000,
+        5890
+      ],
+      "wiki_px_region": [
+        497,
+        283
+      ],
+      "ref": "npcs.json",
+      "note": "Wiki location map (Ivor_Trueshot_map.jpg). Region wiki maps (Ivor_Trueshot_map.jpg etc., 845x566, ~1 px per 96-unit cell): game x = 94.3*px - 50869, y = -94.1*py + 32398 in the RV frame (fit on the RV map146, mapx3 and WF portals, residuals < 260); snapped to the nearest pathing cell."
+    },
+    {
+      "id": "npc5",
+      "kind": "npc",
+      "map": "map161",
+      "ref_xy": [
+        18250,
+        -16550
+      ],
+      "wiki_px_region": [
+        243,
+        550
+      ],
+      "ref": "npcs.json",
+      "note": "Wiki location map (Aidan_pre-Searing_map.jpg), region fit in the RV frame + (46060,3070) to WF; snapped 300 units."
+    },
+    {
+      "id": "shrine_rv_map146",
+      "kind": "shrine",
+      "map": "map162",
+      "ref_xy": [
+        -15800,
+        10000
+      ],
+      "note": "Map page: near the map146 entrance, by Rownan (who stands with Nente). Placed in the open meadow south of Nente (moved from -15800,11490: respawning under the tree canopy there put the camera in the leaves)."
+    },
+    {
+      "id": "shrine_rv_mapx3",
+      "kind": "shrine",
+      "map": "map162",
+      "ref_xy": [
+        22500,
+        6990
+      ],
+      "note": "Map page: near the mapx3 entrance; just south of the mapx3 portal icon (wiki_px 575,172)."
+    },
+    {
+      "id": "stalkers_rv",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        -16140,
+        5140
+      ],
+      "note": "The Ranger's Companion: head south from Nente to the Statue of Melandru, stalkers roam nearby. Statue spot not identified; about 5,000 units south of Nente (guess).",
+      "members": [
+        [
+          "foe11216",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "skale_rv_1",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        -10000,
+        12990
+      ],
+      "note": "South shore of the lake (guess; map page lists skale, no spot).",
+      "members": [
+        [
+          "foe35504",
+          2
+        ],
+        [
+          "foe35511",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "spiders_rv_1",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        0,
+        -3010
+      ],
+      "note": "Central woods (guess; map page lists spiders, no spot).",
+      "members": [
+        [
+          "foe203891",
+          2
+        ],
+        [
+          "foe19483",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "grawl_rv_1",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        -8300,
+        -8260
+      ],
+      "note": "South-west woods (guess).",
+      "members": [
+        [
+          "foex1",
+          2
+        ],
+        [
+          "foe18225",
+          1
+        ],
+        [
+          "foe18224",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "bandits_rv_1",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        11900,
+        2840
+      ],
+      "note": "On the road from Ivor toward mapx3 (Blood Sworn page: bandits often block the way in map162).",
+      "members": [
+        [
+          "foe45433",
+          1
+        ],
+        [
+          "foe49994",
+          1
+        ],
+        [
+          "foe49996",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "devourers_rv_1",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        5000,
+        -10010
+      ],
+      "note": "South woods (guess).",
+      "members": [
+        [
+          "foe19374",
+          1
+        ],
+        [
+          "foe49998",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "aloe_rv_1",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        -19540,
+        -5010
+      ],
+      "note": "West woods (guess).",
+      "members": [
+        [
+          "foe22603",
+          2
+        ],
+        [
+          "foe22602",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "bears_rv_1",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        15000,
+        -8010
+      ],
+      "note": "South-east woods (guess; The Bear Hunters area not located).",
+      "members": [
+        [
+          "foex2",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "wolves_rv_1",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        -800,
+        -11160
+      ],
+      "note": "South woods (guess).",
+      "members": [
+        [
+          "foe17279",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "oakheart_rv",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [
+        26200,
+        -9560
+      ],
+      "note": "Map page: south-east corner. The corner itself has no pathing; nearest walkable is 4,800 units north.",
+      "members": [
+        [
+          "foe22607",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map148_ground",
+      "kind": "zone",
+      "map": "map148",
+      "note": "The walled town as a polygon along its visible walls (impl, from the top-down; approximate). Its edge is a zone line, not a wall: crossing it anywhere changes zone at that spot (the pathing doesn't close the town off, so a blocking edge was an invisible wall). The south-west gate portal still works too.",
+      "ref_poly": [
+        [
+          4300,
+          13050
+        ],
+        [
+          13300,
+          13050
+        ],
+        [
+          12500,
+          11800
+        ],
+        [
+          12750,
+          9900
+        ],
+        [
+          11800,
+          9000
+        ],
+        [
+          12600,
+          7600
+        ],
+        [
+          12600,
+          4000
+        ],
+        [
+          8300,
+          4000
+        ],
+        [
+          8300,
+          4950
+        ],
+        [
+          4300,
+          4950
+        ]
+      ]
+    },
+    {
+      "id": "npc2",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        9250,
+        9000
+      ],
+      "ref": "npcs.json",
+      "note": "Beside the round feature at about 10,000, 9,200 in the town (fountain?). Impl guess after moving the city to the walled town; designer to confirm."
+    },
+    {
+      "id": "portal_map161_map165",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map161",
+      "ref_xy": [
+        100,
+        8500
+      ],
+      "to": "map165",
+      "arrive_xy": [
+        -500,
+        10000
+      ],
+      "arrive_yaw": 0,
+      "note": "WF road's north branch, just below the neck into the outpost blob (wiki map's map165 icon ~ -135,9700)."
+    },
+    {
+      "id": "portal_map165_map161",
+      "kind": "portal",
+      "map": "map165",
+      "to": "map161",
+      "arrive_yaw": 180,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction). The arrival point is GWToolbox's `to` for this direction (portal_connections.json); SUSPECTED except 164>146 and 164>145, which protocol notesconfirm."
+    },
+    {"id": "map165_start", "kind": "player", "map": "map165", "ref_xy": [-500, 10000], "note": "spec: where the Reaper's Onward lands in the outpost: the arrival of portal_map161_map165, inside map165_ground (no new point)."},
+    {
+      "id": "map165_ground",
+      "kind": "zone",
+      "map": "map165",
+      "ref_poly": [[-1950, 10600], [-1000, 9000], [-750, 8750], [200, 8750], [450, 9750], [450, 10550], [50, 11300], [-300, 11900], [-650, 11850], [-950, 11800], [-1800, 11300], [-1950, 10750]],
+      "ref_box": [
+        -2000,
+        8700,
+        900,
+        12000
+      ],
+      "note": "The outpost: the walkable blob north of the neck (y 8,700). map161 may not enter it; the outpost may not leave."
+    },
+    {
+      "id": "portal_map146_map160",
+      "kind": "portal",
+      "map": "map146",
+      "to": "map160",
+      "arrive_yaw": 90,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction). The arrival point is GWToolbox's `to` for this direction (portal_connections.json); SUSPECTED except 164>146 and 164>145, which protocol notesconfirm."
+    },
+    {
+      "id": "portal_map160_map146",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map160",
+      "ref_xy": [
+        18184,
+        12624
+      ],
+      "to": "map146",
+      "arrive_xy": [
+        -16500,
+        10552
+      ],
+      "arrive_yaw": -90,
+      "note": "550 units west of the map146 portal in the shared world, on map160-only ground."
+    },
+    {
+      "id": "portal_map146_map147",
+      "kind": "portal",
+      "hand_arrive": "milestone: GWToolbox's arrival (-11632, -17226) lies on a cut-off piece of map147's pathing (19 of its 6889 trapezoids: every generated spot was skipped, so the stage had no waves and no boss, rev's b8 take); moved 595 units to the nearest spot of the main piece (coordinator 11-11, fix-b8-map147)",
+      "arrive_xy": [
+        -11629,
+        -16631
+      ],
+      "map": "map146",
+      "to": "map147",
+      "arrive_yaw": 0,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction). The arrival point is GWToolbox's `to` for this direction (portal_connections.json); SUSPECTED except 164>146 and 164>145, which protocol notesconfirm."
+    },
+    {
+      "id": "portal_map147_map146",
+      "kind": "portal",
+      "off_pathing": "GWToolbox's arrival (-5700, 14000) lies on a 4-trapezoid island of map146's pathing (nearest main-piece spot 90 units away, -5700 14090); milestone found it, a move needs the portalcheck hand-arrival baseline raised (coordinator)",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map147",
+      "ref_xy": [
+        -11844,
+        -15228
+      ],
+      "to": "map146",
+      "arrive_xy": [
+        -5700,
+        14000
+      ],
+      "arrive_yaw": 180,
+      "note": "Same world point as portal_map146_map147."
+    },
+    {
+      "id": "portal_map160_map163",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map160",
+      "ref_xy": [
+        -7900,
+        1380
+      ],
+      "to": "map163",
+      "arrive_xy": [
+        -6600,
+        1580
+      ],
+      "arrive_yaw": -90,
+      "note": "Road into the estate from the west, just outside the zone box; the wiki map's portal icon sits west of the estate building (top-down render match, about +-500)."
+    },
+    {
+      "id": "portal_map163_map160",
+      "kind": "portal",
+      "hand_arrive": "GWToolbox's arrival lies inside the outpost's own zone polygon: it would zone straight back",
+      "map": "map163",
+      "to": "map160",
+      "arrive_xy": [
+        -8700,
+        1380
+      ],
+      "arrive_yaw": 90,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction)."
+    },
+    {"id": "map163_start", "kind": "player", "map": "map163", "ref_xy": [-6600, 1580], "note": "spec: where the Reaper's Onward lands in the outpost: the arrival of portal_map160_map163, inside map163_ground (no new point)."},
+    {
+      "id": "map163_ground",
+      "kind": "zone",
+      "map": "map163",
+      "ref_poly": [[-7670, 1370], [-7620, 1170], [-6220, 920], [-5920, 920], [-5920, 1920], [-6220, 1920], [-7620, 1670], [-7670, 1520]],
+      "ref_box": [
+        -7700,
+        300,
+        -4400,
+        2700
+      ],
+      "note": "The outpost: the walled patch inside the estate. map160 may not enter it; the outpost may not leave."
+    },
+    {
+      "id": "portal_map146_map164",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map146",
+      "ref_xy": [
+        -12810,
+        -15400
+      ],
+      "to": "map164",
+      "arrive_xy": [
+        16320,
+        2230
+      ],
+      "arrive_yaw": 90,
+      "note": "map146 wiki map's map164 exit icon (wiki_px 80,258), on the abbey road. Arrival = inside the abbey grounds (map145 file)."
+    },
+    {
+      "id": "portal_map164_map146",
+      "kind": "portal",
+      "hand": "map164: GWToolbox's points for it are off its map file's pathing (76 and 1502 units) and 31000 from ours; kept until a log settles its frame",
+      "map": "map164",
+      "ref_xy": [
+        18820,
+        3480
+      ],
+      "to": "map146",
+      "arrive_yaw": -90,
+      "note": "Abbey grounds, at the shared road toward map146 (map145 = map146 + 31812,17456). map145 frame: its wiki map (Catacombs_map.png, 450x579) is ~1 px per 96-unit cell: x = -21504 + 96*px, y = 27648 - 96*py (octagon chamber matches the top-down render). The arrival point is GWToolbox's `to` for this direction (portal_connections.json); SUSPECTED except 164>146 and 164>145, which protocol notesconfirm."
+    },
+    {
+      "id": "portal_map164_map145",
+      "kind": "portal",
+      "hand": "map164: GWToolbox's points for it are off its map file's pathing (76 and 1502 units) and 31000 from ours; kept until a log settles its frame",
+      "map": "map164",
+      "ref_xy": [
+        15120,
+        2130
+      ],
+      "to": "map145",
+      "arrive_yaw": 90,
+      "note": "West corridor out of the abbey grounds (wiki map145 map portal icon at px 377,265). The arrival point is GWToolbox's `to` for this direction (portal_connections.json); SUSPECTED except 164>146 and 164>145, which protocol notesconfirm."
+    },
+    {
+      "id": "portal_map145_map164",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map145",
+      "ref_xy": [
+        14620,
+        2130
+      ],
+      "to": "map164",
+      "arrive_xy": [
+        16320,
+        2230
+      ],
+      "arrive_yaw": -90,
+      "note": "Same corridor, outside the abbey zone box."
+    },
+    {
+      "id": "portal_map145_map160",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map145",
+      "ref_xy": [
+        -11580,
+        16280
+      ],
+      "to": "map160",
+      "arrive_xy": [
+        -3270,
+        8270
+      ],
+      "arrive_yaw": 180,
+      "note": "Wiki map145 map map160 icon (px 103,120). map145 frame: its wiki map (Catacombs_map.png, 450x579) is ~1 px per 96-unit cell: x = -21504 + 96*px, y = 27648 - 96*py (octagon chamber matches the top-down render)."
+    },
+    {
+      "id": "portal_map160_map145",
+      "kind": "portal",
+      "map": "map160",
+      "to": "map145",
+      "arrive_yaw": -120,
+      "note": "The portal point is GWToolbox's (portal_connections.json, the row for this direction). The arrival point is GWToolbox's `to` for this direction (portal_connections.json); SUSPECTED except 164>146 and 164>145, which protocol notesconfirm."
+    },
+    {
+      "id": "portal_map145_map161",
+      "kind": "portal",
+      "hand": "GWToolbox's point is 209 units from the arrival of portal_map161_map145: it would zone straight back",
+      "map": "map145",
+      "ref_xy": [
+        4970,
+        -23520
+      ],
+      "to": "map161",
+      "arrive_yaw": 180,
+      "note": "Wiki map145 map map161 icon (px 276,533). map145 frame: its wiki map (Catacombs_map.png, 450x579) is ~1 px per 96-unit cell: x = -21504 + 96*px, y = 27648 - 96*py (octagon chamber matches the top-down render). The arrival point is GWToolbox's `to` for this direction (portal_connections.json); SUSPECTED except 164>146 and 164>145, which protocol notesconfirm."
+    },
+    {
+      "id": "portal_map161_map145",
+      "kind": "portal",
+      "hand_arrive": "no direct GWToolbox row for this direction",
+      "hand": "no direct GWToolbox row for this direction",
+      "map": "map161",
+      "ref_xy": [
+        -5400,
+        19550
+      ],
+      "to": "map145",
+      "arrive_xy": [
+        6120,
+        -22520
+      ],
+      "arrive_yaw": -45,
+      "note": "WF wiki map map145 icon (wiki_px 185,38). Arrival is north-east of the map145 portal (the tunnels' side), so routes inward don't pass back through it."
+    },
+    {
+      "id": "map164_ground",
+      "kind": "zone",
+      "map": "map164",
+      "ref_poly": [[14920, 1930], [17070, -20], [17420, -270], [18520, -970], [20770, -970], [21470, -620], [21470, 5980], [19420, 5980], [14920, 2280]],
+      "ref_box": [
+        14900,
+        -1000,
+        21504,
+        6000
+      ],
+      "note": "The outpost: the surface strip on the map145 file's east edge. map145 may not enter it; the outpost may not leave."
+    },
+    {
+      "id": "shrine_gh_map163",
+      "kind": "shrine",
+      "map": "map160",
+      "ref_xy": [
+        -9220,
+        1170
+      ],
+      "note": "Map page: near the map163 entrance; beside its west road."
+    },
+    {
+      "id": "shrine_gh_map146",
+      "kind": "shrine",
+      "map": "map160",
+      "ref_xy": [
+        15980,
+        11520
+      ],
+      "note": "Map page: near the map146 entrance; just inside map160 from that portal."
+    },
+    {
+      "id": "stone_elementals_gh_1",
+      "kind": "foe_group",
+      "map": "map160",
+      "ref_xy": [
+        -21070,
+        4820
+      ],
+      "note": "North-west fields (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe22563",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "stone_elementals_gh_2",
+      "kind": "foe_group",
+      "map": "map160",
+      "ref_xy": [
+        -16820,
+        -9680
+      ],
+      "note": "South-west hills (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe22564",
+          1
+        ],
+        [
+          "foe22563",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "grawl_gh_1",
+      "kind": "foe_group",
+      "map": "map160",
+      "ref_xy": [
+        4880,
+        7220
+      ],
+      "note": "North-east of the estate (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe18226",
+          2
+        ],
+        [
+          "foe18225",
+          1
+        ],
+        [
+          "foe18224",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "bandits_gh_1",
+      "kind": "foe_group",
+      "map": "map160",
+      "ref_xy": [
+        2480,
+        -4830
+      ],
+      "note": "South-east of the estate (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe45433",
+          2
+        ],
+        [
+          "foe49994",
+          1
+        ],
+        [
+          "foe49996",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "aloe_gh_1",
+      "kind": "foe_group",
+      "map": "map160",
+      "ref_xy": [
+        8780,
+        -10280
+      ],
+      "note": "South fields (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe22603",
+          2
+        ],
+        [
+          "foe22602",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "shrine_nl_map146",
+      "kind": "shrine",
+      "map": "map147",
+      "ref_xy": [
+        -10750,
+        -12680
+      ],
+      "note": "Map page: near the map146 entrance (the wall gate)."
+    },
+    {
+      "id": "charr_nl_1",
+      "kind": "foe_group",
+      "map": "map147",
+      "ref_xy": [
+        0,
+        5070
+      ],
+      "note": "Central map147 (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe16912",
+          2
+        ],
+        [
+          "foe19258",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "charr_nl_2",
+      "kind": "foe_group",
+      "map": "map147",
+      "ref_xy": [
+        8000,
+        12020
+      ],
+      "note": "North-east map147 (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe19255",
+          2
+        ],
+        [
+          "foe16912",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "warthogs_nl_1",
+      "kind": "foe_group",
+      "map": "map147",
+      "ref_xy": [
+        -15000,
+        -5180
+      ],
+      "note": "West of the gate road (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foex3",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "grawl_nl_1",
+      "kind": "foe_group",
+      "map": "map147",
+      "ref_xy": [
+        -5000,
+        -7980
+      ],
+      "note": "North of the gate (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe18225",
+          2
+        ],
+        [
+          "foe18224",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "oakheart_nl_1",
+      "kind": "foe_group",
+      "map": "map147",
+      "ref_xy": [
+        15500,
+        -4030
+      ],
+      "note": "East map147 (guess from the top-down render; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe22607",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "shrine_cat_1",
+      "kind": "shrine",
+      "map": "map145",
+      "ref_xy": [
+        -2280,
+        6530
+      ],
+      "note": "Statue of Grenth (map page: a recess off the raised area of A Monk's Mission). Spot is a guess near the centre."
+    },
+    {
+      "id": "shrine_cat_2",
+      "kind": "shrine",
+      "map": "map145",
+      "ref_xy": [
+        10220,
+        -12470
+      ],
+      "note": "Statue of Grenth (map page: behind Necromancer Munne, among gargoyles). Spot is a guess in the south-east halls."
+    },
+    {
+      "id": "gargoyles_cat_1",
+      "kind": "foe_group",
+      "map": "map145",
+      "ref_xy": [
+        -8980,
+        -1720
+      ],
+      "note": "West halls (guess: wiki map145 map area, 1 px per cell; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe1953",
+          2
+        ],
+        [
+          "foe19371",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "spiders_cat_1",
+      "kind": "foe_group",
+      "map": "map145",
+      "ref_xy": [
+        6470,
+        -920
+      ],
+      "note": "Central tunnels (guess: wiki map145 map area, 1 px per cell; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe19480",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "skeletons_cat_1",
+      "kind": "foe_group",
+      "map": "map145",
+      "ref_xy": [
+        2220,
+        -15470
+      ],
+      "note": "South halls (guess: wiki map145 map area, 1 px per cell; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe54654",
+          2
+        ],
+        [
+          "foe54650",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "nightmares_cat_1",
+      "kind": "foe_group",
+      "map": "map145",
+      "ref_xy": [
+        12070,
+        -4020
+      ],
+      "note": "East halls (guess: wiki map145 map area, 1 px per cell; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe37813",
+          2
+        ],
+        [
+          "foe37841",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "devourers_cat_1",
+      "kind": "foe_group",
+      "map": "map145",
+      "ref_xy": [
+        -4680,
+        15180
+      ],
+      "note": "North tunnels (guess: wiki map145 map area, 1 px per cell; map page lists the foe, no spot; snapped to pathing)",
+      "members": [
+        [
+          "foe65460",
+          2
+        ],
+        [
+          "foe19374",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "skullreaver_cat",
+      "kind": "foe_group",
+      "map": "map145",
+      "ref_xy": [
+        -14780,
+        2880
+      ],
+      "note": "Boss marker on the wiki map145 map (px 70,258).",
+      "members": [
+        [
+          "foe19970",
+          1
+        ],
+        [
+          "foe54650",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "large_aloe_seeds_wf_1",
+      "kind": "foe_group",
+      "map": "map161",
+      "ref_xy": [
+        16500,
+        -18000
+      ],
+      "note": "Cluster of three near npc5 (Unnatural Growths walkthrough: clusters of three, south-east map161). Exact spot is a guess; snapped to pathing.",
+      "members": [
+        [
+          "foex4",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "large_aloe_seeds_wf_2",
+      "kind": "foe_group",
+      "map": "map161",
+      "ref_xy": [
+        18300,
+        -17500
+      ],
+      "note": "Cluster of three in the meadow just south of npc5's village (Unnatural Growths: clusters of three near npc5). Moved from 20100,-16650, which sat under a rock prop. All three ring spots are reachable from the RV portal arrival (pathing BFS).",
+      "members": [
+        [
+          "foex4",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "worms_rv_marksmanship",
+      "kind": "foe_group",
+      "map": "map162",
+      "ref_xy": [-2800, 6100],
+      "members": [["foe19048", 5]],
+      "note": "A Test of Marksmanship colony east of npc4 along the ridge (wiki). Spot chosen by opengw-systems impl on the walkable ground east of Ivor; spawns only while the quest is active (quests.json spawn_with_quest)."
+    },
+    {"id": "academy_start", "kind": "player", "map": "mapx1", "ref_xy": [4900, 600], "off_pathing": "the plaza fit (4900, 600) lies in no trapezoid of mapx1's pathing; the nearest main-piece spot is 2,640 units west (2262, 597): a mission map, not a demo map, left for the designer (milestone)", "note": "The plaza before the Academy (impl, mapx1 mission; coordinates on map file 112832, picked from a top-down; designer to confirm)"},
+    {"id": "npc6", "kind": "npc", "map": "mapx1", "ref_xy": [5582, 1182], "ref": "npcs.json", "ally": true, "note": "Briefing next to the start (impl, mapx1 mission; coordinates on map file 112832, picked from a top-down; designer to confirm)"},
+    {"id": "academy_grawl_1", "kind": "foe_group", "map": "mapx1", "ref_xy": [3685, -7977], "members": [["foex1", 2], ["foe18225", 1]], "note": "Trail south of the Academy (impl, mapx1 mission; coordinates on map file 112832, picked from a top-down; designer to confirm)"},
+    {"id": "academy_grawl_2", "kind": "foe_group", "map": "mapx1", "ref_xy": [7236, -13163], "members": [["foex1", 2], ["foe18224", 1], ["foe18225", 1]], "note": "Further down the trail (impl, mapx1 mission; coordinates on map file 112832, picked from a top-down; designer to confirm)"},
+    {"id": "academy_bunker", "kind": "foe_group", "map": "mapx1", "ref_xy": [8700, -18000], "members": [["foe10879", 1], ["foe18225", 1], ["foe18224", 1]], "note": "The old bunker (impl, mapx1 mission; coordinates on map file 112832, picked from a top-down; designer to confirm)"},
+    {
+      "id": "npc15",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        7190,
+        5300
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc10",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        8090,
+        8000
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc11",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        7590,
+        8400
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc12",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        8390,
+        8400
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc13",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        10490,
+        8000
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc14",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        8490,
+        6500
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc6",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        10790,
+        10200
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc7",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        11490,
+        9500
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc8",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        9790,
+        10000
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "npc9",
+      "kind": "npc",
+      "map": "map148",
+      "ref_xy": [
+        10990,
+        11500
+      ],
+      "ref": "npcs.json",
+      "note": "Town NPC (job 4): spot is an impl guess by role inside the town polygon (guard at the gate, merchants on the plaza, nobles by npc2); snapped to pathing."
+    },
+    {
+      "id": "shrine_wf_map165",
+      "kind": "shrine",
+      "map": "map161",
+      "ref_xy": [
+        550,
+        7800
+      ],
+      "note": "Map page: the only Resurrection Shrine is near the entrance to map165. Placed on the map161 side of the outpost neck (outside the zone box), reachable from both WF portals (pathing flood fill)."
+    }
+  ]
+}

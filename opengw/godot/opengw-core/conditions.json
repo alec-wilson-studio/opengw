@@ -1,0 +1,12 @@
+{
+	"defaults": {
+		"cracked_armor": {"armor": -20, "armor_floor": 60},
+		"dazed": {"cast": 2.0, "hit_interrupts": true},
+		"weakness": {"attrs": -1},
+		"deep_wound": {"max_health_loss_cap": 100},
+		"disease": {"spreads": "adjacent", "fleshy": true},
+		"poisoned": {"fleshy": true},
+		"bleeding": {"fleshy": true}
+	},
+	"one_at_a_time": {"3": "stance", "19": "preparation", "25": "weapon spell"}
+}

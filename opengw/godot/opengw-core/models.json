@@ -1,0 +1,148 @@
+{
+  "_note": "Impl-owned (format data, MODEL.md 'NPC and creature models'). Foe/NPC id -> its game model: {model} = a self-contained creature (geometry + skeleton + clips in one file); {model, anim} = a body model animated by its skeleton family's animation file (male humans 16049, female 12818: composite table record 105). scale = size against the model (GUESS unless noted). Ids not listed wear the stand-in body. ref project = ref project @ 0710df3b5cb068362c61120820753e59a36dd149 (NOASSERTION).",
+  "foe35504": {
+    "model": 82023,
+    "source": "ref project studies/slice/RUN-PARADE.md (shell 82023 = foe35504 at level 1, Tad at level 0); own render check"
+  },
+  "foe35509": {
+    "model": 82023,
+    "scale": 0.6,
+    "source": "same shell as foe35504; scale GUESS"
+  },
+  "foe35518": {
+    "model": 82023,
+    "scale": 0.8,
+    "source": "same species; scale GUESS"
+  },
+  "foe35511": {
+    "model": 82023,
+    "source": "same species (GUESS: its own model not identified)"
+  },
+  "foe48828": {
+    "model": 82023,
+    "scale": 1.5,
+    "source": "same species (GUESS: its own model not identified); scale GUESS"
+  },
+  "foe19048": {
+    "model": 116366,
+    "source": "ref project content/npcs.toml lakeside_worm (protocol notes); own render check"
+  },
+  "foe45433": {
+    "model": 116647,
+    "anim": 16049,
+    "source": "ref project content/npcs.toml foe45433 (protocol notes: shell 141267 + body 116647); own render check"
+  },
+  "foe49996": {
+    "model": 116642,
+    "anim": 16049,
+    "source": "preforged, CmonMeow, commit e78d2b7, map 146 npc 1420 (shell 116226 + body 116642)"
+  },
+  "foe49994": {
+    "model": 116637,
+    "anim": 16049,
+    "source": "preforged, CmonMeow, commit e78d2b7, map 146 npc 1422 (shell 116225 + body 116637)"
+  },
+  "npc1": {
+    "items": [
+      108,
+      149,
+      150,
+      151,
+      148,
+      143
+    ],
+    "female": true,
+    "anim": 12818,
+    "bow": true,
+    "source": "COMPOSED (her NPC body is not identified): first female head + female Base armor (base art) + Simple Mask + bow, on the female animation file"
+  },
+  "npc2": {
+    "items": [
+      118,
+      91,
+      92,
+      94,
+      90,
+      93
+    ],
+    "anim": 16049,
+    "source": "COMPOSED (his NPC body is not identified): a male head + army warrior armour (public item ids) incl. helm, on the male animation file"
+  },
+  "foe19374": {
+    "model": 82017,
+    "source": "devourer (scorpion: pincers + tail); impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx"
+  },
+  "foe49998": {
+    "model": 141513,
+    "source": "devourer, same skeleton as 82017; impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx"
+  },
+  "foe49997": {
+    "model": 82017,
+    "source": "devourer; impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx"
+  },
+  "foe36980": {
+    "model": 116295,
+    "source": "bull; impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx; death = its 32fc5eaf fall (no 302c death family)"
+  },
+  "foex1": {
+    "model": 116476,
+    "source": "foex1 (hunched horned ape); impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx; death = its 32fc5eaf fall (no 302c death family)"
+  },
+  "foe18225": {
+    "model": 116476,
+    "source": "foex1; impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx"
+  },
+  "foe18224": {
+    "model": 116476,
+    "source": "foex1; impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx"
+  },
+  "foe23777": {
+    "model": 116611,
+    "source": "drake (lizard biped, long tail); impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx"
+  },
+  "foe203891": {
+    "model": 141807,
+    "source": "spider; impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx"
+  },
+  "foe19483": {
+    "model": 141458,
+    "source": "spider (the larger, spikier one); impl visual match 2026-10-14: silhouette contact sheet of the self-contained creature files (12+ bones), pre-war id cluster 116xxx/141xxx/82xxx"
+  },
+  "foe22607": {
+    "model": 62131,
+    "source": "designer-confirmed 2026-10-14 against wiki Sentient_Tree.jpg (silhouette + colours, idle and run), after the creature skeleton fix f501186; found by build (49 bones, ~146x135x209) + greenish texture among the self-contained creature files"
+  },
+  "foe11216": {
+    "model": 129924,
+    "anim": 128405,
+    "source": "designer-confirmed 2026-10-15 against the cached wiki thumbnail; geometry-only model animated by 128405 (same skeleton pairing, MODEL.md 'Pairing'), found by the pairing scan. Was the 207023 lion stand-in."
+  },
+  "foex2": {
+    "model": 129923,
+    "anim": 128347,
+    "source": "designer 2026-10-15 by look only (no cached image); geometry-only model animated by 128347 (pairing scan)"
+  },
+  "foe17279": {
+    "model": 129929,
+    "anim": 128483,
+    "source": "designer 2026-10-15 by look only (no cached image); geometry-only model animated by 128483 (pairing scan)"
+  },
+  "foe18226": {"model": 116476, "source": "same species as the matched foex1 model (GUESS: its own model not identified)"},
+  "foe65460": {"model": 82017, "source": "same species as the matched devourer model (GUESS: its own model not identified)"},
+  "foe19480": {"model": 141807, "source": "same species as the matched spider model (GUESS: its own model not identified)"},
+  "foe54654": {"model": 116797, "anim": 16049, "source": "preforged, CmonMeow, commit e78d2b7, map 145 npc 1517/1518 (shell 116378 + body 116797)"},
+  "foe54650": {"model": 116797, "anim": 16049, "source": "preforged, CmonMeow, commit e78d2b7, map 145 npc 1518/1520 (shell 116378 + body 116797)"},
+  "foe19970": {"model": 116797, "anim": 16049, "scale": 1.25, "source": "preforged, CmonMeow, commit e78d2b7, map 145 npc 1517/1520 (shell 116378 + body 116797)"},
+  "foe37813": {"model": 58082, "source": "preforged, CmonMeow, commit e78d2b7, map 145 npc 1424 (model_file 58082)"},
+  "foe37841": {"model": 58082, "source": "preforged, CmonMeow, commit e78d2b7, map 145 npc 1425 (model_file 58082)"},
+  "foe19371": {"model": 129932, "source": "preforged, CmonMeow, commit e78d2b7, map 145 npc 1417/1418 (shell 128564 + body 129932)"},
+  "foe22563": {"model": 129706, "scale": 1.25, "source": "preforged, CmonMeow, commit e78d2b7, map 161 npc 1412 (model_file 129706)"},
+  "foe22564": {"model": 129706, "source": "preforged, CmonMeow, commit e78d2b7, map 161 npc 1412/1413 (model_file 129706)"},
+  "foe22602": {"model": 129934, "source": "preforged, CmonMeow, commit e78d2b7, map 162 npc 1426 (shell 128619 + body 129934)"},
+  "foe22603": {"model": 129934, "source": "preforged, CmonMeow, commit e78d2b7, map 146 npc 1428 (shell 128619 + body 129934)"},
+  "foe6523": {"model": 314055, "source": "live snow chasm capture 20261202-084854, npc 6523 (file 314055)"},
+  "foe6522": {"model": 314095, "source": "live snow chasm capture 20261202-084854, npc 6522 (file 314095)"},
+  "foe6520": {"model": 314092, "source": "live snow chasm capture 20261202-084854, npc 6520/6521 (file 314092)"},
+  "foe6530": {"model": 207618, "anim": 207056, "source": "live snow chasm capture 20261202-084854, npc 6530 (shell 207056 + body 207618)"},
+  "foe5895": {"model": 285768, "anim": 128483, "source": "live snow chasm capture 20261202-084854, npc 5895 (shell 128483 + body 285768)"}
+}

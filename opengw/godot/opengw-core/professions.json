@@ -1,0 +1,8 @@
+[
+  {
+    "id": "ranger",
+    "name": "Ranger",
+    "primary_attribute": "Expertise",
+    "attributes": ["Expertise", "Beast Mastery", "Marksmanship", "Wilderness Survival"]
+  }
+]

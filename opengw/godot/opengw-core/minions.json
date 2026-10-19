@@ -1,0 +1,13 @@
+{
+	"armor_base": 5.0,
+	"armor_per_level": 3.75,
+	"attack_interval_s": 3.1,
+	"cap_base": 2,
+	"cap_ranks_per": 2,
+	"damage_mult": 1.0,
+	"degen_cap": 10,
+	"degen_pips": 1,
+	"degen_step_s": 20.0,
+	"health_base": 80,
+	"health_per_level": 20
+}

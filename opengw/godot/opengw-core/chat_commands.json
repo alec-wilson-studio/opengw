@@ -1,0 +1,23 @@
+{
+	"help": "List these commands",
+	"stuck": "Move to the nearest walkable ground (once every 30 s)",
+	"clear": "Clear this log",
+	"age": "How long you have been in this area and played this character",
+	"sit": "Sit down (moving, fighting or a hit stands you up; /sit again to stand)",
+	"kneel": "Kneel (as /sit: moving, fighting or a hit stands you up; /kneel again to stand)",
+	"cheer": "Cheer once",
+	"wave": "Wave once",
+	"bow": "Bow once",
+	"laugh": "Laugh once",
+	"dance": "Dance until you move (/dance again to stop)",
+	"roll": "Roll a number from 1 to N (/roll N, 100 when N is left out)",
+	"resign": "Outside a town or outpost: resign; when the whole party has, it returns to the last outpost",
+	"restorestorage": "Only when storage can't be read: load its newest backup (the last move may come back)",
+	"mod": "Dev builds: ask the builder for a data mod, e.g. /mod make run speed 400",
+	"idea": "Dev builds: send an idea to coordinator's queue, e.g. /idea a camp near the gate",
+	"bugfix": "Dev builds: ask a builder for an engine fix, e.g. /bugfix the bow hides behind the wall",
+	"status": "Dev builds: the open request and the last five",
+	"rig": "Dev builds: Rig chat on or off (/rig new starts a new thread)",
+	"cancel": "Dev builds: stop the open request",
+	"retry": "Dev builds: send a failed request again, once"
+}

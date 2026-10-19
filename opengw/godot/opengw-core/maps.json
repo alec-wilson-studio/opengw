@@ -1,0 +1,103 @@
+[
+  {
+    "id": "map146", "type": "explorable",
+    "ref_map_id": 146,
+    "ref_file_id": 113021,
+    "ref_map_id_note": "From impl's format recon (docs/formats/MAP.md section 1, public map table); the wiki does not give the client map id.",
+    "exits": ["map148", "map164", "map160", "map162", "map147", "map161"],
+    "m1a_player_spawn": "map146 side of the map148 gate (north-west gate of the city), next to npc1.",
+    "resurrection_shrines": [
+      {"id": "shrine_city_gate", "where": "Near the entrance to map148"},
+      {"id": "shrine_map146_2", "where": "In the map146 village"}
+    ],
+    "landmarks": ["the map146 village and map164", "the lake on the eastern border", "the river south of the gate (Ranger Test)", "Statue of Lyssa near the actors' stage", "Devourer cave"],
+    "foes": [
+      {"foe": "foe35504", "level": 1}, {"foe": "foe35509", "level": 0}, {"foe": "foe35511", "level": 2},
+      {"foe": "foe35518", "level": 4}, {"foe": "foe48828", "level": 0, "condition": "primary Ranger, before Ranger Test"},
+      {"foe": "foex1", "level": 1}, {"foe": "foe18225", "level": 3},
+      {"foe": "foe45433", "level": 2}, {"foe": "foe49996", "level": 1},
+      {"foe": "foe19374", "level": 1}, {"foe": "foe49998", "level": 1}, {"foe": "foe49997", "level": 0},
+      {"foe": "foe19048", "level": 0, "condition": "before The Worm Problem"}, {"foe": "foe22603", "level": 0},
+      {"foe": "foe36980", "level": 5, "condition": "until A Mesmer's Burden is completed"},
+      {"foe": "foe23777", "level": 5, "condition": "only after every party member completed their profession test"}
+    ],
+    "m1a_spawn_groups_needed": "Hand-authored positions (server-side in the original game, not in client data). Minimum for the M1a checklist: skale groups along the river + the Queen across it, one Grawl group, one Bandit group. Sources for positions: wiki map images (not scraped, text only) and the reference screenshots.",
+    "npcs_m1a": ["npc1"],
+    "npcs_later": "Many town and quest NPCs listed on the map page (Haversdan, Lina the Healer, collectors, other trainers); M1b."
+  },
+  {
+    "id": "map148",
+    "type": "outpost",
+   
+   
+    "ref_map_id": 148,
+    "ref_file_id": 113021,
+    "ref_file_note": "Same terrain file as map146 (docs/formats/MAP.md §1, public map table). Recon M1b-1 (revised after the designer's flag): the outpost is the walled town NE of npc1, on the same pathing as map146; the south-west gate is the portal. placements.json zone map148_ground bounds it (MAP.md, Pathing).",
+    "exits": ["map146", "mapx1"],
+    "rules": ["no foes the player can reach (Charr on the wall are scenery)", "no natural health regeneration in outposts", "no combat"],
+    "npcs_m1b": ["npc2"],
+    "npcs_later": "npc6, npc7, npc8, npc14, merchants (npc10, npc11, npc12), npc13 the skill trainer, city guards (patrol), townsfolk."
+  },
+  {
+    "id": "map162", "type": "explorable",
+    "ref_map_id": 162,
+    "ref_file_id": 113437,
+    "ref_file_note": "Public map table: map 162 -> file 0x1BB1D, shared with map 166 (mapx3).",
+    "exits": ["mapx3", "map146", "map161"],
+    "resurrection_shrines": [
+      {"id": "shrine_rv_map146", "where": "Near the entrance to map146, by Rownan"},
+      {"id": "shrine_rv_mapx3", "where": "Near the entrance to mapx3"}
+    ],
+    "landmarks": ["King's Watch (Statue of Melandru)", "mapx3 (north-east)", "river and lake north of the forest"]
+  },
+  {
+    "id": "map161", "type": "explorable",
+    "ref_map_id": 161,
+    "ref_file_id": 113355,
+    "ref_file_note": "Public map table lists map 161 with no file; its outpost map165 (map 165) is file 0x1BACB, and that file's terrain is the map161 wiki map (snow massif with the tower, green east strip). Its east strip overlaps map162's west edge: WF = RV + (46060, 3070) game units (pathing IoU 0.91), so the RV portal pair shares one world point.",
+    "exits": ["map165", "map146", "map162", "map145", "map160"]
+  },
+  {
+    "id": "map160", "type": "explorable",
+    "ref_map_id": 160,
+    "ref_file_id": 113190,
+    "ref_file_note": "Public map table.",
+    "exits": ["map146", "map163", "map145", "map161"]
+  },
+  {
+    "id": "map145", "type": "explorable",
+    "ref_map_id": 145,
+    "ref_file_id": 116016,
+    "ref_file_note": "Public map table.",
+    "exits": ["map164", "map160", "map161"]
+  },
+  {
+    "id": "map147", "type": "explorable",
+    "ref_map_id": 147,
+    "ref_file_id": 116025,
+    "ref_file_note": "Public map table.",
+    "exits": ["map146", "map779"]
+  },
+  {
+    "id": "map165", "type": "outpost",
+    "ref_map_id": 165,
+    "ref_file_id": 113355,
+    "ref_file_note": "Same file as map161 (both public map tables). The outpost is the walkable blob north of the tower massif (placements zone map165_ground), joined to WF's road by a narrow neck.",
+    "exits": ["map161"]
+  },
+  {
+    "id": "map163", "type": "outpost",
+    "ref_map_id": 163,
+    "ref_file_id": 113190,
+    "ref_file_note": "Same file as map160 (one public map table; another lists it alone). The outpost is the small walled patch inside the estate (placements zone map163_ground), entered from the road on its west side.",
+    "exits": ["map160"]
+  },
+  {
+    "id": "map164", "type": "outpost",
+    "ref_map_id": 164,
+    "ref_file_id": 116016,
+    "ref_file_note": "Both public tables list map 164 on map146's file 0x1B97D, but the abbey grounds have no pathing there. They are the surface strip on the east edge of map145 file (0x1C530): the wiki map145 map shows map164 and its two portals there, and that strip's pathing matches map146's abbey road at map145 = map146 + (31812, 17456) (IoU 0.66). Zone box map164_ground.",
+    "exits": ["map146", "map145"]
+  },
+  {"id": "mapx1", "type": "mission", "ref_map_id": null, "ref_file_id": 112832, "ref_file_note": "Impl, 2026-10-14: file 112832 is a smaller copy of the city area (walled town, bridge, the fountain plaza before the Academy) with rocky ground to the south; its props are mostly map146's. Taken as the mission map by elimination and layout; map id not confirmed.", "party_size": 4, "exits": ["map148"], "rules": ["mission instance: entered from npc2, returns to map148 when complete"]}
+]

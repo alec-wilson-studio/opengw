@@ -1,0 +1,113 @@
+[
+  {
+    "id": "npc1", "label": "ranger trainer", "role": "Ranger profession trainer, quest giver",
+    "species": "Human", "profession": "Ranger", "level": 2, "affiliation": "locals", "hostile": false,
+    "map": "map146",
+    "placement": "Directly outside the map148 gate in map146 (War Preparations walkthrough: 'standing directly outside'; her greeting mentions being at the city gates). Exact coordinates: hand-place from a reference screenshot.",
+    "present_if": "player is a primary Ranger AND Ranger Test not yet completed",
+    "quests_given": ["ranger_test"],
+    "greeting_summary": "Remarks on the fine day and the woods beyond the city gates; asks what brings you."
+  },
+  {
+    "id": "npc2", "label": "army quest giver", "role": "quest giver (War Preparations), mapx1 mission starter",
+    "species": "Human", "profession": "Ranger", "level": 2, "affiliation": "army", "hostile": false,
+    "map": "map148",
+    "placement": "Next to the fountain overlooking the city, in front of the gate to the mapx1. Exact coordinates: hand-place once the city is rendered (M1b-1).",
+    "quests_given": ["war_preparations", "ascalon_academy_mission"]
+  },
+  {
+    "id": "npc3", "label": "master ranger", "role": "Ranger quest giver (The Ranger's Companion)",
+    "species": "Human", "profession": "Ranger", "level": 5, "affiliation": "locals", "hostile": false,
+    "map": "map162",
+    "placement": "North-west map162, with Jarrel the Tamer and Rownan, down the road from the map146 entrance (wiki location map; Rownan page).",
+    "quests_given": ["the_rangers_companion"]
+  },
+  {
+    "id": "npc4", "label": "archery ranger", "role": "Ranger quest giver (A Test of Marksmanship)",
+    "species": "Human", "profession": "Ranger", "level": 5, "affiliation": "army", "hostile": false,
+    "map": "map162",
+    "placement": "Central map162, south of the lake on the road toward mapx3 (wiki location map).",
+    "quests_given": ["a_test_of_marksmanship"]
+  },
+  {
+    "id": "npc5", "label": "ranger guard", "role": "Ranger quest giver (Unnatural Growths)",
+    "species": "Human", "profession": "Ranger", "level": 5, "affiliation": "army", "hostile": false,
+    "map": "map161",
+    "placement": "South end of map161's green strip, reached from the map162 portal (wiki location map).",
+    "quests_given": ["unnatural_growths"]
+  },
+  {
+    "id": "npc6", "label": "prince", "role": "Prince of realm, heir to the throne",
+    "species": "Human", "profession": "Warrior", "level": 10,
+    "health": 280, "armor": {"blunt": 30, "piercing": 30, "slashing": 30, "cold": 30, "earth": 30, "fire": 30, "lightning": 30},
+    "damage": [15, 22], "attack_interval": 1.33,
+    "skills": ["Defensive Stance", "Endure Pain", "Healing Signet", "Hundred Blades"],
+    "combat_note": "mapx1 ally. Level 10 (wiki, pre-war). Health 280 and armor 30 = the Level table's base health and NPC base armor for level 10. Sword: 15-22 damage, 1.33 s per swing (wiki Sword), damage not scaled for an NPC (guess). Skills listed from the wiki but not used yet (no NPC skill bar). constants.json rurik_combat tracks the guesses.", "affiliation": "army", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "The king's heir, impatient for news of the Charr and ready to ride out against them."
+  },
+  {
+    "id": "npc7", "label": "noble", "role": "noble",
+    "species": "Human", "profession": "None", "level": 7, "affiliation": "army", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "Greets you as a good citizen and asks what he can help you with."
+  },
+  {
+    "id": "npc8", "label": "officer", "role": "army officer",
+    "species": "Human", "profession": "None", "level": 2, "affiliation": "army", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "Mentions the pleasant breeze, then tells you to keep your mind on the task at hand."
+  },
+  {
+    "id": "npc9", "label": "vanguard officer", "role": "vanguard officer",
+    "species": "Human", "profession": "Warrior", "level": 20, "affiliation": "army", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "An officer of the vanguard: the Charr are pressing and the vanguard can use every willing fighter."
+  },
+  {
+    "id": "npc10", "label": "town merchant", "role": "merchant",
+    "species": "Human", "profession": "None", "level": 2, "affiliation": "locals", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "Offers basic goods: kits, dyes, a focus."
+  },
+  {
+    "id": "npc11", "label": "weaponsmith", "role": "weaponsmith (crafting not implemented)",
+    "species": "Human", "profession": "None", "level": 2, "affiliation": "locals", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "Crafts weapons from materials and gold. (No crafting yet.)"
+  },
+  {
+    "id": "npc12", "label": "weapon customizer", "role": "weapon customizer (not implemented)",
+    "species": "Human", "profession": "None", "level": 2, "affiliation": "locals", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "Customizes weapons for their owner. (Not implemented yet.)"
+  },
+  {
+    "id": "npc13", "label": "skill trainer", "role": "skill trainer (not implemented)",
+    "species": "Human", "profession": "None", "level": 5, "affiliation": "locals", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "Trains only those who have served the vanguard; he sends you to npc9 first."
+  },
+  {
+    "id": "npc14", "label": "town crier", "role": "town crier",
+    "species": "Human", "profession": "None", "level": 2, "affiliation": "locals", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "Chats about the professions and which one might have suited him."
+  },
+  {
+    "id": "npc15", "label": "city guard", "role": "city guard",
+    "species": "Human", "profession": "Warrior", "level": 2, "affiliation": "army", "hostile": false,
+    "map": "map148",
+    "placement": "Inside the walled town; spot is an impl guess by role (wiki gives no coordinates).",
+    "greeting_summary": "Grumbles about the sun and has no time for idle questions."
+  }
+]

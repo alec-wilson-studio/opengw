@@ -1,0 +1,262 @@
+{
+	"1": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"2": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"26": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"27": {
+		"delivery": "burst",
+		"src": "area"
+	},
+	"28": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"31": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"40": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"76": {
+		"delivery": "burst",
+		"src": "area"
+	},
+	"83": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"100": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"105": {
+		"delivery": "bolt",
+		"src": "slot"
+	},
+	"109": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"115": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"135": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"153": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"156": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"171": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"172": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"180": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"186": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"193": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"194": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"197": {
+		"delivery": "burst",
+		"src": "area"
+	},
+	"200": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"213": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"214": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"220": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"222": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"229": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"230": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"235": {
+		"delivery": "burst",
+		"src": "area"
+	},
+	"237": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"247": {
+		"delivery": "burst",
+		"src": "area"
+	},
+	"248": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"252": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"281": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"288": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"296": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"299": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"307": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"322": {
+		"delivery": "none",
+		"src": "attack"
+	},
+	"330": {
+		"delivery": "none",
+		"src": "attack"
+	},
+	"331": {
+		"delivery": "none",
+		"src": "attack"
+	},
+	"336": {
+		"delivery": "none",
+		"src": "attack"
+	},
+	"346": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"379": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"382": {
+		"delivery": "none",
+		"src": "attack"
+	},
+	"384": {
+		"delivery": "none",
+		"src": "attack"
+	},
+	"394": {
+		"delivery": "none",
+		"src": "weapon"
+	},
+	"396": {
+		"delivery": "none",
+		"src": "weapon"
+	},
+	"407": {
+		"delivery": "none",
+		"src": "weapon"
+	},
+	"411": {
+		"delivery": "none",
+		"src": "target"
+	},
+	"431": {
+		"delivery": "none",
+		"src": "weapon"
+	},
+	"432": {
+		"delivery": "none",
+		"src": "weapon"
+	},
+	"436": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"446": {
+		"delivery": "self",
+		"src": "target"
+	},
+	"571": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"824": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"858": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"1038": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"1082": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"1130": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"1369": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"1374": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	},
+	"1661": {
+		"delivery": "projectile",
+		"src": "slot+wiki"
+	}
+}

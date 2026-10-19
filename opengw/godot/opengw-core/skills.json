@@ -1,0 +1,320 @@
+[
+  {
+    "id": 394,
+    "profession": "Ranger",
+    "attribute": "Marksmanship",
+    "type": "Bow attack",
+    "elite": false,
+    "energy_cost": 10,
+    "adrenaline_cost": null,
+    "activation_time": null,
+    "recharge_time": 3.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 25.0,
+        "r12": 45.0,
+        "r15": 50.0
+      }
+    ],
+    "used_by": "player",
+    "m1a": true
+  },
+  {
+    "id": 446,
+    "profession": "Ranger",
+    "attribute": "Wilderness Survival",
+    "type": "Skill",
+    "elite": false,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": 3.0,
+    "recharge_time": 10.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 3.0,
+        "r12": 9.0,
+        "r15": 10.0
+      }
+    ],
+    "used_by": "player",
+    "m1a": true
+  },
+  {
+    "id": 411,
+    "profession": "Ranger",
+    "attribute": "Beast Mastery",
+    "type": "Skill",
+    "elite": false,
+    "energy_cost": 10,
+    "adrenaline_cost": null,
+    "activation_time": 10.0,
+    "recharge_time": null,
+    "upkeep": null,
+    "scaling": [],
+    "used_by": "player",
+    "m1a": false
+  },
+  {
+    "id": 436,
+    "profession": "Ranger",
+    "attribute": "Beast Mastery",
+    "type": "Skill",
+    "elite": false,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": 1.0,
+    "recharge_time": 1.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 40.0,
+        "r12": 104.0,
+        "r15": 120.0
+      },
+      {
+        "r0": 10.0,
+        "r12": 48.0,
+        "r15": 58.0
+      }
+    ],
+    "used_by": "player",
+    "m1a": false
+  },
+  {
+    "id": 432,
+    "profession": "Ranger",
+    "attribute": "Marksmanship",
+    "type": "Preparation",
+    "elite": false,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": 2.0,
+    "recharge_time": 12.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 3.0,
+        "r12": 9.0,
+        "r15": 10.0
+      }
+    ],
+    "used_by": "player",
+    "m1a": false
+  },
+  {
+    "id": 407,
+    "profession": "Ranger",
+    "attribute": "Expertise",
+    "type": "Bow attack",
+    "elite": false,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": null,
+    "recharge_time": 3.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 10.0,
+        "r12": 34.0,
+        "r15": 40.0
+      }
+    ],
+    "used_by": "player",
+    "m1a": false
+  },
+  {
+    "id": 431,
+    "profession": "Ranger",
+    "attribute": "Wilderness Survival",
+    "type": "Preparation",
+    "elite": false,
+    "energy_cost": 10,
+    "adrenaline_cost": null,
+    "activation_time": 2.0,
+    "recharge_time": 12.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 3.0,
+        "r12": 15.0,
+        "r15": 18.0
+      }
+    ],
+    "used_by": "player",
+    "m1a": false
+  },
+  {
+    "id": 396,
+    "profession": "Ranger",
+    "attribute": null,
+    "type": "Bow attack",
+    "elite": false,
+    "energy_cost": 10,
+    "adrenaline_cost": null,
+    "activation_time": null,
+    "recharge_time": 10.0,
+    "upkeep": null,
+    "scaling": [],
+    "used_by": "player",
+    "m1a": false
+  },
+  {
+    "id": 194,
+    "profession": "Elementalist",
+    "attribute": "Fire Magic",
+    "type": "Spell",
+    "elite": false,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": 1.0,
+    "recharge_time": null,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 20.0,
+        "r12": 56.0,
+        "r15": 65.0
+      }
+    ],
+    "used_by": "foe",
+    "m1a": false
+  },
+  {
+    "id": 214,
+    "profession": "Elementalist",
+    "attribute": "Water Magic",
+    "type": "Enchantment spell",
+    "elite": false,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": 1.0,
+    "recharge_time": null,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 10.0,
+        "r12": 50.0,
+        "r15": 60.0
+      },
+      {
+        "r0": 1.0,
+        "r12": 3.0,
+        "r15": 4.0
+      }
+    ],
+    "used_by": "foe",
+    "m1a": false
+  },
+  {
+    "id": 180,
+    "profession": "Elementalist",
+    "attribute": "Energy Storage",
+    "type": "Enchantment spell",
+    "elite": false,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": 0.25,
+    "recharge_time": 20.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 0.0,
+        "r12": 1.0,
+        "r15": 1.0
+      },
+      {
+        "r0": 200.0,
+        "r12": 440.0,
+        "r15": 500.0
+      }
+    ],
+    "used_by": "foe",
+    "m1a": false
+  },
+  {
+    "id": 235,
+    "profession": "Elementalist",
+    "attribute": "Water Magic",
+    "type": "Hex spell",
+    "elite": false,
+    "energy_cost": 10,
+    "adrenaline_cost": null,
+    "activation_time": 1.0,
+    "recharge_time": 12.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 4.0,
+        "r12": 9.0,
+        "r15": 10.0
+      }
+    ],
+    "used_by": "foe",
+    "m1a": false
+  },
+  {
+    "id": 281,
+    "profession": "Monk",
+    "attribute": "Healing Prayers",
+    "type": "Spell",
+    "elite": false,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": 1.0,
+    "recharge_time": 2.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 30.0,
+        "r12": 70.0,
+        "r15": 80.0
+      }
+    ],
+    "used_by": "foe",
+    "m1a": false
+  },
+  {
+    "id": 288,
+    "profession": "Monk",
+    "attribute": "Healing Prayers",
+    "type": "Enchantment spell",
+    "elite": false,
+    "energy_cost": 10,
+    "adrenaline_cost": null,
+    "activation_time": 1.0,
+    "recharge_time": 5.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 4.0,
+        "r12": 8.0,
+        "r15": 9.0
+      }
+    ],
+    "used_by": "foe",
+    "m1a": false
+  },
+  {
+    "id": 379,
+    "profession": "Warrior",
+    "attribute": "Strength",
+    "type": "Elite stance",
+    "elite": true,
+    "energy_cost": 5,
+    "adrenaline_cost": null,
+    "activation_time": null,
+    "recharge_time": 12.0,
+    "upkeep": null,
+    "scaling": [
+      {
+        "r0": 1.0,
+        "r12": 6.0,
+        "r15": 7.0
+      }
+    ],
+    "used_by": "foe",
+    "m1a": false
+  }
+]

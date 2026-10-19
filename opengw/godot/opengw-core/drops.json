@@ -1,0 +1,95 @@
+{
+  "note": "game rolls loot server-side, so chances and gold amounts are AUTHORED GUESSES (not from the wiki). Which item each foe drops is from the wiki 'Items dropped' sections (fetched 2026-10-14). foex1: species page has no list; Grawl Necklace assumed from foe18225 (L3; L4+ drops Ornate Grawl Necklace). foe36980, foe23777: no list -> gold only.",
+  "gold": {
+    "chance": 0.4,
+    "min": 1,
+    "max": 5,
+    "note": "amount = rand(min..max) * max(1, foe level); GUESS"
+  },
+  "foes": {
+    "foe35504": [
+      {
+        "item": "Skale Fin",
+        "chance": 0.3
+      }
+    ],
+    "foe35509": [
+      {
+        "item": "Skale Fin",
+        "chance": 0.3
+      }
+    ],
+    "foe35511": [
+      {
+        "item": "Skale Fin",
+        "chance": 0.3
+      }
+    ],
+    "foe35518": [
+      {
+        "item": "Skale Fin",
+        "chance": 0.3
+      }
+    ],
+    "foe48828": [
+      {
+        "item": "Skale Fin",
+        "chance": 0.3
+      }
+    ],
+    "foe45433": [
+      {
+        "item": "Worn Belt",
+        "chance": 0.3
+      }
+    ],
+    "foe49996": [
+      {
+        "item": "Worn Belt",
+        "chance": 0.3
+      }
+    ],
+    "foe19374": [
+      {
+        "item": "Dull Carapace",
+        "chance": 0.3
+      }
+    ],
+    "foe49998": [
+      {
+        "item": "Dull Carapace",
+        "chance": 0.3
+      }
+    ],
+    "foe49997": [
+      {
+        "item": "Dull Carapace",
+        "chance": 0.3
+      }
+    ],
+    "foex1": [
+      {
+        "item": "Grawl Necklace",
+        "chance": 0.3
+      }
+    ],
+    "foe18225": [
+      {
+        "item": "Grawl Necklace",
+        "chance": 0.3
+      }
+    ],
+    "foe19048": [
+      {
+        "item": "Baked Husk",
+        "chance": 0.3
+      }
+    ],
+    "foe22603": [
+      {
+        "item": "Unnatural Seed",
+        "chance": 0.3
+      }
+    ]
+  }
+}

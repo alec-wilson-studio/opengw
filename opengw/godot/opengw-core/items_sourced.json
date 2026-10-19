@@ -1,0 +1,13 @@
+[
+  {"id": "starter_caster", "_patch": true, "arrow_flight_time_s": 0.56, "range_inches": 1248},
+  {"id": "starter_daggers", "_patch": true, "attribute": "Dagger Mastery", "customized": true, "damage_max": 3.6, "damage_min": 1.2, "double_strike": 0.02, "hits": 1, "two_handed": true},
+  {"id": "starter_scythe", "_patch": true, "attribute": "Scythe Mastery", "cleave_reach": 180, "crit_armor": 5, "damage_min": 4},
+  {"id": "starter_spear", "_patch": true, "arrow_flight_time_s": 0.6, "attribute": "Spear Mastery", "range_inches": 1004},
+  {"arrow_flight_time_s": 0, "attack_interval_s": 1.75, "attribute": "Hammer Mastery", "damage_max": 5, "damage_min": 3, "damage_type": "blunt", "id": "starter_hammer", "name": "Hammer", "range_inches": 144, "requirement": null, "slot": "weapon", "two_handed": true, "weapon_bit": 16, "weapon_type": "hammer"},
+  {"arrow_flight_time_s": 0.56, "attack_interval_s": 1.75, "attribute": null, "damage_max": 5, "damage_min": 3, "damage_type": "fire", "id": "starter_holy_rod", "name": "Monk's wand", "range_inches": 1248, "requirement": null, "slot": "weapon", "two_handed": false, "weapon_type": "caster"},
+  {"arrow_flight_time_s": 0.56, "attack_interval_s": 1.75, "attribute": null, "damage_max": 5, "damage_min": 3, "damage_type": "dark", "id": "starter_truncheon", "name": "Necromancer's wand", "range_inches": 1248, "requirement": null, "slot": "weapon", "two_handed": false, "weapon_type": "caster"},
+  {"arrow_flight_time_s": 0.56, "attack_interval_s": 1.75, "attribute": null, "damage_max": 5, "damage_min": 3, "damage_type": "chaos", "id": "starter_cane", "name": "Mesmer's wand", "range_inches": 1248, "requirement": null, "slot": "weapon", "two_handed": false, "weapon_type": "caster"},
+  {"arrow_flight_time_s": 0.56, "attack_interval_s": 1.75, "attribute": null, "damage_max": 5, "damage_min": 3, "damage_type": "fire", "id": "starter_elemental_rod", "name": "Elementalist's wand", "range_inches": 1248, "requirement": null, "slot": "weapon", "two_handed": false, "weapon_type": "caster"},
+  {"arrow_flight_time_s": 0.56, "attack_interval_s": 1.75, "attribute": null, "customized": true, "damage_max": 6, "damage_min": 3.6, "damage_type": "dark", "id": "starter_ritualist_wand", "name": "Ritualist's wand", "range_inches": 1248, "requirement": null, "slot": "weapon", "two_handed": false, "weapon_type": "caster"},
+  {"armor": 3, "attribute": null, "id": "starter_shield", "name": "Starter Shield", "offhand_type": "shield", "requirement": null, "slot": "offhand"}
+]

@@ -1,0 +1,196 @@
+{
+ "note": "Nostalgia mode eras: dated rule overrides per era (knob era_date picks the era). value = in force from date; until/then = the dated change inside the era. status: exact (dated update page), undated (current wiki value, 2005 not confirmed), inferred, gap (no source read). missing: true = no such knob yet (the module's later work). source = wiki page id of the archive.org snapshot (#date = the update section). Facts only.",
+ "eras": [
+  {
+   "id": "2005",
+   "from": "2005-04-28",
+   "to": "2005-12-31",
+   "overrides": [
+    {
+     "knob": "attack_speed_cap",
+     "value": 1.5,
+     "date": "2005-04-28",
+     "source": "Game_updates:2005#2005-09-29",
+     "status": "exact",
+     "until": "2005-09-29",
+     "then": 1.33,
+     "missing": true
+    },
+    {
+     "knob": "recharge_floor_zero",
+     "value": true,
+     "date": "2005-04-28",
+     "source": "Game_updates:2005#2005-08-25",
+     "status": "exact",
+     "until": "2005-08-25",
+     "text_only": true,
+     "missing": true
+    },
+    {
+     "knob": "spirits_affect_spirits",
+     "value": true,
+     "date": "2005-04-28",
+     "source": "Game_updates:2005#2005-08-25",
+     "status": "exact",
+     "until": "2005-08-25",
+     "text_only": true,
+     "missing": true
+    },
+    {
+     "knob": "upkeep_drop_at_regen_floor",
+     "value": false,
+     "date": "2005-04-28",
+     "source": "Game_updates:2005#2005-09-29",
+     "status": "exact",
+     "until": "2005-09-29",
+     "then": true,
+     "missing": true
+    },
+    {
+     "knob": "xp_per_skill_point",
+     "value": 20000,
+     "date": "2005-06-15",
+     "source": "Game_updates:2005#2005-09-07",
+     "status": "exact",
+     "until": "2005-09-07",
+     "then": 15000,
+     "note": "before 2005-06-15 the requirement rose per point (text only, Game_updates:2005#2005-06-15)"
+    },
+    {
+     "knob": "attribute_refund_free",
+     "value": false,
+     "date": "2005-04-28",
+     "source": "Game_updates:2005#2005-09-07",
+     "status": "exact",
+     "until": "2005-09-07",
+     "then": true,
+     "missing": true
+    },
+    {
+     "knob": "tournament_party_min",
+     "value": 5,
+     "date": "2005-04-28",
+     "source": "Game_updates:2005#2005-06-29",
+     "status": "exact",
+     "until": "2005-06-29",
+     "then": 8,
+     "missing": true
+    },
+    {
+     "knob": "ascension_xp_rule",
+     "value": null,
+     "date": "2005-06-15",
+     "source": "Game_updates:2005#2005-06-15",
+     "status": "exact",
+     "text_only": true,
+     "missing": true
+    },
+    {
+     "knob": "shrine_respawn_together",
+     "value": false,
+     "date": "2005-04-28",
+     "source": "Game_updates:2005#2005-08-25",
+     "status": "exact",
+     "until": "2005-08-25",
+     "then": true,
+     "text_only": true,
+     "missing": true
+    },
+    {
+     "knob": "death_penalty_per_death",
+     "value": 15,
+     "date": "2005-04-28",
+     "source": "Death_Penalty",
+     "status": "undated",
+     "note": "current page value; no 2005 date on the page"
+    },
+    {
+     "knob": "death_penalty_cap",
+     "value": 60,
+     "date": "2005-04-28",
+     "source": "Death_Penalty",
+     "status": "undated",
+     "note": "current page value; no 2005 date on the page"
+    },
+    {
+     "knob": "morale_cap",
+     "value": 10,
+     "date": "2005-04-28",
+     "source": "Morale",
+     "status": "undated",
+     "note": "current page value; whether PvE morale existed in 2005 is not on the pages read"
+    },
+    {
+     "knob": "level_cap",
+     "value": 20,
+     "date": "2005-04-28",
+     "source": "Level",
+     "status": "undated",
+     "missing": true
+    },
+    {
+     "knob": "hard_mode",
+     "value": false,
+     "date": "2005-04-28",
+     "source": "Hard_mode",
+     "status": "exact",
+     "note": "introduced 2007-04-19",
+     "missing": true
+    },
+    {
+     "knob": "pve_only_skills",
+     "value": false,
+     "date": "2005-04-28",
+     "source": "PvE-only_skill",
+     "status": "inferred",
+     "note": "page dates PvE-only skill additions 2007-06-15 and later; none before 2006",
+     "missing": true
+    },
+    {
+     "knob": "heroes",
+     "value": false,
+     "date": "2005-04-28",
+     "source": "Hero",
+     "status": "gap",
+     "note": "page fetch 403; 0 hero-party lines in the 48 2005 updates (henchmen only)",
+     "missing": true
+    },
+    {
+     "knob": "titles",
+     "value": false,
+     "date": "2005-04-28",
+     "source": "Title",
+     "status": "gap",
+     "note": "page fetch 403",
+     "missing": true
+    },
+    {
+     "knob": "mounts",
+     "value": false,
+     "date": "2005-04-28",
+     "source": null,
+     "status": "gap",
+     "note": "no source read",
+     "missing": true
+    },
+    {
+     "knob": "party_size_default",
+     "value": null,
+     "date": "2005-04-28",
+     "source": "Party_size",
+     "status": "gap",
+     "note": "page fetch 404; per-area sizes not read"
+    },
+    {
+     "knob": "presearing_level_cap",
+     "value": null,
+     "date": "2005-04-28",
+     "source": "Level",
+     "status": "gap",
+     "note": "not on the page read",
+     "missing": true
+    }
+   ]
+  }
+ ]
+}

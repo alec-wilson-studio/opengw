@@ -1,0 +1,93 @@
+[
+  {
+    "id": "ranger_test", "name": "Ranger Test", "type": "primary", "giver": "npc1", "map": "map146",
+    "requires": {"campaign": "Prophecies", "primary_profession": "Ranger", "region": "pre-Searing"},
+    "preceded_by": "war_preparations",
+    "objectives": [
+      {"id": "kill_queen", "text_summary": "Kill the River Skale Queen.", "target": "foe48828", "count": 1, "spawn_with_quest": true},
+      {"id": "return", "text_summary": "Return to Artemis for the reward.", "target": "npc1"}
+    ],
+    "on_accept": {"grant_skills": [394, 446]},
+    "reward": {"xp": 500, "skills": [394, 446]},
+    "reward_note": "Skill ids 394 = Power Shot, 446 = Troll Unguent. Ranger (pre-Searing) lists them as 'acquired upon accepting quest'; the Ranger Test page lists them under Reward. M1a grants on accept (so they can be used on the Queen) and re-granting on completion is a no-op. 25 gold is Reforged Mode only: omitted.",
+    "dialogue_summary": {
+      "offer": "Artemis: skale by the river road are hunting people to feed their queen. Scare the skale into the woods and they will lead you to her; kill her and report back.",
+      "accept": "Player agrees.",
+      "decline": "Player says they are not ready.",
+      "in_progress": "Artemis encourages the player: scare the skale into the woods, follow them to the queen, kill her, come back.",
+      "complete": "Artemis says Sir Tydus was right about the player, entrusts them with skills, and says Haversdan will arrive for further guidance."
+    },
+    "walkthrough_summary": "Head south to the river; the River Skale Queen is on the far side.",
+    "foes": ["foe35504", "foe35509", "foe48828"],
+    "followed_by": ["further_adventures", "adventure_with_an_ally", "unsettling_rumors", "a_second_profession"]
+  },
+  {
+    "id": "war_preparations", "name": "War Preparations", "type": "primary", "giver": "npc2", "map": "map148", "m1a": false,
+    "objectives": [{"id": "talk_trainer", "text_summary": "Leave Ascalon City and talk to the profession trainer outside the gate.", "target": "npc1"}],
+    "reward": {"xp": 250},
+    "note": "M1b (needs Ascalon City). In M1a the player starts at the gate with this quest treated as done.",
+    "dialogue_summary": {
+      "offer": "Sir Tydus: he has been looking for the player. The king is launching a new offensive against the Charr, but the player needs training first. Go out the city's south-west gate into Lakeside County, where the profession trainer is waiting.",
+      "accept": "Player thanks Tydus and sets off.",
+      "decline": "Player admits they are afraid to fight.",
+      "in_progress": "Tydus repeats: the trainer waits in Lakeside County, through the south-west gate.",
+      "complete": "Artemis greets the new Ranger recruit, promises hands-on bow practice, and mentions traps, animal companions and nature rituals still to learn."
+    }
+  },
+  {
+    "id": "the_rangers_companion", "name": "The Ranger's Companion", "type": "secondary", "giver": "npc3", "map": "map162",
+    "requires": {"campaign": "Prophecies", "primary_profession": "Ranger", "region": "pre-Searing"},
+    "preceded_by": "ranger_test",
+    "objectives": [
+      {"id": "charm_stalker", "text_summary": "Find the shrine of Melandru in the woods and charm one of Melandru's Stalkers.", "target": "foe11216", "charm": true},
+      {"id": "return", "text_summary": "Return to Master Ranger Nente for your reward.", "target": "npc3"}
+    ],
+    "on_accept": {"grant_skills": [411, 436, 446]},
+    "reward": {"xp": 250},
+    "reward_note": "Starter Bow on accept is not modelled (no gear yet). Charming any other animal stalls the quest (wiki Notes). The 'find the shrine' step is folded into the charm step (no statue placed).",
+    "dialogue_summary": {
+      "offer": "Nente: earning an animal's trust is one of a ranger's joys. So close to Melandru's shrine only a stalker is fitting; follow the path, charm one, then come back.",
+      "accept": "Player agrees.",
+      "decline": "Player says not now.",
+      "in_progress": "Nente: find the stalkers by Melandru's shrine and charm one.",
+      "complete": "Nente is pleased with the new companion and praises the player."
+    }
+  },
+  {
+    "id": "a_test_of_marksmanship", "name": "A Test of Marksmanship", "type": "secondary", "giver": "npc4", "map": "map162",
+    "requires": {"campaign": "Prophecies", "primary_profession": "Ranger", "region": "pre-Searing"},
+    "objectives": [
+      {"id": "kill_worms", "text_summary": "Follow the ridge east and kill the Plague Worms in time.", "target": "foe19048", "count": 5, "time_limit": 90, "spawn_with_quest": true},
+      {"id": "return", "text_summary": "Return to Ivor Trueshot for your reward.", "target": "npc4"}
+    ],
+    "on_accept": {"grant_skills": [432, 407]},
+    "reward": {"xp": 250},
+    "reward_note": "Skills stay if the timer runs out (wiki Notes). 50 gold is Reforged Mode only: omitted. Starter Bow on accept not modelled.",
+    "dialogue_summary": {
+      "offer": "Ivor: nothing matters more to a ranger than the bow. Prove your potential: east along the ridge, kill the plague worm colony in the time allowed. He lends two marksman skills for it.",
+      "accept": "Player likes a good challenge.",
+      "decline": "Player has no time for games.",
+      "in_progress": "Ivor: hurry east to the worms; no extra time for standing around.",
+      "complete": "Ivor is impressed and says the player could become a real ranger."
+    }
+  },
+  {
+    "id": "unnatural_growths", "name": "Unnatural Growths", "type": "secondary", "giver": "npc5", "map": "map161",
+    "requires": {"campaign": "Prophecies", "primary_profession": "Ranger", "region": "pre-Searing"},
+    "objectives": [
+      {"id": "find_root", "text_summary": "Go to the falls to the west and destroy Large Aloe Seeds until you find an aloe root.", "target": "foex4", "item": "Aloe Root", "chance": 1.0},
+      {"id": "return", "text_summary": "Take the aloe root back to Aidan.", "target": "npc5"}
+    ],
+    "on_accept": {"grant_skills": [431, 396]},
+    "reward": {"xp": 250},
+    "reward_note": "Aloe Root drops 100% from Large Aloe Seeds in Wizard's Folly while the quest is not done (wiki Aloe Root and Large Aloe Seed pages). 50 gold is Reforged Mode only: omitted.",
+    "dialogue_summary": {
+      "offer": "Aidan suspects the wizard's tower experiments are warping the plants. He asks for a root sample from the aloes by the western falls, and gives two skills that work well together against them.",
+      "accept": "Player agrees.",
+      "decline": "Player says not now.",
+      "in_progress": "Aidan: the aloes are by the falls to the west; bring a root.",
+      "complete": "Aidan takes the root and thanks the player."
+    }
+  },
+  {"id": "ascalon_academy_mission", "name": "Ascalon Academy", "type": "mission", "giver": "npc2", "map": "map148", "enter": "mapx1", "fail": ["party_wipe", "npc_dead:npc6"], "scene": [{"camera": [4900, 600, 300, 0], "text": "offer", "secs": 4}, {"camera": [5582, 1182, 200, 90], "text": "in_progress", "secs": 3}], "objectives": [{"id": "briefing", "text_summary": "Listen to Prince Rurik's briefing.", "target": "npc6"}, {"id": "approach", "type": "enter", "text_summary": "Follow the trail south to the old bunker.", "box": [8000, -18800, 9400, -17200], "spawns": ["foe10879"]}, {"id": "bunker", "text_summary": "Go to the old bunker with Prince Rurik and defeat Vatlaaw Doomtooth and his grawl.", "target": "foe10879", "time_limit": 1200}], "bonus": [{"id": "trail", "type": "kill", "target": "foex1", "count": 4, "text_summary": "Defeat four grawl on the trail.", "reward": {"xp": 100}}], "reward": {"xp": 0}, "on_complete": {"zone": "map148", "arrive": [9100, 8800, 0], "delay": 5.0}, "dialogue_summary": {"offer": "Sir Tydus: the Academy's students are ready for a real test. Prince Rurik is leading a patrol to the old bunker, where a Charr has gathered grawl. Join him.", "in_progress": "Prince Rurik: stay close; the old bunker lies south of the Academy.", "complete": "Prince Rurik: the bunker is clear, and the Academy has proven itself. (The Searing that follows in the original game is not implemented yet.)"}, "gaps": ["requires a secondary profession in the original game: not implemented, offered after War Preparations instead", "reward XP not stated on the page", "completing the mission triggers the Searing in the original game: not implemented, returns to Ascalon City"], "after_quest": "war_preparations", "disabled": "impl 2026-10-14: test fails (Rurik dies to the first grawl group: npc record has no health, creature damage); off until tuned"}
+]

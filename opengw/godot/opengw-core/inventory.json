@@ -1,0 +1,15 @@
+{
+  "stack_max": 250,
+  "stackable": [
+    "Skale Fin",
+    "Worn Belt",
+    "Dull Carapace",
+    "Grawl Necklace",
+    "Baked Husk",
+    "Unnatural Seed",
+    "Aloe Root",
+    "Small Girl's Cape",
+    "Vial of Dye [Gray]"
+  ],
+  "note": "Item stacking page: stackable items hold up to 250 per slot (trophies, dyes, certain quest items, materials, consumables, ...). Everything else (weapons, shields, armour, focus items, kits) takes one slot each. Aloe Root and Small Girl's Cape say 'Stackable Yes' on their pages."
+}

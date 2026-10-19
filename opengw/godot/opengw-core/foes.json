@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "foe35504",
+    "label": "foe 1 Elementalist",
+    "wiki": 35504,
+    "level": 1,
+    "profession": "Elementalist",
+    "species": "Skale",
+    "health": 70,
+    "armor": {
+      "blunt": 4,
+      "piercing": 4,
+      "slashing": 4,
+      "cold": 4,
+      "earth": 4,
+      "fire": 4,
+      "lightning": 4
+    },
+    "skills": [],
+    "behavior": "Passive: does not attack unless attacked (like most pre-war skale).",
+    "spawn": "Groups along the river south of the map148 gate (Ranger Test walkthrough).",
+    "boss_for_quest": null,
+    "gaps": []
+  },
+  {
+    "id": "foe35509",
+    "label": "foe 0 Elementalist",
+    "wiki": 35509,
+    "level": 0,
+    "profession": "Elementalist",
+    "species": "Skale",
+    "health": 35,
+    "armor": {
+      "blunt": 1,
+      "piercing": 1,
+      "slashing": 1,
+      "cold": 1,
+      "earth": 1,
+      "fire": 1,
+      "lightning": 1
+    },
+    "skills": [],
+    "behavior": "Passive unless attacked or near a foe35511. Only found among foe35504.",
+    "spawn": "Mixed into foe35504 groups.",
+    "boss_for_quest": null,
+    "gaps": []
+  },
+  {
+    "id": "foe35511",
+    "label": "foe 2 Elementalist",
+    "wiki": 35511,
+    "level": 2,
+    "profession": "Elementalist",
+    "species": "Skale",
+    "health": 120,
+    "armor": {
+      "blunt": 6,
+      "piercing": 6,
+      "slashing": 6,
+      "cold": 6,
+      "earth": 6,
+      "fire": 6,
+      "lightning": 6
+    },
+    "skills": [],
+    "behavior": "Aggressive. On aggro, makes foe35504 and Tads around each party member attack too.",
+    "spawn": "Always among foe35504 groups.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe35518",
+    "label": "foe 4 Elementalist",
+    "wiki": 35518,
+    "level": 4,
+    "profession": "Elementalist",
+    "species": "Skale",
+    "health": 100,
+    "armor": {
+      "blunt": 40,
+      "piercing": 40,
+      "slashing": 40,
+      "cold": 40,
+      "earth": 40,
+      "fire": 40,
+      "lightning": 40
+    },
+    "skills": [
+      [
+        "skill 180",
+        "Energy Storage 0"
+      ],
+      [
+        "skill 214",
+        "Water Magic 5"
+      ]
+    ],
+    "behavior": "Extended aggro range; heals with skill 180, spams skill 214.",
+    "spawn": "map146 (location image on wiki page; exact spot not in text).",
+    "boss_for_quest": null,
+    "skill_ids": [180, 204, 214],
+    "gaps": []
+  },
+  {
+    "id": "foe48828",
+    "label": "foe 0 Elementalist",
+    "wiki": 48828,
+    "level": 0,
+    "profession": "Elementalist",
+    "species": "Skale",
+    "health": null,
+    "armor": {
+      "blunt": 0,
+      "piercing": 0,
+      "slashing": 0,
+      "cold": 0,
+      "earth": 0,
+      "fire": 0,
+      "lightning": 0
+    },
+    "skills": [],
+    "behavior": "Passive until attacked. No natural health regeneration out of combat.",
+    "spawn": "Only during Ranger Test, for a primary Ranger. Across (south of) the river; fleeing skale lead to her in the woods (quest dialogue summary).",
+    "boss_for_quest": "ranger_test",
+    "skill_ids": [211, 222, 223],
+    "gaps": [
+      "health: unknown (level 0 has no table value)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foex1",
+    "label": "foe 1 Ranger Warrior",
+    "level": 1,
+    "profession": "Ranger Warrior",
+    "species": "Grawl",
+    "health": 80,
+    "armor": {
+      "blunt": 3,
+      "piercing": 3,
+      "slashing": 3,
+      "cold": 3,
+      "earth": 3,
+      "fire": 3,
+      "lightning": 3
+    },
+    "skills": [],
+    "behavior": "Found in groups with Grawl Longspears (and Shamans elsewhere).",
+    "spawn": "map146; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe18225",
+    "label": "foe 3 Ranger",
+    "wiki": 18225,
+    "level": 3,
+    "profession": "Ranger",
+    "species": "Grawl",
+    "health": 140,
+    "armor": {
+      "blunt": 9,
+      "piercing": 9,
+      "slashing": 9,
+      "cold": 9,
+      "earth": 9,
+      "fire": 9,
+      "lightning": 9
+    },
+    "skills": [],
+    "behavior": "Ranged (spear). Usually groups of three. Level 3 version has no skills (skills start at 4).",
+    "spawn": "map146; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe45433",
+    "label": "foe 2 Warrior",
+    "wiki": 45433,
+    "level": 2,
+    "profession": "Warrior",
+    "species": "Human",
+    "health": 120,
+    "armor": {
+      "blunt": 11,
+      "piercing": 11,
+      "slashing": 11,
+      "cold": 11,
+      "earth": 11,
+      "fire": 11,
+      "lightning": 11
+    },
+    "skills": [],
+    "behavior": "Melee; hammer that looks like a staff (blunt damage). Has natural health regeneration.",
+    "spawn": "Roams the countryside; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe49996",
+    "label": "foe 1 Elementalist",
+    "wiki": 49996,
+    "level": 1,
+    "profession": "Elementalist",
+    "species": "Human",
+    "health": 100,
+    "armor": {
+      "blunt": 2,
+      "piercing": 2,
+      "slashing": 2,
+      "cold": 2,
+      "earth": 2,
+      "fire": 2,
+      "lightning": 2
+    },
+    "skills": [
+      [
+        "skill 194",
+        "Fire Magic 0"
+      ]
+    ],
+    "behavior": "Caster; skill 194 is dangerous to new characters. No natural health regeneration.",
+    "spawn": "With Bandit Raiders; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [190, 193, 194],
+    "gaps": []
+  },
+  {
+    "id": "foe19374",
+    "label": "foe 1 Warrior",
+    "wiki": 19374,
+    "level": 1,
+    "profession": "Warrior",
+    "species": "Devourer",
+    "health": 80,
+    "armor": {
+      "blunt": 10,
+      "piercing": 10,
+      "slashing": 10,
+      "cold": -10,
+      "earth": 10,
+      "fire": 10,
+      "lightning": 10
+    },
+    "skills": [],
+    "behavior": "Melee. No health regeneration out of combat in pre-war.",
+    "spawn": "Often accompanied by Lash Devourers; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [322, 329, 335, 337, 344, 347],
+    "gaps": []
+  },
+  {
+    "id": "foe49998",
+    "label": "foe 1",
+    "wiki": 49998,
+    "level": 1,
+    "profession": null,
+    "species": "Devourer",
+    "health": 80,
+    "armor": {
+      "blunt": 3,
+      "piercing": 3,
+      "slashing": 3,
+      "cold": 3,
+      "earth": 3,
+      "fire": 3,
+      "lightning": 3
+    },
+    "skills": [],
+    "behavior": "Ranged attacker, no skills. Level 1 version has no out-of-combat regeneration.",
+    "spawn": "Accompanies Carrion Devourers.",
+    "boss_for_quest": null,
+    "gaps": [
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe49997",
+    "label": "foe 0",
+    "wiki": 49997,
+    "level": 0,
+    "profession": null,
+    "species": "Devourer",
+    "health": 10,
+    "armor": {
+      "blunt": 10,
+      "piercing": 10,
+      "slashing": 10,
+      "cold": -10,
+      "earth": 10,
+      "fire": 10,
+      "lightning": 10
+    },
+    "skills": [],
+    "behavior": "Ambush: lies underground, surfaces to attack when prey approaches.",
+    "spawn": "The Devourer cave in map146.",
+    "boss_for_quest": null,
+    "gaps": []
+  },
+  {
+    "id": "foe19048",
+    "label": "foe 0 Ranger",
+    "wiki": 19048,
+    "level": 0,
+    "profession": "Ranger",
+    "species": "Worm",
+    "health": 50,
+    "armor": {
+      "blunt": 0,
+      "piercing": 0,
+      "slashing": 0,
+      "cold": 0,
+      "earth": 0,
+      "fire": 0,
+      "lightning": 0
+    },
+    "skills": [],
+    "behavior": "Does not attack by default, cannot move. Burrows/surfaces like other worms. Shoots arrows (shortbow range). Takes heavy damage from piercing.",
+    "spawn": "Field directly north-east of map164, before The Worm Problem quest.",
+    "boss_for_quest": null,
+    "gaps": [
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe22603",
+    "label": "foe 0 Monk",
+    "wiki": 22603,
+    "level": 0,
+    "profession": "Monk",
+    "species": "Plant",
+    "health": 5,
+    "armor": {
+      "blunt": 3,
+      "piercing": 3,
+      "slashing": -37,
+      "cold": 3,
+      "earth": 3,
+      "fire": -37,
+      "lightning": 3
+    },
+    "skills": [
+      [
+        "skill 281",
+        "Healing Prayers 0"
+      ],
+      [
+        "skill 288",
+        "Healing Prayers 0"
+      ]
+    ],
+    "behavior": "Never attacks, even in retaliation. Lives underground.",
+    "spawn": "map146; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [281, 288],
+    "gaps": []
+  },
+  {
+    "id": "foe36980",
+    "label": "foe 5 Warrior",
+    "wiki": 36980,
+    "level": 5,
+    "profession": "Warrior",
+    "species": "Beast",
+    "health": 80,
+    "armor": {
+      "blunt": 120,
+      "piercing": 120,
+      "slashing": 120,
+      "cold": 120,
+      "earth": 120,
+      "fire": 120,
+      "lightning": 120
+    },
+    "skills": [
+      [
+        "skill 379",
+        "elite"
+      ]
+    ],
+    "behavior": "'Bill', Old Mac's bull. Cannot be charmed. Very high armor, low health. Present until A Mesmer's Burden is completed (so always, for a Ranger in M1a). Corpse never disappears.",
+    "spawn": "On the village road (map146 dialogue).",
+    "boss_for_quest": null,
+    "skill_ids": [379],
+    "gaps": []
+  },
+  {
+    "id": "foe23777",
+    "label": "foe 5 Elementalist",
+    "wiki": 23777,
+    "level": 5,
+    "profession": "Elementalist",
+    "species": "Dragon",
+    "health": 180,
+    "armor": {
+      "blunt": 35,
+      "piercing": 35,
+      "slashing": 35,
+      "cold": 55,
+      "earth": 35,
+      "fire": 35,
+      "lightning": -5
+    },
+    "skills": [
+      [
+        "skill 235",
+        "Water Magic 9-11"
+      ]
+    ],
+    "behavior": "Higher level than most pre-war foes.",
+    "spawn": "Only appears once every party member has completed their primary profession test (so after Ranger Test in M1a). Location image on wiki page; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [213, 229, 235],
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe203891",
+    "label": "foe 2 Ranger",
+    "wiki": 203891,
+    "level": 2,
+    "profession": "Ranger",
+    "species": "Arachnid",
+    "health": 120,
+    "armor": {
+      "blunt": 6,
+      "piercing": 6,
+      "slashing": 6,
+      "cold": 6,
+      "earth": 6,
+      "fire": 6,
+      "lightning": 6
+    },
+    "skills": [],
+    "behavior": "Melee. Hostile in map162 (neutral in map160).",
+    "spawn": "map162 woods; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe19483",
+    "label": "foe 2 Ranger",
+    "wiki": 19483,
+    "level": 2,
+    "profession": "Ranger",
+    "species": "Arachnid",
+    "health": 120,
+    "armor": {
+      "blunt": 6,
+      "piercing": 6,
+      "slashing": 6,
+      "cold": 6,
+      "earth": 6,
+      "fire": 6,
+      "lightning": 6
+    },
+    "skills": [],
+    "behavior": "Green arrow-like attack trail, but no poison.",
+    "spawn": "map162 woods (levels 2-3); exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe18224",
+    "label": "foe 2 Monk",
+    "wiki": 18224,
+    "level": 2,
+    "profession": "Monk",
+    "species": "Grawl",
+    "health": 120,
+    "armor": {
+      "blunt": 6,
+      "piercing": 6,
+      "slashing": 6,
+      "cold": 6,
+      "earth": 6,
+      "fire": 6,
+      "lightning": 6
+    },
+    "skills": [],
+    "behavior": "Caster that travels with other foex1 (healing skills only appear later in the game).",
+    "spawn": "With foex1 groups; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [280, 291, 292],
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe49994",
+    "label": "foe 3 Warrior",
+    "wiki": 49994,
+    "level": 3,
+    "profession": "Warrior",
+    "species": "Human",
+    "health": 140,
+    "armor": {
+      "blunt": 15,
+      "piercing": 15,
+      "slashing": 15,
+      "cold": 15,
+      "earth": 15,
+      "fire": 15,
+      "lightning": 15
+    },
+    "skills": [],
+    "behavior": "Staff, blunt damage. Groups of two or three bandits, often blocking the road.",
+    "spawn": "map162 roads; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe22602",
+    "label": "foe 0 Monk",
+    "wiki": 22602,
+    "level": 0,
+    "profession": "Monk",
+    "species": "Plant",
+    "health": 50,
+    "armor": {
+      "blunt": 3,
+      "piercing": 3,
+      "slashing": -37,
+      "cold": 3,
+      "earth": 3,
+      "fire": -37,
+      "lightning": 3
+    },
+    "skills": [],
+    "behavior": "Never attacks, even in retaliation (wiki). Plant; shields itself at low health (skill not modelled). No natural health regeneration.",
+    "spawn": "With Aloe Seeds; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [288, 299],
+    "gaps": []
+  },
+  {
+    "id": "foe22607",
+    "label": "foe 5",
+    "wiki": 22607,
+    "level": 5,
+    "profession": null,
+    "species": null,
+    "health": 180,
+    "armor": {
+      "blunt": 15,
+      "piercing": 15,
+      "slashing": 15,
+      "cold": 15,
+      "earth": 15,
+      "fire": 15,
+      "lightning": 15
+    },
+    "skills": [],
+    "behavior": "Slow tree creature; the only one on this side of the wall.",
+    "spawn": "South-east corner of map162 (map page notes).",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe11216",
+    "label": "foe 5",
+    "wiki": 11216,
+    "level": 5,
+    "profession": null,
+    "species": "Charmable animal",
+    "health": 180,
+    "armor": {
+      "blunt": 15,
+      "piercing": 15,
+      "slashing": 15,
+      "cold": 15,
+      "earth": 15,
+      "fire": 15,
+      "lightning": 15
+    },
+    "skills": [],
+    "behavior": "Charmable animal, slashing damage. Turns hostile while being charmed (The Ranger's Companion).",
+    "spawn": "Roams around the Statue of Melandru, south of npc3.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foex2",
+    "label": "foe 3",
+    "level": 3,
+    "profession": null,
+    "species": "Charmable animal",
+    "health": 140,
+    "armor": {
+      "blunt": 9,
+      "piercing": 9,
+      "slashing": 9,
+      "cold": 9,
+      "earth": 9,
+      "fire": 9,
+      "lightning": 9
+    },
+    "skills": [],
+    "behavior": "Charmable animal.",
+    "spawn": "map162 (The Bear Hunters); exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe17279",
+    "label": "foe 2",
+    "wiki": 17279,
+    "level": 2,
+    "profession": null,
+    "species": "Charmable animal",
+    "health": 120,
+    "armor": {
+      "blunt": 6,
+      "piercing": 6,
+      "slashing": 6,
+      "cold": 6,
+      "earth": 6,
+      "fire": 6,
+      "lightning": 6
+    },
+    "skills": [],
+    "behavior": "Charmable animal.",
+    "spawn": "map162; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe22563",
+    "label": "foe 1 Elementalist",
+    "wiki": 22563,
+    "level": 1,
+    "profession": "Elementalist",
+    "species": "Elemental",
+    "health": 80,
+    "armor": {
+      "blunt": 4,
+      "piercing": 4,
+      "slashing": 4,
+      "cold": 4,
+      "earth": 4,
+      "fire": 4,
+      "lightning": 4
+    },
+    "skills": [],
+    "behavior": "Very slow attacks (about 4.6 s per hit).",
+    "spawn": "map160; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [167, 176],
+    "gaps": []
+  },
+  {
+    "id": "foe22564",
+    "label": "foe 3 Warrior",
+    "wiki": 22564,
+    "level": 3,
+    "profession": "Warrior",
+    "species": "Elemental",
+    "health": 140,
+    "armor": {
+      "blunt": -30,
+      "piercing": 10,
+      "slashing": 10,
+      "cold": 10,
+      "earth": 10,
+      "fire": 10,
+      "lightning": 10
+    },
+    "skills": [],
+    "behavior": "Very slow attacks (about 4.6 s per hit). Hostile to foex1.",
+    "spawn": "map160; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe18226",
+    "label": "foe 1 Ranger",
+    "wiki": 18226,
+    "level": 1,
+    "profession": "Ranger",
+    "species": "Grawl",
+    "health": 80,
+    "armor": {
+      "blunt": 3,
+      "piercing": 3,
+      "slashing": 3,
+      "cold": 3,
+      "earth": 3,
+      "fire": 3,
+      "lightning": 3
+    },
+    "skills": [],
+    "behavior": "Same as a normal Grawl.",
+    "spawn": "map160; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe16912",
+    "label": "foe 8 Warrior Elementalist",
+    "wiki": 16912,
+    "level": 8,
+    "profession": "Warrior Elementalist",
+    "species": "Not specified",
+    "health": 240,
+    "armor": {
+      "blunt": 24,
+      "piercing": 24,
+      "slashing": 24,
+      "cold": 24,
+      "earth": 24,
+      "fire": 24,
+      "lightning": 24
+    },
+    "skills": [],
+    "behavior": "Charr melee (axe). Far above a fresh pre-war character.",
+    "spawn": "map147; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe19255",
+    "label": "foe 8 Ranger",
+    "wiki": 19255,
+    "level": 8,
+    "profession": "Ranger",
+    "species": "Not specified",
+    "health": 240,
+    "armor": {
+      "blunt": 41,
+      "piercing": 41,
+      "slashing": 41,
+      "cold": 41,
+      "earth": 41,
+      "fire": 41,
+      "lightning": 41
+    },
+    "skills": [],
+    "behavior": "Charr ranged (bow).",
+    "spawn": "map147; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [398, 431],
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe19258",
+    "label": "foe 7 Monk Warrior",
+    "wiki": 19258,
+    "level": 7,
+    "profession": "Monk Warrior",
+    "species": "Not specified",
+    "health": 220,
+    "armor": {
+      "blunt": 23,
+      "piercing": 23,
+      "slashing": 23,
+      "cold": 23,
+      "earth": 23,
+      "fire": 23,
+      "lightning": 23
+    },
+    "skills": [],
+    "behavior": "Charr caster.",
+    "spawn": "map147; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [252, 262, 280, 292, 296],
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foex3",
+    "label": "foe 2",
+    "level": 2,
+    "profession": null,
+    "species": "Charmable animal",
+    "health": 120,
+    "armor": {
+      "blunt": 6,
+      "piercing": 6,
+      "slashing": 6,
+      "cold": 6,
+      "earth": 6,
+      "fire": 6,
+      "lightning": 6
+    },
+    "skills": [],
+    "behavior": "Charmable animal; blunt damage.",
+    "spawn": "map147; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe19480",
+    "label": "foe 2 Ranger",
+    "wiki": 19480,
+    "level": 2,
+    "profession": "Ranger",
+    "species": "Arachnid",
+    "health": 120,
+    "armor": {
+      "blunt": 6,
+      "piercing": 6,
+      "slashing": 6,
+      "cold": 6,
+      "earth": 6,
+      "fire": 6,
+      "lightning": 6
+    },
+    "skills": [],
+    "behavior": "Spider of the catacomb tunnels.",
+    "spawn": "map145; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe65460",
+    "label": "foe 2 Warrior",
+    "wiki": 65460,
+    "level": 2,
+    "profession": "Warrior",
+    "species": "Devourer",
+    "health": 120,
+    "armor": {
+      "blunt": 10,
+      "piercing": 10,
+      "slashing": 10,
+      "cold": -10,
+      "earth": 10,
+      "fire": 10,
+      "lightning": 10
+    },
+    "skills": [],
+    "behavior": "Devourer.",
+    "spawn": "map145; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe1953",
+    "label": "foe 1",
+    "wiki": 1953,
+    "level": 1,
+    "profession": null,
+    "species": null,
+    "health": 100,
+    "armor": {
+      "blunt": 3,
+      "piercing": 3,
+      "slashing": 3,
+      "cold": 3,
+      "earth": 3,
+      "fire": 3,
+      "lightning": 3
+    },
+    "skills": [],
+    "behavior": "Caster foe1953.",
+    "spawn": "map145 (large gathering behind Necromancer Munne).",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe19371",
+    "label": "foe 3 Mesmer",
+    "wiki": 19371,
+    "level": 3,
+    "profession": "Mesmer",
+    "species": "Gargoyle",
+    "health": 140,
+    "armor": {
+      "blunt": 8,
+      "piercing": 8,
+      "slashing": 8,
+      "cold": 48,
+      "earth": 8,
+      "fire": 8,
+      "lightning": 8
+    },
+    "skills": [],
+    "behavior": "Caster foe1953.",
+    "spawn": "map145; exact spot not in text.",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe37813",
+    "label": "foe 3 Necromancer",
+    "wiki": 37813,
+    "level": 3,
+    "profession": "Necromancer",
+    "species": "Nightmare",
+    "health": 140,
+    "armor": {
+      "blunt": 9,
+      "piercing": 9,
+      "slashing": 9,
+      "cold": 9,
+      "earth": 9,
+      "fire": 9,
+      "lightning": 9
+    },
+    "skills": [],
+    "behavior": "Nightmare.",
+    "spawn": "map145; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [144],
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe37841",
+    "label": "foe 4 Necromancer",
+    "wiki": 37841,
+    "level": 4,
+    "profession": "Necromancer",
+    "species": "Nightmare",
+    "health": 160,
+    "armor": {
+      "blunt": 12,
+      "piercing": 12,
+      "slashing": 12,
+      "cold": 12,
+      "earth": 12,
+      "fire": 12,
+      "lightning": 12
+    },
+    "skills": [],
+    "behavior": "Nightmare.",
+    "spawn": "map145; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [144],
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {
+    "id": "foe54654",
+    "label": "foe 1 Warrior",
+    "wiki": 54654,
+    "level": 1,
+    "profession": "Warrior",
+    "species": "Skeleton",
+    "health": 100,
+    "armor": {
+      "blunt": 30,
+      "piercing": 30,
+      "slashing": 30,
+      "cold": 30,
+      "earth": 30,
+      "fire": 30,
+      "lightning": 30
+    },
+    "skills": [],
+    "behavior": "Skeleton.",
+    "spawn": "map145; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [320, 328, 349, 381],
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe54650",
+    "label": "foe 3 Necromancer",
+    "wiki": 54650,
+    "level": 3,
+    "profession": "Necromancer",
+    "species": "Skeleton",
+    "health": 140,
+    "armor": {
+      "blunt": 32,
+      "piercing": 32,
+      "slashing": 32,
+      "cold": 32,
+      "earth": 32,
+      "fire": 32,
+      "lightning": 32
+    },
+    "skills": [],
+    "behavior": "Skeleton.",
+    "spawn": "map145; exact spot not in text.",
+    "boss_for_quest": null,
+    "skill_ids": [101, 103, 105, 159],
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foe19970",
+    "label": "foe 5 Warrior",
+    "wiki": 19970,
+    "level": 5,
+    "profession": "Warrior",
+    "species": "Skeleton ( boss )",
+    "health": 180,
+    "armor": {
+      "blunt": 43,
+      "piercing": 43,
+      "slashing": 43,
+      "cold": 43,
+      "earth": 43,
+      "fire": 43,
+      "lightning": 43
+    },
+    "skills": [],
+    "behavior": "Skeleton boss.",
+    "spawn": "West side of map145 (wiki map145 map marker).",
+    "boss_for_quest": null,
+    "natural_resistance": true,
+    "boss": true,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)"
+    ]
+  },
+  {
+    "id": "foex4",
+    "label": "foe 3 Monk",
+    "level": 3,
+    "profession": "Monk",
+    "species": "Plant",
+    "health": 140,
+    "armor": {
+      "blunt": 9,
+      "piercing": 9,
+      "slashing": 9,
+      "cold": 9,
+      "earth": 9,
+      "fire": 9,
+      "lightning": 9
+    },
+    "skills": [],
+    "behavior": "Defensive plant in clusters of three; weak to fire. Drops the Aloe Root for Unnatural Growths (map161, until that quest is done).",
+    "spawn": "map161, around npc5 (Unnatural Growths walkthrough).",
+    "boss_for_quest": null,
+    "gaps": [
+      "health: not stated on page, using player base health for level (Level table)",
+      "armor: not stated on page, using NPC base armor 3*level (Level table)"
+    ]
+  },
+  {"id": "foe10879", "label": "foe 6 Ranger", "wiki": 10879, "level": 6, "profession": "Ranger", "species": "Charr", "health": 200, "armor": {"blunt": 18, "piercing": 18, "slashing": 18, "cold": 18, "earth": 18, "fire": 18, "lightning": 18}, "skills": [], "behavior": "Leads the foex1 at the old bunker.", "spawn": "mapx1 mission, the old bunker.", "boss_for_quest": "ascalon_academy_mission", "skill_ids": [395, 431, 472], "natural_resistance": true, "boss": true, "gaps": ["health and armor: guesses (armor 3*level per the Level table)", "model: Charr not identified (stand-in body)"]}
+]

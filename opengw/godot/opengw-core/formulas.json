@@ -1,0 +1,141 @@
+{
+  "units": {
+    "distance": "game inches (the original game's internal distance unit)",
+    "time": "seconds"
+  },
+  "formulas": [
+    {
+      "id": "damage_armor",
+      "status": "exact (community-derived; the wiki says no official formula exists)",
+      "formula": "damage = base_damage * 2 ^ ((strike_level - armor) / 40)",
+      "notes": "Applies to armor-respecting damage (weapon attacks, most elemental spells). 60 armor is the baseline: strike level 60 deals stated damage. Checked against the wiki's own tables: armor 0 -> x2.828, armor 100 -> x0.5, level-1 skill damage 37.2% = 2^((3-60)/40)."
+    },
+    {
+      "id": "strike_level_weapon",
+      "status": "exact (community-derived)",
+      "formula": "threshold = (level + 4) / 2; strike_level = 5 * min(rank, threshold) + 2 * max(0, rank - threshold)",
+      "notes": "rank = the weapon's mastery attribute (Marksmanship for bows). Threshold is 12 at level 20, matching the prose example (rank 14 -> 5*12 + 2*2 = 64). The +2 above threshold is from the page prose; the formula images give the threshold and the 5x base."
+    },
+    {
+      "id": "strike_level_skill_and_creature",
+      "status": "exact",
+      "formula": "strike_level = 3 * level",
+      "notes": "For armor-respecting skill damage and (by the same table) creature attacks. Matches progression.json damage_multiplier column = 2^((3*level-60)/40)."
+    },
+    {
+      "id": "armor_ignoring",
+      "status": "exact",
+      "formula": "untyped '+N damage' from attack skills is added to the attack's damage and ignores armor; shadow, holy and untyped skill damage ignore armor",
+      "notes": "OPEN for skill 394: its description gives a flat N damage on hit, with no damage type. Read literally that is N armor-ignoring damage. Whether the arrow's own weapon damage is also dealt is not stated. Recommend: arrow damage + N, like other bow attacks, until checked in the real client."
+    },
+    {
+      "id": "armor_hit_location",
+      "status": "exact",
+      "formula": "player hit location: chest 3/8, legs 2/8, head/hands/feet 1/8 each (normal or ranged attack); only that piece's armor counts",
+      "notes": "Low or high melee attackers shift the odds (table on source page). Creatures use a single armor value per damage type (foes.json)."
+    },
+    {
+      "id": "creature_armor_default",
+      "status": "exact (typical)",
+      "formula": "creature_armor = 3 * level + profession_bonus",
+      "notes": "Many creatures deviate; foes.json uses page-stated armor where given, else 3*level with a gap note."
+    },
+    {
+      "id": "critical_hit_damage",
+      "status": "exact",
+      "formula": "crit damage = weapon max damage * 1.414 (= max damage with target armor -20)"
+    },
+    {
+      "id": "critical_hit_chance",
+      "status": "exact (community-derived)",
+      "formula": "crit_chance = 0.05 * 2 ^ ((8*attacker_level + 4*rank + 6*min(rank, (attacker_level+4)/2) - 15*target_level - 100) / 40) * (1 - 0.01*rank) + 0.01*rank",
+      "notes": "rank = weapon mastery rank. The image ends in '- [WeaponCritChance]', read as '= crit chance'. Checks against the page prose: L20 rank 12 vs L20 -> 12.6% (prose: about 12%); L20 rank 12 vs L1 -> 88.8% (prose: close to 90%). M1a: a L1 rank-0 Ranger vs a L1 foe -> 0.78%."
+    },
+    {
+      "id": "max_health",
+      "status": "exact",
+      "formula": "max_health = 100 + 20 * (level - 1) for players (480 at level 20)",
+      "notes": "Level 0 creatures are not covered (foe48828 health is unknown; see foes.json gaps)."
+    },
+    {
+      "id": "health_regen",
+      "status": "exact",
+      "formula": "1 regen pip = 2 health/s; net regen capped at +10 / -10 pips (cap applied after summing)"
+    },
+    {
+      "id": "natural_health_regen",
+      "status": "exact",
+      "formula": "players out of combat for 5 s gain +1 pip, +1 more every 2 s, max +7 pips at 17 s (5:+1, 7:+2, 9:+3, 11:+4, 13:+5, 15:+6, 17:+7)",
+      "notes": "Out of combat = not attacking, not losing health, not using or targeted by offensive spells/signets. Stacks with skill regen (skill 446) under the +10 cap. NPCs vary; several pre-war foes have none (foes.json behavior)."
+    },
+    {
+      "id": "energy",
+      "status": "exact",
+      "formula": "max_energy = 20 + armor bonus (Ranger +5 = 25); regen = 2 pips + armor bonus (Ranger +1 = 3); 1 pip = 1 energy per 3 s; hostile NPCs get +1 pip; cap 10 pips"
+    },
+    {
+      "id": "expertise",
+      "status": "exact",
+      "formula": "energy_cost = base_cost * (1 - 0.04 * expertise_rank) for attacks, rituals, touch skills and Ranger skills",
+      "notes": "Rounding of the reduced cost is not stated on the page."
+    },
+    {
+      "id": "skill_scaling",
+      "status": "assumed linear",
+      "formula": "value(rank) = r0 + (r12 - r0) * rank / 12",
+      "notes": "skills.json stores the wiki's 'r0...r12...r15' triples. Linear interpolation is the usual reading; no wiki page fetched states it (Skill_progression does not exist)."
+    },
+    {
+      "id": "attack_speed_bows",
+      "status": "exact",
+      "formula": "attack interval: flatbow/shortbow 2.025 s, longbow/recurve 2.475 s, hornbow 2.7 s"
+    },
+    {
+      "id": "ranges",
+      "status": "exact",
+      "values_inches": {
+        "touch": 144,
+        "adjacent": 156,
+        "nearby": 240,
+        "in_the_area": 312,
+        "earshot_aggro": 1000,
+        "shortbow": 1004,
+        "casting": 1248,
+        "recurve_hornbow": 1273,
+        "flatbow_longbow": 1498,
+        "spirit": 2512,
+        "compass_visibility": 5000
+      },
+      "notes": "Areas adjacent/nearby/in_the_area/earshot from the client exe skill table (area-radius field, RE-1 batch 3, MV-1); the wiki says 166/252/322/1012. Aggro radius ('Danger Zone') = earshot = 1000. Bow range grows when shooting downhill and shrinks uphill (amount unknown). Compass range is also the visual range for creatures."
+    },
+    {
+      "id": "aggro_and_leash",
+      "status": "qualitative",
+      "formula": "foes engage inside aggro range (1000); nearby groups of the same type chain-aggro; foes give up past a leash distance from where they took aggro (shorter if they were standing still, longer if patrolling)",
+      "notes": "GAP: no leash distance number on the wiki. M1a design value needed (suggest ~2x aggro range, tune by feel)."
+    },
+    {
+      "id": "death",
+      "status": "exact",
+      "formula": "on death: lose all energy and adrenaline, most effects removed, no energy regen; -15% death penalty (max health + energy) in most PvE. Whole party dead -> after a timer, party reappears at the nearest resurrection shrine with full health and energy, untouchable for 5 s. No penalty if you die again within 14 s of resurrection (PvE).",
+      "notes": "M1a: shrine respawn without the death penalty. Timer length not stated on the page."
+    },
+    {
+      "id": "adrenaline",
+      "status": "not needed in M1a",
+      "formula": "n/a: no M1a Ranger or map146 foe skill uses adrenaline"
+    },
+    {
+      "id": "movement_speed",
+      "status": "gap",
+      "formula": "GAP: base run speed is not stated on the wiki pages fetched (Movement speed covers boosts only: capped at +34%).",
+      "notes": "Take from the client by measurement/recon, or set by feel in M1a."
+    },
+    {
+      "id": "xp_per_kill",
+      "status": "exact",
+      "formula": "d = foe_level - char_level; xp = 100 if d == 0, min(280, 104 + 16*d) if d > 0 (XP-3: was 100 + 16*d, 4 short of the table), max(0, 96 + 16*d) if d < 0; a level-0 foe gives 5*(6 - char_level) up to char level 5, else 0. Boss x2. Split between nearby party members.",
+      "notes": "Checked against the table: +1 120, +10 264, +11 280, -1 80, -5 16, -6 0; level-0 foe: char 1 25, char 5 5. Level-0 rule above char 5 assumed 0. Only foes the player took part in fighting give XP (passive foes don't). Max level 20 (19 level-ups), also in pre-war."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "note": "Engine data for AI skill choice (docs/PARTY.md): tags per skill id, no text. attack = damage the target (scaling 0), heal = heal a member (scaling 0; regen = as pips for regen_s), res = revive a dead member (scaling 1 = % health, else ai_res_health), cond = put 'condition' on the target for scaling 0 seconds, prot = reduce damage taken (none yet), self = the AI skips it.",
+  "394": {"tags": ["attack"], "bow": true}, "407": {"tags": ["attack"], "bow": true}, "396": {"tags": ["attack"], "bow": true},
+  "446": {"tags": ["heal", "self"], "regen": true}, "411": {"tags": ["self"]}, "436": {"tags": ["heal", "res"], "pet_only": true},
+  "432": {"tags": ["self"]}, "431": {"tags": ["self"]},
+  "194": {"tags": ["attack"]}, "214": {"tags": ["attack"]}, "180": {"tags": ["self"]},
+  "235": {"tags": ["cond"], "condition": "blind"},
+  "281": {"tags": ["heal"]}, "288": {"tags": ["heal"], "regen": true}, "379": {"tags": ["self"]}
+}
