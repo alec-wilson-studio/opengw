@@ -1,0 +1,13 @@
+{
+ "note": "DU-1: seconds [rank 0, rank 15] for skills whose client table duration pair is 0, sourced for the skill's own effect only: 161 from wiki 'Lightning Storm' (10 s). The local wiki copy's 'for N seconds' numbers were checked and are other durations (self-disable penalties, the caster's own cost conditions, conditions on the foe), so none are used. Skills not listed keep the 5 s minimum (a marked gap).",
+ "durations": {
+  "161": [10, 10]
+ },
+ "conditions_note": "CD-1: seconds of the condition a skill puts on its foe, for skills whose client description gives no pair for it, from the local wiki copy's descriptions, checked one by one (the number is that condition's own length on the foe, and the client table lists the condition). Used by generic_skill.gd desc_condition over the 5 s minimum.",
+ "conditions": {
+  "58": 15,
+  "329": 15,
+  "334": 15,
+  "342": 20
+ }
+}
