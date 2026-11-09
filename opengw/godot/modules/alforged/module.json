@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "id": "alforged",
+ "name": "Alforged",
+ "version": "1.0.0",
+ "description": "The forge's preset: mounts and knobs.",
+ "authentic": false,
+ "code": false,
+ "kind": "package",
+ "opengw": ">=0.3",
+ "requires": {
+  "mounts": "*",
+  "knobs": "*"
+ }
+}

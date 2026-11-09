@@ -1,0 +1,26 @@
+[
+  {
+    "id": "open_chests", "banner": "Open", "wire_id": 4001, "label": "Open 3 chests", "type": "task", "auto": true, "giver": "",
+    "objectives": [
+      {"id": "open", "type": "open", "target": "chest", "count": 3, "text_summary": "Open 3 chests."}
+    ],
+    "rewards": {"xp": 100},
+    "dialogue_summary": {"complete": "Three chests opened."}
+  },
+  {
+    "id": "slay_boss", "banner": "Boss", "wire_id": 4002, "label": "Defeat the boss", "type": "task", "auto": true, "giver": "",
+    "objectives": [
+      {"id": "kill", "type": "kill", "target": "boss", "kill_map": "map146", "count": 1, "text_summary": "Defeat the boss."}
+    ],
+    "rewards": {"xp": 300, "items": ["starter_sword"]},
+    "dialogue_summary": {"complete": "The boss is down."}
+  },
+  {
+    "id": "slay_boss_2", "banner": "Hunt", "wire_id": 4003, "label": "Defeat the second boss", "type": "task", "auto": true, "giver": "",
+    "objectives": [
+      {"id": "kill", "type": "kill", "target": "boss", "kill_map": "map162", "count": 1, "text_summary": "Defeat the second boss."}
+    ],
+    "rewards": {"xp": 300, "items": ["starter_hammer"]},
+    "dialogue_summary": {"complete": "The second boss is down."}
+  }
+]

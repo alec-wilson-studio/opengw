@@ -1,0 +1,8 @@
+{
+ "_readme": "Vault shop rows: a stat bought with run currency. Per run (author, 11-03: gold and what it bought reset with level, xp, ranks and the bar at every run start; only elites and records are account-wide). Nothing in the engine holds a vault state yet (alforged.gd is static, tests/alforged_test.gd builds its own), so there is no carry to reset today; the run-start reset belongs where the state is first kept. costs[level] is the price of the next level (one per max_level); a refund returns the full spend.",
+ "rows": [
+  {"id": "v_health", "stat": "health", "modifier": "additive", "max_level": 3, "value_per_level": 10, "costs": [20, 40, 80]},
+  {"id": "v_damage", "stat": "damage", "modifier": "multiplicative", "max_level": 2, "value_per_level": 0.1, "costs": [30, 90]},
+  {"id": "v_reroll", "stat": "rerolls", "modifier": "additive", "max_level": 1, "value_per_level": 1, "costs": [50]}
+ ]
+}

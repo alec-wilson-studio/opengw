@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "id": "presearing",
+ "name": "Pre-war demo",
+ "version": "1.0.0",
+ "description": "Single-player pre-war demo: new characters and skills (the skill trainer is cut, giants batch 6).",
+ "authentic": false,
+ "opengw": ">=0.3",
+ "features": [
+  "presearing"
+ ],
+ "overrides": []
+}

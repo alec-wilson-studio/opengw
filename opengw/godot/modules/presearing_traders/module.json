@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "id": "presearing_traders",
+ "name": "Pre-war traders",
+ "version": "0.1.0",
+ "description": "Pre-war outpost merchant and weaponsmith NPCs, from the wiki (their trade is cut, giants batch 6: they stand and talk).",
+ "authentic": true,
+ "opengw": ">=0.3",
+ "features": [
+  "presearing_traders"
+ ],
+ "overrides": ["npcs.json", "placements.json"]
+}

@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "knobs",
+ "name": "Knobs",
+ "version": "1.0.0",
+ "description": "Every tunable game value, set with /knobs in chat, saved to knobs.cfg.",
+ "authentic": false,
+ "code": true,
+ "opengw": ">=0.3",
+ "features": ["knobs"],
+ "overrides": []
+}

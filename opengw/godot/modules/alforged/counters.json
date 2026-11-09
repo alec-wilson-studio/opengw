@@ -1,0 +1,9 @@
+{
+ "_readme": "SUPERSEDED (leveling amendment): author never gave these unlock conditions; they stay as rows with their unlock TBD by author, and alforged.gd unlocked() still reads them. Counters count what happens in a run (kinds: kills_<foe id>, zones_cleared, bosses, deaths, runs). An unlock row lists requirements {kind STAT_AT_LEAST, key, amount}, requires_all (all, else any) and a reward id.",
+ "counters": ["kills_161", "kills_163", "kills_13", "zones_cleared", "bosses", "deaths", "runs"],
+ "rows": [
+  {"id": "u_first_blood", "status": "SUPERSEDED", "unlock": "TBD (author)", "requirements": [{"kind": "STAT_AT_LEAST", "key": "kills_161", "amount": 10}], "requires_all": true, "reward": "vault_open"},
+  {"id": "u_pack_hunter", "status": "SUPERSEDED", "unlock": "TBD (author)", "requirements": [{"kind": "STAT_AT_LEAST", "key": "kills_163", "amount": 25}, {"kind": "STAT_AT_LEAST", "key": "zones_cleared", "amount": 1}], "requires_all": true, "reward": "offer_pack"},
+  {"id": "u_survivor", "status": "SUPERSEDED", "unlock": "TBD (author)", "requirements": [{"kind": "STAT_AT_LEAST", "key": "runs", "amount": 3}, {"kind": "STAT_AT_LEAST", "key": "bosses", "amount": 1}], "requires_all": false, "reward": "offer_veteran"}
+ ]
+}

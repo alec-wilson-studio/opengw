@@ -1,0 +1,37 @@
+{
+ "placements": [
+  {
+   "id": "merchant1",
+   "kind": "npc",
+   "map": "map165",
+   "ref_xy": [
+    -1300,
+    11200
+   ],
+   "ref": "npcs.json",
+   "note": "DM-7: inside the outpost's zone polygon, at least 700 units from its arrival point (quest NPCs stand 300-600 from it)."
+  },
+  {
+   "id": "merchant2",
+   "kind": "npc",
+   "map": "map163",
+   "ref_xy": [
+    -6000,
+    1050
+   ],
+   "ref": "npcs.json",
+   "note": "DM-7: inside the outpost's zone polygon, at least 700 units from its arrival point (quest NPCs stand 300-600 from it)."
+  },
+  {
+   "id": "merchant3",
+   "kind": "npc",
+   "map": "map164",
+   "ref_xy": [
+    19500,
+    3500
+   ],
+   "ref": "npcs.json",
+   "note": "DM-7: inside the outpost's zone polygon, at least 700 units from its arrival point (quest NPCs stand 300-600 from it)."
+  }
+ ]
+}

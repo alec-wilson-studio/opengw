@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "id": "heroes",
+ "name": "Heroes and generated henchmen",
+ "version": "1.0.0",
+ "description": "The roster's heroes (constants.json roster) and a henchman per profession in outposts that have none.",
+ "authentic": false,
+ "opengw": ">=0.3",
+ "features": ["generated_party"],
+ "code": true,
+ "overrides": ["constants.json"],
+ "keys": [
+  ["flag_hero_1", "Flag hero 1 (then click the ground)", "", ""],
+  ["flag_hero_2", "Flag hero 2 (then click the ground)", "", ""],
+  ["flag_hero_3", "Flag hero 3 (then click the ground)", "", ""],
+  ["flag_all", "Flag the party (then click the ground)", "", ""],
+  ["clear_flags", "Clear all flags", "", ""]
+ ]
+}

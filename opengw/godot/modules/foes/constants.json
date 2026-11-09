@@ -1,0 +1,488 @@
+[
+ {
+  "id": "generated_foes",
+  "value": {
+   "max_groups": 24,
+   "spacing": 2500,
+   "clear_spawn": 4200,
+   "clear_portal": 1500,
+   "group_min": 2,
+   "group_max": 3,
+   "patrol_share": 0.33,
+   "patrol_min": 1500,
+   "patrol_max": 4000,
+   "shrine_max": 20,
+   "shrine_spacing": 8000,
+   "ranged_professions": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+   ],
+   "reset_heal": true,
+   "boss_gold": 3,
+   "clear_shrine": 1500,
+   "chain_aggro": true,
+   "extra_maps": {
+    "161": [
+     [
+      3051,
+      2
+     ],
+     [
+      2946,
+      2
+     ],
+     [
+      2960,
+      3
+     ],
+     [
+      453,
+      1
+     ],
+     [
+      2892,
+      3
+     ],
+     [
+      2896,
+      2
+     ],
+     [
+      648,
+      1
+     ],
+     [
+      650,
+      3
+     ],
+     [
+      651,
+      0
+     ],
+     [
+      3047,
+      2
+     ],
+     [
+      3024,
+      1
+     ]
+    ],
+    "162": [
+     [
+      2998,
+      2
+     ],
+     [
+      2947,
+      2
+     ],
+     [
+      2946,
+      2
+     ],
+     [
+      450,
+      1
+     ],
+     [
+      2972,
+      1
+     ],
+     [
+      2952,
+      3
+     ],
+     [
+      646,
+      2
+     ],
+     [
+      2892,
+      3
+     ],
+     [
+      2896,
+      2
+     ],
+     [
+      648,
+      1
+     ],
+     [
+      651,
+      0
+     ],
+     [
+      650,
+      0
+     ],
+     [
+      3024,
+      1
+     ],
+     [
+      3047,
+      2
+     ]
+    ]
+   },
+   "fill_groups": {
+    "161": 12,
+    "147": 12,
+    "160": 8,
+    "146": 6,
+    "145": 5,
+    "162": 6
+   },
+   "creature_foe": {
+    "450": "foe19374",
+    "651": "foe22603",
+    "848": "foe36980",
+    "851": "foe23777",
+    "853": "foe48828",
+    "856": "foe35518",
+    "2931": "foe49997",
+    "2952": "foe18225",
+    "2972": "foe18226",
+    "3016": "foe19048",
+    "3024": "foe35504",
+    "3025": "foe35509",
+    "3047": "foe35511",
+    "3051": "foe17279",
+    "2960": "foe22564",
+    "453": "foe22563",
+    "648": "foe49996",
+    "2892": "foe49994",
+    "2896": "foe45433",
+    "650": "foe22602",
+    "646": "foe18224",
+    "2951": "foe18226",
+    "136": "foe54654",
+    "138": "foe54650",
+    "1352": "foe37813",
+    "1353": "foe37841",
+    "2928": "foe19480",
+    "3040": "foe19371",
+    "3049": "foe19970",
+    "3050": "foe65460",
+    "440": "foe19255",
+    "443": "foe19258",
+    "2908": "foe16912",
+    "2998": "foe203891",
+    "2947": "foe19483"
+   }
+  },
+  "status": "design",
+  "where": "modules/foes/gen_foes.gd",
+  "note": "FO-1 stand-in foe groups: up to max_groups groups of group_min..group_max on dry pathing, at least spacing game units apart (a stage map reads its own demo_foes.spacing row, CJ; every other explorable map this one), clear_spawn from the arrival point and clear_portal from portals (placement and group size: not sourced, GUESSES.md). ENC-1: each foe is one of the creatures the map's wiki page lists, at the level the page gives it on that map, with its profession and normal-mode skills (creatures.json, tools/gen/creatures.py; a map with no list gets no foes); health level x 20 + 80 and armor by RULES.md, the creature default damage; the group's body is a stand-in creature model. FO-3: a patrol_share of groups walk between their spawn and a dry point patrol_min..patrol_max units away, waiting patrol_wait s at each end; every generated foe rolls the drops.json gold drop. A foe waits foe_skill_gap s (core knob) after using a skill before the next. FO-5: a map with no shrines placed gets up to shrine_max resurrection shrines, one beside the arrival point, the rest on dry pathing at least shrine_spacing apart. FO-6: a group's first member may be one of the map's bosses (each at most once; label Boss L<n>, kill XP x2). FO-7: foes of ranged_professions attack from shortbow_range (as foes that shoot arrows do). Their skills deal the player damage rule at the creature's level (FH-2, RULES.md 'Creature attacks and skills'); no extra multiplier. Their weapon damage is the creature default with no multiplier (the creature_damage gap, FD-1, GUESSES.md). FO-9: with reset_heal a generated foe that leashes home is back at full health; a boss drops boss_gold x the gold. FO-10: shrines are placed first; foe groups keep clear_shrine from them. FO-11: a generated foe drops a random items.json weapon at weapon_drop (a boss always). FO-12: with chain_aggro, generated groups of the same body with a member in earshot (AGGRO) of an aggroing foe join the fight. DM-1: extra_maps (client map id: [[creature id, level]]) adds a map list creatures.json lacks (ids and levels from the map's wiki page); fill_groups (client map id: n) adds n generated groups on a map that has placed foes, clear of them (the count is a guess at the real map's density: GUESSES.md). DM-1: creature_foe (creatures.json id: foes.json id, matched by name at build time; ids only) gives a generated foe that record's name, body (models.json) and passive behaviour."
+ },
+ {
+  "id": "demo_foes",
+  "value": {
+   "view_first": {
+    "default": 4000,
+    "maps": {}
+   },
+   "placed_off": [
+    "146",
+    "162",
+    "161",
+    "160",
+    "147",
+    "145"
+   ],
+   "aggressive": [
+    "146",
+    "162",
+    "161",
+    "160",
+    "147",
+    "145"
+   ],
+   "level_cap": {
+    "146": 0,
+    "162": 1,
+    "161": 0,
+    "160": 0,
+    "147": 0,
+    "145": 0
+   },
+   "opening": {
+    "146": {"level": 0, "window_s": 300, "source": "gauntlet g4 (author 11-30: \"lakeside starts you with lvl 0 enemies so we can match that for the first 5 min or so\"): a non-boss foe born within window_s of the run's start (the bridge's run_at) stands at most at level; after it, the map's own levels and the waves as before"}
+   },
+   "health_mult": {
+    "146": 0.7,
+    "162": 0.1,
+    "161": 0.8,
+    "160": 0.1,
+    "147": 0.1,
+    "145": 0.9
+   },
+   "roads": {},
+   "patrol": {
+    "162": {"share": 1.0, "min": 1500, "max": 4000, "wait_s": 5, "exempt": [], "road_packs": "off"},
+    "161": {"share": 1.0, "min": 1500, "max": 4000, "wait_s": 5, "exempt": [], "road_packs": "off"},
+    "160": {"share": 1.0, "min": 1500, "max": 4000, "wait_s": 5, "exempt": [], "road_packs": "off"},
+    "147": {"share": 1.0, "min": 1500, "max": 4000, "wait_s": 5, "exempt": [], "road_packs": "off"},
+    "145": {"share": 1.0, "min": 1500, "max": 4000, "wait_s": 5, "exempt": [], "road_packs": "off"}
+   },
+   "spacing": {
+    "146": 1100,
+    "162": 2500,
+    "161": 2500,
+    "160": 2500,
+    "147": 2500,
+    "145": 2500
+   },
+   "group_size": {
+    "146": [
+     1,
+     2
+    ],
+    "162": [
+     1,
+     2
+    ],
+    "161": [
+     1,
+     2
+    ],
+    "160": [
+     1,
+     2
+    ],
+    "147": [
+     1,
+     2
+    ],
+    "145": [
+     1,
+     2
+    ]
+   },
+   "no_healers": [
+    "146",
+    "162",
+    "161",
+    "160",
+    "147",
+    "145"
+   ],
+   "healer_professions": [
+    3
+   ],
+   "looks": {
+    "146": [
+     "foe18225",
+     "foe19048",
+     "foe19374",
+     "foe23777",
+     "foe35504",
+     "foe35509",
+     "foe35511",
+     "foe35518",
+     "foe36980",
+     "foe48828",
+     "foe49997",
+     "foe49996",
+     "foe45433",
+     "foe18224",
+     "foe22603",
+     "foe18226"
+    ],
+    "148": [
+     "foe18225",
+     "foe19048",
+     "foe19374",
+     "foe23777",
+     "foe35504",
+     "foe35509",
+     "foe35511",
+     "foe35518",
+     "foe36980",
+     "foe48828",
+     "foe49997",
+     "foe18226"
+    ],
+    "162": [
+     "foe18225",
+     "foe19048",
+     "foe19374",
+     "foe23777",
+     "foe35504",
+     "foe35509",
+     "foe35511",
+     "foe35518",
+     "foe36980",
+     "foe48828",
+     "foe49997",
+     "foe18226"
+    ],
+    "161": [
+     "foe35504",
+     "foe35511",
+     "foe49994",
+     "foe45433",
+     "foe49996",
+     "foe17279",
+     "foe18224",
+     "foe22563",
+     "foe22564",
+     "foe22602",
+     "foe22603",
+     "foe6523",
+     "foe6522",
+     "foe6520",
+     "foe6530",
+     "foe5895"
+    ],
+    "160": [
+     "foe18225",
+     "foe19048",
+     "foe19374",
+     "foe23777",
+     "foe35504",
+     "foe35509",
+     "foe35511",
+     "foe35518",
+     "foe36980",
+     "foe48828",
+     "foe49997",
+     "foe18226"
+    ],
+    "147": [
+     "foe18225",
+     "foe19048",
+     "foe19374",
+     "foe23777",
+     "foe35504",
+     "foe35509",
+     "foe35511",
+     "foe35518",
+     "foe36980",
+     "foe48828",
+     "foe49997",
+     "foe18226"
+    ],
+    "145": [
+     "foe65460",
+     "foe19480",
+     "foe19483",
+     "foe203891",
+     "foe19374",
+     "foe49997",
+     "foe54654",
+     "foe54650",
+     "foe19970",
+     "foe37813",
+     "foe37841",
+     "foe19371"
+    ]
+   },
+   "event": {
+    "waves": 2,
+    "gap_s": 15,
+    "shrine_off": 400,
+    "extra": 2,
+    "_note": "G9: the boss event of a stage with a shrine (gen_foes.gd Event). waves: the waves born at the boss spot before the boss group, each from the stage's own table (a hunt table's encounter, or one row of its waves table); gap_s: seconds between them and before the boss group; shrine_off: game units the shrine stands off the boss spot, toward the arrival. All three are GUESSES (no decision sets them)."
+   },
+   "waves": {
+    "live_cap": 60,
+    "_live_cap": "a test bound (rev, after 66298ef4: 60 live foes engaged keep near real time, 80 is the ceiling): demo_test checks the draws against it; the engine does not enforce it",
+    "budget": {
+     "162": 96,
+     "161": 120,
+     "160": 144,
+     "147": 476,
+     "145": 200
+    },
+    "spots": {
+     "162": 14,
+     "161": 14,
+     "160": 14,
+     "147": 14,
+     "145": 14
+    },
+    "groups": {
+     "162": 6,
+     "161": 8,
+     "160": 6,
+     "147": 8,
+     "145": 8
+    }
+   },
+   "boss_group_size": {
+    "162": [
+     6,
+     8
+    ],
+    "161": [
+     3,
+     4
+    ],
+    "160": [
+     6,
+     8
+    ],
+    "147": [
+     3,
+     4
+    ],
+    "145": [
+     3,
+     4
+    ]
+   },
+   "boss": {
+    "160": {
+     "creatures": [1240, 1038, 1265, 1473, 1219],
+     "spots": 4,
+     "level": 3,
+     "health_mult": 0.3
+    },
+    "147": {
+     "creatures": [1240, 1038, 1265, 1473, 1219],
+     "spots": 4,
+     "level": 3,
+     "health_mult": 0.3
+    },
+    "146": {
+     "creatures": [848],
+     "spots": 1,
+     "level": 5,
+     "health_mult": 0.6,
+     "at": [-12810, -15400]
+    },
+    "162": {
+     "creatures": [1240, 1038, 1265, 1473, 1219],
+     "spots": 4,
+     "level": 3,
+     "health_mult": 0.3
+    },
+    "161": {
+     "creatures": [453],
+     "spots": 1,
+     "level": 5,
+     "health_mult": 0.6,
+     "at": [100, 7000],
+     "skills": [185]
+    },
+    "145": {
+     "creatures": [3049],
+     "spots": 1,
+     "level": 6,
+     "health_mult": 0.8,
+     "at": [-14780, 2880],
+     "skills": [338]
+    }
+   }
+  }
+ },
+ {"id": "foes_patrol_wait", "value": 5, "lo": 0, "hi": 120, "status": "guess", "where": "modules/foes/gen_foes.gd", "note": "Seconds a generated foe waits at a patrol point. GUESS: not sourced (GUESSES.md, FO-1)."}
+]

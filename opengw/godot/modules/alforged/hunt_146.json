@@ -1,0 +1,176 @@
+{
+ "_readme": "Map 146 (Lakeside) hunt table (milestone, spec Batch 2 B2-4): waves come to the party for as long as the stage lasts. settings: six rows from the party-battle sheet (06-waves.json wave_settings, INFERRED from one measured party log; the sheet's schedule arrays are the test fixture, not data): wave n spawns at t_n; gap = lerp(gap_start_s, gap_end_s, min(t_n / ramp_s, 1)); t_(n+1) = t_n + gap + (breather_s when n is a multiple of breather_every); the size is wave_size_late from late_from of ramp_s on; after ramp_s the last gap and size repeat. directions: front (within 30 degrees of the party's heading), front_flank (front, then one flank at most 90 degrees from the last wave), any_split (any side; from wave 5 two halves from opposite sides, 2 s apart). roles: the level-1 creatures of Lakeside that play melee and ranged in an encounter row; a role entry with min_wave / max_per_wave is held to that (the fire caster: report 04 k, not before wave 3 and at most one a wave). encounters: who is in a wave, by party size and early or late; a row with on false is carried and not used (the healer rows wait for a healer creature: Q6).",
+ "setting_names": [
+  "gentle",
+  "intended",
+  "brutal"
+ ],
+ "ramp_s": 435,
+ "stagger_s": {
+  "2": 6,
+  "4": 0
+ },
+ "settings": [
+  {
+   "setting": "gentle",
+   "party": 2,
+   "wave_size": 2,
+   "wave_size_late": 3,
+   "late_from": 0.6,
+   "gap_start_s": 49,
+   "gap_end_s": 32,
+   "breather_every": 2,
+   "breather_s": 18,
+   "directions": "front"
+  },
+  {
+   "setting": "intended",
+   "party": 2,
+   "wave_size": 2,
+   "wave_size_late": 3,
+   "late_from": 0.6,
+   "gap_start_s": 32,
+   "gap_end_s": 23,
+   "breather_every": 4,
+   "breather_s": 18,
+   "directions": "front_flank"
+  },
+  {
+   "setting": "brutal",
+   "party": 2,
+   "wave_size": 2,
+   "wave_size_late": 3,
+   "late_from": 0.6,
+   "gap_start_s": 25,
+   "gap_end_s": 18,
+   "breather_every": 6,
+   "breather_s": 12,
+   "directions": "any_split"
+  },
+  {
+   "setting": "gentle",
+   "party": 4,
+   "wave_size": 3,
+   "wave_size_late": 4,
+   "late_from": 0.6,
+   "gap_start_s": 45,
+   "gap_end_s": 29,
+   "breather_every": 2,
+   "breather_s": 18,
+   "directions": "front"
+  },
+  {
+   "setting": "intended",
+   "party": 4,
+   "wave_size": 3,
+   "wave_size_late": 4,
+   "late_from": 0.6,
+   "gap_start_s": 29,
+   "gap_end_s": 20,
+   "breather_every": 4,
+   "breather_s": 18,
+   "directions": "front_flank"
+  },
+  {
+   "setting": "brutal",
+   "party": 4,
+   "wave_size": 3,
+   "wave_size_late": 4,
+   "late_from": 0.6,
+   "gap_start_s": 22,
+   "gap_end_s": 16,
+   "breather_every": 6,
+   "breather_s": 12,
+   "directions": "any_split"
+  }
+ ],
+ "roles": {
+  "melee": [
+   {
+    "foe": 450
+   }
+  ],
+  "ranged": [
+   {
+    "foe": 2972
+   },
+   {
+    "foe": 648,
+    "min_wave": 3,
+    "max_per_wave": 1
+   },
+   {
+    "foe": 3024
+   }
+  ]
+ },
+ "encounters": [
+  {
+   "id": "w_l1_p2_opening",
+   "party": 2,
+   "late": false,
+   "on": true,
+   "members": [
+    "melee",
+    "ranged"
+   ]
+  },
+  {
+   "id": "w_l1_p2_late",
+   "party": 2,
+   "late": true,
+   "on": true,
+   "members": [
+    "melee",
+    "melee",
+    "ranged"
+   ]
+  },
+  {
+   "id": "w_l1_p4_opening",
+   "party": 4,
+   "late": false,
+   "on": true,
+   "members": [
+    "melee",
+    "melee",
+    "ranged"
+   ]
+  },
+  {
+   "id": "w_l1_p4_late",
+   "party": 4,
+   "late": true,
+   "on": true,
+   "members": [
+    "melee",
+    "melee",
+    "ranged",
+    "ranged"
+   ]
+  },
+  {
+   "id": "w_l1_p2_every_4th_wave",
+   "party": 2,
+   "late": false,
+   "on": false,
+   "every": 4,
+   "members": [
+    "melee",
+    "healer"
+   ]
+  },
+  {
+   "id": "w_l1_p4_every_4th_wave",
+   "party": 4,
+   "late": false,
+   "on": false,
+   "every": 4,
+   "members": [
+    "melee",
+    "melee",
+    "healer"
+   ]
+  }
+ ]
+}

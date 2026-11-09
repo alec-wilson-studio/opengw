@@ -1,0 +1,2394 @@
+[
+ {
+  "id": "q022",
+  "label": "main errand",
+  "giver": "n001",
+  "map": "map148",
+  "kind": "primary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n002"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 100,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q068",
+  "label": "main errand 2",
+  "giver": "n003",
+  "map": "map148",
+  "kind": "primary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "trainer_of_primary"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q069",
+  "label": "warrior hunt",
+  "giver": "n004",
+  "map": "map146",
+  "kind": "primary",
+  "requires": {
+   "after": [
+    "q068"
+   ],
+   "level": 0,
+   "prof_any": [
+    1
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 3024,
+    "count": 0,
+    "note": "clear the group"
+   },
+   {
+    "type": "talk",
+    "target": "n004"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [
+    1,
+    346
+   ],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q034",
+  "label": "ranger hunt",
+  "giver": "n005",
+  "map": "map146",
+  "kind": "primary",
+  "requires": {
+   "after": [
+    "q068"
+   ],
+   "level": 0,
+   "prof_any": [
+    2
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 853,
+    "count": 1
+   },
+   {
+    "type": "talk",
+    "target": "n005"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [
+    394,
+    446
+   ],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q029",
+  "label": "monk escort",
+  "giver": "n006",
+  "map": "map146",
+  "kind": "primary",
+  "requires": {
+   "after": [
+    "q068"
+   ],
+   "level": 0,
+   "prof_any": [
+    3
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "escort",
+    "target": "n007",
+    "to": "n006"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [
+    252,
+    288
+   ],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q030",
+  "label": "necromancer hunt",
+  "giver": "n008",
+  "map": "map146",
+  "kind": "primary",
+  "requires": {
+   "after": [
+    "q068"
+   ],
+   "level": 0,
+   "prof_any": [
+    4
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 3024,
+    "count": 1
+   },
+   {
+    "type": "talk",
+    "target": "n008"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [
+    105,
+    153
+   ],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q027",
+  "label": "mesmer hunt",
+  "giver": "n009",
+  "map": "map146",
+  "kind": "primary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    5
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 3024,
+    "count": 0,
+    "note": "clear the group"
+   },
+   {
+    "type": "talk",
+    "target": "n009"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [
+    26,
+    40
+   ],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q020",
+  "label": "elementalist gathering",
+  "giver": "n010",
+  "map": "map146",
+  "kind": "primary",
+  "requires": {
+   "after": [
+    "q068"
+   ],
+   "level": 0,
+   "prof_any": [
+    6
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i001",
+    "count": 1,
+    "from": 3024,
+    "drop_chance": 1.0,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "bring",
+    "item": "i001",
+    "target": "n010"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [
+    180,
+    194
+   ],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q021",
+  "label": "main errand 3",
+  "giver": "n011",
+  "map": "map146",
+  "kind": "primary",
+  "requires": {
+   "level": 0,
+   "after_any": [
+    "q020",
+    "q027",
+    "q029",
+    "q030",
+    "q034",
+    "q069"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n012"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q058",
+  "label": "main delivery",
+  "giver": "n012",
+  "map": "map146",
+  "kind": "primary",
+  "requires": {
+   "level": 0,
+   "after_any": [
+    "q020",
+    "q027",
+    "q029",
+    "q030",
+    "q034",
+    "q069"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n013"
+   },
+   {
+    "type": "bring",
+    "item": "i003",
+    "target": "n002"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [
+    "i002"
+   ],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q011",
+  "label": "main errand 4",
+  "giver": "n002",
+  "map": "map148",
+  "kind": "primary",
+  "requires": {
+   "level": 0,
+   "after_any": [
+    "q020",
+    "q027",
+    "q029",
+    "q030",
+    "q034",
+    "q069"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "trainer_of_chosen_secondary"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [],
+   "secondary_choice": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "q043",
+  "label": "main errand 5",
+  "giver": "n002",
+  "map": "map148",
+  "kind": "primary",
+  "requires": {
+   "after": [
+    "q011"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n003"
+   }
+  ],
+  "rewards": {
+   "xp": 100,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q010",
+  "label": "warrior errand",
+  "giver": "n011",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q021"
+   ],
+   "level": 0,
+   "prof_any": [
+    1
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n014"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q009",
+  "label": "ranger errand",
+  "giver": "n011",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q021"
+   ],
+   "level": 0,
+   "prof_any": [
+    2
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n015"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q007",
+  "label": "monk errand",
+  "giver": "n011",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q021"
+   ],
+   "level": 0,
+   "prof_any": [
+    3
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n016"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q008",
+  "label": "necromancer errand",
+  "giver": "n011",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q021"
+   ],
+   "level": 0,
+   "prof_any": [
+    4
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n017"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q006",
+  "label": "mesmer errand",
+  "giver": "n011",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q021"
+   ],
+   "level": 0,
+   "prof_any": [
+    5
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n018"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q005",
+  "label": "elementalist errand",
+  "giver": "n011",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q021"
+   ],
+   "level": 0,
+   "prof_any": [
+    6
+   ],
+   "primary_or_secondary": false
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n019"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q023",
+  "label": "warrior hunt 2",
+  "giver": "n014",
+  "map": "map160",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    1
+   ],
+   "primary_or_secondary": true,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m001",
+    "count": 0,
+    "spawn_with_quest": true,
+    "note": "the invaders"
+   },
+   {
+    "type": "talk",
+    "target": "n014"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q070",
+  "label": "warrior hunt 3",
+  "giver": "n020",
+  "map": "map163",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    1
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m002",
+    "count": 1,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n020"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q052",
+  "label": "warrior hunt 4",
+  "giver": "n021",
+  "map": "map163",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    1
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 651,
+    "count": 4,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n021"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q047",
+  "label": "ranger taming",
+  "giver": "n015",
+  "map": "map162",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    2
+   ],
+   "primary_or_secondary": true,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "use_skill",
+    "skill": 411,
+    "target": 2987,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n015"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q012",
+  "label": "ranger hunt 2",
+  "giver": "n022",
+  "map": "map162",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    2
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 3016,
+    "count": 5,
+    "time_limit": 0,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n022"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q057",
+  "label": "ranger gathering",
+  "giver": "n023",
+  "map": "map161",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    2
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i004",
+    "count": 1,
+    "from": 650,
+    "drop_chance": 0,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "bring",
+    "item": "i004",
+    "target": "n023"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q004",
+  "label": "monk escort 2",
+  "giver": "n024",
+  "map": "map164",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    3
+   ],
+   "primary_or_secondary": true,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n025"
+   },
+   {
+    "type": "escort",
+    "target": "n025",
+    "to": null,
+    "note": "keep the ally alive"
+   },
+   {
+    "type": "talk",
+    "target": "n016"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q037",
+  "label": "monk hunt",
+  "giver": "n016",
+  "map": "map164",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    3
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m003",
+    "count": 0,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n016"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q033",
+  "label": "monk escort 3",
+  "giver": "n026",
+  "map": "map160",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    3
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "escort",
+    "target": "n027",
+    "to": null,
+    "note": "keep the ally alive"
+   },
+   {
+    "type": "kill",
+    "target": 863,
+    "count": 1,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n026"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q041",
+  "label": "necromancer trial",
+  "giver": "n017",
+  "map": "map145",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    4
+   ],
+   "primary_or_secondary": true,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "reach",
+    "target": [
+     "map145",
+     null,
+     null
+    ],
+    "note": "set off the traps with minions"
+   },
+   {
+    "type": "talk",
+    "target": "n017"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q045",
+  "label": "necromancer hunt 2",
+  "giver": "n028",
+  "map": "map160",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    4
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m004",
+    "count": 3,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n028"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q036",
+  "label": "necromancer hunt 3",
+  "giver": "n029",
+  "map": "map145",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    4
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 1352,
+    "count": 5,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n029"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q003",
+  "label": "mesmer hunt 2",
+  "giver": "n018",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    5
+   ],
+   "primary_or_secondary": true,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 848,
+    "count": 1,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n018"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q019",
+  "label": "mesmer hunt 3",
+  "giver": "n030",
+  "map": "map165",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    5
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 856,
+    "count": 0,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n030"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q039",
+  "label": "elementalist hunt",
+  "giver": "n019",
+  "map": "map161",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    6
+   ],
+   "primary_or_secondary": true,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m005",
+    "count": 0,
+    "spawn_with_quest": true,
+    "note": "with the given spell"
+   },
+   {
+    "type": "talk",
+    "target": "n019"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q050",
+  "label": "elementalist hunt 2",
+  "giver": "n031",
+  "map": "map165",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "prof_any": [
+    6
+   ],
+   "primary_or_secondary": true
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m006",
+    "count": 1,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n019"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q002",
+  "label": "gift errand",
+  "giver": "n032",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i029",
+    "count": 1
+   },
+   {
+    "type": "collect",
+    "item": "i030",
+    "count": 1
+   },
+   {
+    "type": "collect",
+    "item": "i031",
+    "count": 1
+   },
+   {
+    "type": "bring",
+    "item": "i031",
+    "target": "n032"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i005"
+   ]
+  }
+ },
+ {
+  "id": "q013",
+  "label": "wall escort",
+  "giver": "n033",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "escort",
+    "target": "n034",
+    "to": "n033"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i006",
+    "i007"
+   ]
+  }
+ },
+ {
+  "id": "q001",
+  "label": "north bastion",
+  "giver": "n034",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q013"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n012"
+   },
+   {
+    "type": "kill",
+    "target": 437,
+    "count": 0,
+    "note": "retake the square, hold off the attackers"
+   },
+   {
+    "type": "talk",
+    "target": "n035"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q014",
+  "label": "party errand",
+  "giver": "n036",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "reach",
+    "target": [
+     "map148",
+     null,
+     null
+    ],
+    "note": "form a party"
+   }
+  ],
+  "rewards": {
+   "xp": 100,
+   "gold": 0,
+   "skills": [
+    2
+   ],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q015",
+  "label": "box recovery",
+  "giver": "n037",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i032",
+    "count": 1,
+    "from": 2896,
+    "drop_chance": 1.0,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "bring",
+    "item": "i032",
+    "target": "n012"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i008",
+    "i009"
+   ]
+  }
+ },
+ {
+  "id": "q016",
+  "label": "gate defence",
+  "giver": "n035",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": 437,
+    "count": 0,
+    "spawn_with_quest": true,
+    "note": "with the ally"
+   },
+   {
+    "type": "talk",
+    "target": "n035"
+   }
+  ],
+  "rewards": {
+   "xp": 200,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i010"
+   ]
+  }
+ },
+ {
+  "id": "q017",
+  "label": "tracker errand",
+  "giver": "n035",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q056"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n016"
+   },
+   {
+    "type": "talk",
+    "target": "n017"
+   },
+   {
+    "type": "talk",
+    "target": "n029"
+   },
+   {
+    "type": "bring",
+    "item": "i033",
+    "target": "n035"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 100,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q018",
+  "label": "tunnel patrols",
+  "giver": "n038",
+  "map": "mapx2",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q026"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n039"
+   },
+   {
+    "type": "kill",
+    "target": 2180,
+    "count": 1
+   },
+   {
+    "type": "kill",
+    "target": 437,
+    "count": 3,
+    "note": "the patrols"
+   },
+   {
+    "type": "talk",
+    "target": "n038"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  },
+  "out_of_demo": true
+ },
+ {
+  "id": "q024",
+  "label": "flute errand",
+  "giver": "n007",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i034",
+    "count": 1
+   },
+   {
+    "type": "bring",
+    "item": "i034",
+    "target": "n007"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q025",
+  "label": "cloak delivery",
+  "giver": "n040",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i035",
+    "count": 1,
+    "from": 923,
+    "drop_chance": 1.0
+   },
+   {
+    "type": "bring",
+    "item": "i035",
+    "target": "n040"
+   },
+   {
+    "type": "bring",
+    "item": "i036",
+    "target": "n021"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i011",
+    "i012"
+   ]
+  }
+ },
+ {
+  "id": "q026",
+  "label": "tunnel survey",
+  "giver": "n039",
+  "map": "mapx2",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q001"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "reach",
+    "target": [
+     "mapx2",
+     null,
+     null
+    ],
+    "note": "explore the tunnels"
+   },
+   {
+    "type": "talk",
+    "target": "n039"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [
+    "i013"
+   ],
+   "choose_one": []
+  },
+  "out_of_demo": true
+ },
+ {
+  "id": "q028",
+  "label": "town errand",
+  "giver": "n001",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n003"
+   }
+  ],
+  "rewards": {
+   "xp": 100,
+   "gold": 10,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q031",
+  "label": "question locals",
+  "giver": "n012",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q058"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "any_local",
+    "count": 3,
+    "map": "map160"
+   },
+   {
+    "type": "talk",
+    "target": "n012"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q032",
+  "label": "swarm lure",
+  "giver": "n041",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n042"
+   },
+   {
+    "type": "use_item",
+    "item": "i037",
+    "count": 3,
+    "note": "lure the three swarms across"
+   },
+   {
+    "type": "talk",
+    "target": "n042"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i014"
+   ]
+  }
+ },
+ {
+  "id": "q035",
+  "label": "four braziers",
+  "giver": "n017",
+  "map": "map145",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "use_item",
+    "item": "i038",
+    "count": 4,
+    "note": "one at each brazier"
+   },
+   {
+    "type": "talk",
+    "target": "n017"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i015"
+   ]
+  }
+ },
+ {
+  "id": "q038",
+  "label": "egg escort",
+  "giver": "n043",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "escort",
+    "target": "n044",
+    "to": "n043"
+   }
+  ],
+  "rewards": {
+   "xp": 150,
+   "gold": 0,
+   "skills": [],
+   "items": [
+    "i016",
+    "i016"
+   ],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q040",
+  "label": "horn errand",
+  "giver": "n045",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "use_item",
+    "item": "i039",
+    "count": 1,
+    "note": "cleanse it at the spring",
+    "map": "map162"
+   },
+   {
+    "type": "bring",
+    "item": "i039",
+    "target": "n023"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i017"
+   ]
+  }
+ },
+ {
+  "id": "q042",
+  "label": "fruit basket",
+  "giver": "n046",
+  "map": "map162",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i040",
+    "count": 1
+   },
+   {
+    "type": "bring",
+    "item": "i040",
+    "target": "n046"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i018",
+    "i019"
+   ]
+  }
+ },
+ {
+  "id": "q044",
+  "label": "stinger delivery",
+  "giver": "n037",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i041",
+    "count": 1,
+    "from": 452,
+    "drop_chance": 1.0,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "bring",
+    "item": "i041",
+    "target": "n016"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i020"
+   ]
+  }
+ },
+ {
+  "id": "q046",
+  "label": "lost bird",
+  "giver": "n047",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q054"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "escort",
+    "target": "n048",
+    "to": "n047"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i021",
+    "i022"
+   ]
+  }
+ },
+ {
+  "id": "q048",
+  "label": "egg errand",
+  "giver": "n049",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q003"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "i016",
+    "count": 1
+   },
+   {
+    "type": "bring",
+    "item": "i016",
+    "target": "n049"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i023"
+   ]
+  }
+ },
+ {
+  "id": "q049",
+  "label": "tunnel boss",
+  "giver": "n012",
+  "map": "mapx2",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q018"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n012"
+   },
+   {
+    "type": "kill",
+    "target": 2181,
+    "count": 1
+   },
+   {
+    "type": "talk",
+    "target": "n012"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [],
+   "ally_joins": "n012"
+  },
+  "out_of_demo": true
+ },
+ {
+  "id": "q051",
+  "label": "long delivery",
+  "giver": "n020",
+  "map": "map163",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q056"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "bring",
+    "item": "i042",
+    "target": "n050"
+   }
+  ],
+  "rewards": {
+   "xp": 750,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i024",
+    "i025"
+   ]
+  },
+  "out_of_demo": true
+ },
+ {
+  "id": "q053",
+  "label": "find the apprentice",
+  "giver": "n051",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n031"
+   },
+   {
+    "type": "talk",
+    "target": "n052"
+   },
+   {
+    "type": "talk",
+    "target": "n051"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i026"
+   ]
+  }
+ },
+ {
+  "id": "q054",
+  "label": "worm queen",
+  "giver": "n047",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "bring",
+    "item": "i016",
+    "target": "n047"
+   },
+   {
+    "type": "kill",
+    "target": 3089,
+    "count": 1,
+    "spawn_with_quest": true
+   },
+   {
+    "type": "talk",
+    "target": "n047"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i027"
+   ]
+  }
+ },
+ {
+  "id": "q055",
+  "label": "offering delivery",
+  "giver": "n012",
+  "map": "map146",
+  "kind": "secondary",
+  "requires": {
+   "after": [
+    "q058"
+   ],
+   "level": 0
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n026"
+   },
+   {
+    "type": "bring",
+    "item": "i043",
+    "target": "n012"
+   }
+  ],
+  "rewards": {
+   "xp": 250,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [],
+   "skill_points": 1
+  }
+ },
+ {
+  "id": "q056",
+  "label": "raiders in the woods",
+  "giver": "n001",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "after_any": [
+    "q069",
+    "q034",
+    "q029",
+    "q030",
+    "q027",
+    "q020"
+   ]
+  },
+  "objectives": [
+   {
+    "type": "talk",
+    "target": "n012"
+   },
+   {
+    "type": "kill",
+    "target": 565,
+    "count": 0,
+    "spawn_with_quest": true,
+    "note": "with the ally"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 0,
+   "skills": [],
+   "items": [],
+   "choose_one": [
+    "i028"
+   ]
+  }
+ },
+ {
+  "id": "q059",
+  "label": "patrol hunt 1",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m007",
+    "count": 6,
+    "map": "map162",
+    "spawn_with_quest": true
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q060",
+  "label": "patrol hunt 2",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m008",
+    "count": 6,
+    "map": "map147",
+    "spawn_with_quest": true
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q061",
+  "label": "patrol hunt 3",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m009",
+    "count": 6,
+    "map": "map145",
+    "spawn_with_quest": true
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q062",
+  "label": "patrol bounty 1",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m010",
+    "count": 1,
+    "map": "map147",
+    "spawn_with_quest": true
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q063",
+  "label": "patrol bounty 2",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m011",
+    "count": 1,
+    "map": "map162",
+    "spawn_with_quest": true
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q064",
+  "label": "patrol bounty 3",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "m012",
+    "count": 1,
+    "map": "map160",
+    "spawn_with_quest": true
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q065",
+  "label": "patrol rescue 1",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "escort",
+    "target": "n054",
+    "to": null,
+    "note": "out of the area"
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q066",
+  "label": "patrol rescue 2",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "escort",
+    "target": "n055",
+    "to": null,
+    "note": "out of the area"
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ },
+ {
+  "id": "q067",
+  "label": "patrol rescue 3",
+  "giver": "n053",
+  "map": "map148",
+  "kind": "secondary",
+  "requires": {
+   "after": [],
+   "level": 0,
+   "repeatable": "daily"
+  },
+  "objectives": [
+   {
+    "type": "escort",
+    "target": "n043",
+    "to": null,
+    "note": "out of the area",
+    "map": "map145"
+   }
+  ],
+  "rewards": {
+   "xp": 1000,
+   "gold": 50,
+   "skills": [],
+   "items": [],
+   "choose_one": []
+  }
+ }
+]

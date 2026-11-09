@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "id": "presearing_quests",
+ "name": "Pre-war quests",
+ "version": "0.2.0",
+ "description": "The 70 pre-war quests with their real rewards, from the wiki.",
+ "authentic": true,
+ "opengw": ">=0.3",
+ "features": [
+  "presearing_quests"
+ ],
+ "overrides": ["foes.json", "items.json", "npcs.json", "quests.json"]
+}

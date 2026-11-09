@@ -1,0 +1,15 @@
+{
+ "_readme": "Offer rows: max_quantity holds, weights is per rarity tier, a draw takes three distinct rows from the pool. pool lists the starting ids; growth adds ids when the named unlock lands.",
+ "draw": 3,
+ "rerolls": 2,
+ "pool": ["o_sharp", "o_tough", "o_swift", "o_lucky"],
+ "growth": [{"unlock": "offer_pack", "add": ["o_pack"]}, {"unlock": "offer_veteran", "add": ["o_veteran"]}],
+ "rows": [
+  {"id": "o_sharp", "max_quantity": 5, "weights": {"common": 10, "rare": 3}},
+  {"id": "o_tough", "max_quantity": 5, "weights": {"common": 10, "rare": 2}},
+  {"id": "o_swift", "max_quantity": 3, "weights": {"common": 6, "rare": 4}},
+  {"id": "o_lucky", "max_quantity": 1, "weights": {"common": 2, "rare": 6}},
+  {"id": "o_pack", "max_quantity": 2, "weights": {"common": 4, "rare": 4}},
+  {"id": "o_veteran", "max_quantity": 1, "weights": {"common": 0, "rare": 8}}
+ ]
+}

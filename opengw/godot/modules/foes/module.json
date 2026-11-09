@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "id": "foes",
+ "name": "Stand-in foes everywhere",
+ "version": "1.0.0",
+ "description": "Adds foes to explorable areas that have none (stand-in placement and bodies).",
+ "authentic": false,
+ "opengw": ">=0.3",
+ "features": [
+  "generated_foes"
+ ],
+ "code": true,
+ "overrides": ["constants.json"]
+}

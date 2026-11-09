@@ -1,0 +1,16 @@
+{
+ "format": 1,
+ "id": "chests",
+ "name": "Chests",
+ "version": "0.1.0",
+ "description": "Chests at seeded walkable spots, per loop seed: open one, a weapon drops beside it, pick it up into a bag list, equip it. Engine side only; every send sits behind chest_wire.gd, a no-op seam. Needs foes and bridge.",
+ "authentic": false,
+ "opengw": ">=0.3",
+ "features": ["chests"],
+ "code": true,
+ "overrides": ["constants.json", "quests.json"],
+ "requires": {
+  "foes": "*",
+  "bridge": "*"
+ }
+}

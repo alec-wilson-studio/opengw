@@ -1,0 +1,17 @@
+{
+ "format": 1,
+ "id": "waves",
+ "name": "Foe waves",
+ "version": "0.1.0",
+ "description": "Map 146's foe groups are drawn from a budget (modules/alforged waves_146.json, the demo_foes waves row) instead of the fixed groups. Needs foes and bridge; off, the spawner is today's, unchanged.",
+ "authentic": false,
+ "opengw": ">=0.3",
+ "features": [
+  "waves"
+ ],
+ "overrides": [],
+ "requires": {
+  "foes": "*",
+  "bridge": "*"
+ }
+}

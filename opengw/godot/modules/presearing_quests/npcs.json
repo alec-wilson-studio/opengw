@@ -1,0 +1,387 @@
+[
+ {
+  "id": "n001",
+  "map": "map148",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n002",
+  "map": "map148",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n003",
+  "map": "map148",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n004",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n005",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n006",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n007",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "ally"
+ },
+ {
+  "id": "n008",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n009",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n010",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n011",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n012",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n013",
+  "map": "map164",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n014",
+  "map": "map160",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n015",
+  "map": "map162",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n016",
+  "map": "map164",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n017",
+  "map": "map145",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n018",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n019",
+  "map": "map161",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n020",
+  "map": "map163",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n021",
+  "map": "map163",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n022",
+  "map": "map162",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n023",
+  "map": "map161",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n024",
+  "map": "map164",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n025",
+  "map": "map145",
+  "at": null,
+  "body": null,
+  "role": "ally"
+ },
+ {
+  "id": "n026",
+  "map": "map160",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n027",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "ally"
+ },
+ {
+  "id": "n028",
+  "map": "map160",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n029",
+  "map": "map145",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n030",
+  "map": "map165",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n031",
+  "map": "map165",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n032",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n033",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n034",
+  "map": "map147",
+  "at": null,
+  "body": null,
+  "role": "ally"
+ },
+ {
+  "id": "n035",
+  "map": "map147",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n036",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n037",
+  "map": "map148",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n038",
+  "map": "mapx2",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n039",
+  "map": "mapx2",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n040",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n041",
+  "map": "map148",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n042",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n043",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n044",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "ally"
+ },
+ {
+  "id": "n045",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n046",
+  "map": "map162",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n047",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n048",
+  "map": "map145",
+  "at": null,
+  "body": null,
+  "role": "ally"
+ },
+ {
+  "id": "n049",
+  "map": "map146",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n050",
+  "map": "mapx3",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n051",
+  "map": "map148",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n052",
+  "map": "map161",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n053",
+  "map": "map148",
+  "at": null,
+  "body": null,
+  "role": "giver"
+ },
+ {
+  "id": "n054",
+  "map": "map161",
+  "at": null,
+  "body": null,
+  "role": "ally"
+ },
+ {
+  "id": "n055",
+  "map": "map147",
+  "at": null,
+  "body": null,
+  "role": "ally"
+ }
+]

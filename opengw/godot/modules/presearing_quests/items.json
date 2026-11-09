@@ -1,0 +1,458 @@
+[
+ {
+  "id": "i001",
+  "_note": "a quest item (QS-1: no client id)"
+ },
+ {
+  "id": "i002",
+  "_note": "a quest item (QS-1: no client id)"
+ },
+ {
+  "id": "i003",
+  "_note": "a quest item (QS-1: no client id)"
+ },
+ {
+  "id": "i004",
+  "_note": "a quest item (QS-1: no client id)"
+ },
+ {
+  "id": "i005",
+  "type": "focus",
+  "energy": 3,
+  "mods": [
+   {
+    "armor": 5,
+    "when": "hexed"
+   },
+   {
+    "energy": 7,
+    "when": "hexed"
+   }
+  ]
+ },
+ {
+  "id": "i006",
+  "type": "flatbow",
+  "damage": [
+   7,
+   10
+  ],
+  "dtype": "piercing",
+  "mods": [
+   {
+    "damage_pct": 10,
+    "when": "vs_hexed"
+   },
+   {
+    "enchant_pct": 5
+   }
+  ]
+ },
+ {
+  "id": "i007",
+  "type": "focus",
+  "damage": [
+   3,
+   5
+  ],
+  "dtype": "dark",
+  "mods": [
+   {
+    "armor": 4,
+    "when": "hexed"
+   },
+   {
+    "damage_pct": 10,
+    "when": "hexed"
+   }
+  ]
+ },
+ {
+  "id": "i008",
+  "type": "focus",
+  "energy": 3,
+  "mods": [
+   {
+    "armor": 5,
+    "when": "vs_fire"
+   },
+   {
+    "energy": 5,
+    "when": "enchanted"
+   }
+  ]
+ },
+ {
+  "id": "i009",
+  "type": "shield",
+  "armor": 4,
+  "mods": [
+   {
+    "armor": 10,
+    "when": "vs_charr"
+   },
+   {
+    "health": 15
+   }
+  ]
+ },
+ {
+  "id": "i010",
+  "type": "sword",
+  "damage": [
+   6,
+   9
+  ],
+  "dtype": "slashing",
+  "mods": [
+   {
+    "damage_pct": 15,
+    "when": "health_above_50"
+   },
+   {
+    "armor": 5,
+    "when": "vs_physical"
+   }
+  ]
+ },
+ {
+  "id": "i011",
+  "type": "axe",
+  "damage": [
+   5,
+   10
+  ],
+  "dtype": "slashing",
+  "mods": [
+   {
+    "health": 15
+   },
+   {
+    "damage_pct": 10,
+    "when": "stance"
+   }
+  ]
+ },
+ {
+  "id": "i012",
+  "type": "wand",
+  "damage": [
+   3,
+   5
+  ],
+  "dtype": "chaos",
+  "mods": [
+   {
+    "armor": 5,
+    "when": "vs_physical"
+   }
+  ]
+ },
+ {
+  "id": "i013",
+  "type": "quest"
+ },
+ {
+  "id": "i014",
+  "type": "focus",
+  "energy": 3,
+  "mods": [
+   {
+    "health": -20
+   },
+   {
+    "energy": 12,
+    "when": "health_below_33"
+   },
+   {
+    "armor": 10,
+    "when": "health_below_33"
+   }
+  ]
+ },
+ {
+  "id": "i015",
+  "type": "focus",
+  "energy": 3,
+  "mods": [
+   {
+    "armor": 5,
+    "when": "vs_physical"
+   },
+   {
+    "armor": 5,
+    "when": "attacking"
+   }
+  ]
+ },
+ {
+  "id": "i016",
+  "type": "quest"
+ },
+ {
+  "id": "i017",
+  "type": "flatbow",
+  "damage": [
+   7,
+   10
+  ],
+  "dtype": "piercing",
+  "mods": [
+   {
+    "health": 10
+   },
+   {
+    "damage_pct": 15,
+    "when": "health_above_50"
+   }
+  ]
+ },
+ {
+  "id": "i018",
+  "type": "axe",
+  "damage": [
+   5,
+   10
+  ],
+  "dtype": "slashing",
+  "mods": [
+   {
+    "damage_pct": 10,
+    "when": "vs_hexed"
+   },
+   {
+    "enchant_pct": 10
+   }
+  ]
+ },
+ {
+  "id": "i019",
+  "type": "focus",
+  "energy": 3,
+  "mods": [
+   {
+    "armor": 5,
+    "when": "vs_elemental"
+   },
+   {
+    "halve_recharge_pct": 5
+   }
+  ]
+ },
+ {
+  "id": "i020",
+  "type": "focus",
+  "energy": 3,
+  "mods": [
+   {
+    "health": 10
+   },
+   {
+    "armor": 5,
+    "when": "vs_physical"
+   }
+  ]
+ },
+ {
+  "id": "i021",
+  "type": "staff",
+  "damage": [
+   3,
+   5
+  ],
+  "dtype": "holy",
+  "energy": 5,
+  "mods": [
+   {
+    "armor": 5,
+    "when": "vs_physical"
+   }
+  ]
+ },
+ {
+  "id": "i022",
+  "type": "sword",
+  "damage": [
+   6,
+   9
+  ],
+  "dtype": "slashing",
+  "mods": [
+   {
+    "armor": 5,
+    "when": "casting"
+   },
+   {
+    "halve_cast_pct": 5
+   }
+  ]
+ },
+ {
+  "id": "i023",
+  "type": "staff",
+  "damage": [
+   3,
+   5
+  ],
+  "dtype": "chaos",
+  "energy": 3,
+  "mods": [
+   {
+    "damage_pct": 10,
+    "when": "vs_hexed"
+   },
+   {
+    "health": 5,
+    "when": "hexed"
+   }
+  ]
+ },
+ {
+  "id": "i024",
+  "type": "focus",
+  "energy": 3,
+  "mods": [
+   {
+    "halve_cast_pct": 5
+   },
+   {
+    "armor": 5,
+    "when": "hexed"
+   }
+  ]
+ },
+ {
+  "id": "i025",
+  "type": "hammer",
+  "damage": [
+   8,
+   10
+  ],
+  "dtype": "blunt",
+  "mods": [
+   {
+    "damage_pct": 15,
+    "when": "health_above_50"
+   },
+   {
+    "health": 15
+   }
+  ]
+ },
+ {
+  "id": "i026",
+  "type": "staff",
+  "damage": [
+   3,
+   5
+  ],
+  "dtype": "lightning",
+  "energy": 3,
+  "mods": [
+   {
+    "armor_pen_pct": 10,
+    "chance": 5
+   },
+   {
+    "armor": 7,
+    "when": "vs_piercing"
+   }
+  ]
+ },
+ {
+  "id": "i027",
+  "type": "wand",
+  "damage": [
+   3,
+   5
+  ],
+  "dtype": "fire",
+  "mods": [
+   {
+    "halve_recharge_pct": 5
+   },
+   {
+    "energy": 3,
+    "when": "health_above_50"
+   }
+  ]
+ },
+ {
+  "id": "i028",
+  "type": "hammer",
+  "damage": [
+   8,
+   10
+  ],
+  "dtype": "blunt",
+  "mods": [
+   {
+    "damage_pct": 10,
+    "when": "stance"
+   },
+   {
+    "health": 10
+   }
+  ]
+ },
+ {
+  "id": "i029",
+  "type": "quest"
+ },
+ {
+  "id": "i030",
+  "type": "quest"
+ },
+ {
+  "id": "i031",
+  "type": "quest"
+ },
+ {
+  "id": "i032",
+  "type": "quest"
+ },
+ {
+  "id": "i033",
+  "type": "quest"
+ },
+ {
+  "id": "i034",
+  "type": "quest"
+ },
+ {
+  "id": "i035",
+  "type": "quest"
+ },
+ {
+  "id": "i036",
+  "type": "quest"
+ },
+ {
+  "id": "i037",
+  "type": "quest"
+ },
+ {
+  "id": "i038",
+  "type": "quest"
+ },
+ {
+  "id": "i039",
+  "type": "quest"
+ },
+ {
+  "id": "i040",
+  "type": "quest"
+ },
+ {
+  "id": "i041",
+  "type": "quest"
+ },
+ {
+  "id": "i042",
+  "type": "quest"
+ },
+ {
+  "id": "i043",
+  "type": "quest"
+ }
+]

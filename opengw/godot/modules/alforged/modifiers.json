@@ -1,0 +1,8 @@
+{
+ "_readme": "Run modifiers: knob overrides plus a reward_multiplier. A modifier changes the named knobs and nothing else; rewards of stacked modifiers multiply.",
+ "rows": [
+  {"id": "m_swift_foes", "reward_multiplier": 1.25, "knobs": {"creature_speed": 360}},
+  {"id": "m_fierce_foes", "reward_multiplier": 1.5, "knobs": {"creature_attack_interval": 1.5, "creature_reach": 160}},
+  {"id": "m_long_watch", "reward_multiplier": 0.75, "knobs": {"calm_time": 20.0}}
+ ]
+}

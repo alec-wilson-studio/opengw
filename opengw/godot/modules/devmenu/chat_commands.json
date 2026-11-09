@@ -1,0 +1,3 @@
+{
+	"dev": "Run a dev verb: /dev <verb> [args]; /dev alone lists them (dev builds)"
+}

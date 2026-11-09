@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "id": "pathing_zones",
+ "name": "Outpost ground closures",
+ "version": "1.0.0",
+ "description": "Paths treat an outpost's edge as a zone border, inside and out.",
+ "authentic": false,
+ "opengw": ">=0.3",
+ "features": [
+  "pathing_zones"
+ ],
+ "code": true,
+ "overrides": []
+}

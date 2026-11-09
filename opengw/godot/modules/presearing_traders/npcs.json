@@ -1,0 +1,48 @@
+[
+ {
+  "id": "merchant1",
+  "name": "Merchant",
+  "role": "merchant",
+  "species": "Human",
+  "profession": "None",
+  "level": 2,
+  "affiliation": "locals",
+  "hostile": false,
+  "map": "map165",
+  "placement": "DM-7: inside the outpost's zone, away from its arrival point (the wiki gives no coordinates)."
+ },
+ {
+  "id": "merchant2",
+  "name": "Merchant",
+  "role": "merchant",
+  "species": "Human",
+  "profession": "None",
+  "level": 2,
+  "affiliation": "locals",
+  "hostile": false,
+  "map": "map163",
+  "placement": "DM-7: inside the outpost's zone, away from its arrival point (the wiki gives no coordinates)."
+ },
+ {
+  "id": "merchant3",
+  "name": "Merchant",
+  "role": "merchant",
+  "species": "Human",
+  "profession": "None",
+  "level": 2,
+  "affiliation": "locals",
+  "hostile": false,
+  "map": "map164",
+  "placement": "DM-7: inside the outpost's zone, away from its arrival point (the wiki gives no coordinates)."
+ },
+ {
+  "id": "npc12",
+  "_patch": true,
+  "role": "weaponsmith (customizes weapons for 10 gold)"
+ },
+ {
+  "id": "npc11",
+  "_patch": true,
+  "role": "crafter of weapons (crafting needs materials: not built)"
+ }
+]

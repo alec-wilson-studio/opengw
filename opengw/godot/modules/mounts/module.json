@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "mounts",
+ "name": "Mounts",
+ "version": "1.0.0",
+ "description": "A mount that runs 1.5x faster; combat and zoning dismount you.",
+ "authentic": false,
+ "code": true,
+ "opengw": ">=0.2",
+ "features": ["mount"],
+ "overrides": ["constants.json"]
+}

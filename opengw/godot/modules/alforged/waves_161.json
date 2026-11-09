@@ -1,0 +1,27 @@
+{
+ "_readme": "Map 161 (the third zone) foe groups as cost rows, the same shape as waves_162.json: the map's own creatures from the generated_foes extra_maps row (healers left out; the boss creature 2960 is the boss group only), cost = foes x (level after the demo cap of 1, plus 1): a guess, no combat data behind it. GG (author 11-24, wizards and casters first): the casters (648, 3047, 3024) keep groups of 1 to 4, the others 1 to 2, so a draw leans to casters; 453, the strongest caster, is the boss group only (demo_foes.boss.161).",
+ "pick_cap": 48,
+ "boss_divisor": 2,
+ "rows": [
+  {"id": "w161_3051_1", "foe": "3051", "count": 1, "cost": 2},
+  {"id": "w161_3051_2", "foe": "3051", "count": 2, "cost": 4},
+  {"id": "w161_2946_1", "foe": "2946", "count": 1, "cost": 2},
+  {"id": "w161_2946_2", "foe": "2946", "count": 2, "cost": 4},
+  {"id": "w161_2892_1", "foe": "2892", "count": 1, "cost": 2},
+  {"id": "w161_2892_2", "foe": "2892", "count": 2, "cost": 4},
+  {"id": "w161_2896_1", "foe": "2896", "count": 1, "cost": 2},
+  {"id": "w161_2896_2", "foe": "2896", "count": 2, "cost": 4},
+  {"id": "w161_648_1", "foe": "648", "count": 1, "cost": 2},
+  {"id": "w161_648_2", "foe": "648", "count": 2, "cost": 4},
+  {"id": "w161_3047_1", "foe": "3047", "count": 1, "cost": 2},
+  {"id": "w161_3047_2", "foe": "3047", "count": 2, "cost": 4},
+  {"id": "w161_3024_1", "foe": "3024", "count": 1, "cost": 2},
+  {"id": "w161_3024_2", "foe": "3024", "count": 2, "cost": 4},
+  {"id": "w161_648_3", "foe": "648", "count": 3, "cost": 6},
+  {"id": "w161_648_4", "foe": "648", "count": 4, "cost": 8},
+  {"id": "w161_3047_3", "foe": "3047", "count": 3, "cost": 6},
+  {"id": "w161_3047_4", "foe": "3047", "count": 4, "cost": 8},
+  {"id": "w161_3024_3", "foe": "3024", "count": 3, "cost": 6},
+  {"id": "w161_3024_4", "foe": "3024", "count": 4, "cost": 8}
+ ]
+}

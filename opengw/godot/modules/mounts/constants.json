@@ -1,0 +1,6 @@
+[
+ {"id": "mount_speed", "value": 1.5, "lo": 0, "hi": 1000, "status": "design", "where": "modules/mounts/mount.gd", "note": "Run speed multiplier while mounted (MOUNTS.md)."},
+ {"id": "mount_max_speed", "value": 2.0, "lo": 0, "hi": 1000, "status": "design", "where": "modules/mounts/mount.gd", "note": "Cap on stacked speed multipliers, x run speed."},
+ {"id": "mount_summon", "value": 1.0, "lo": 0, "hi": 3600, "status": "design", "where": "modules/mounts/mount.gd", "note": "Seconds to summon; moving, attacking or damage cancels."},
+ {"id": "mount_cooldown", "value": 5.0, "lo": 0, "hi": 3600, "status": "design", "where": "modules/mounts/mount.gd", "note": "Seconds before you can mount again after a forced dismount."}
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "id": "time_scale",
+  "value": 1.0, "lo": 0.05, "hi": 8,
+  "status": "design",
+  "where": "modules/devmenu/dev.gd",
+  "note": "Game speed (Engine.time_scale), applied at once while the dev menu module is on; the pause verb holds it at 0 until unpaused. Our own."
+ }
+]

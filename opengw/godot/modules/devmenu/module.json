@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "devmenu",
+ "name": "Dev menu",
+ "version": "1.0.0",
+ "description": "The dev verbs (/dev in chat).",
+ "authentic": false,
+ "opengw": ">=0.3",
+ "features": ["devmenu"],
+ "code": true,
+ "overrides": ["chat_commands.json", "constants.json"]
+}
