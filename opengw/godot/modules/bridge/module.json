@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "id": "bridge",
+ "name": "Bridge",
+ "version": "1.0.0",
+ "description": "Tells a real client what the headless logic does: agents, moves, attacks, hits, deaths, xp, level, as datagrams to the relay.",
+ "authentic": false,
+ "opengw": ">=0.3",
+ "features": ["bridge"],
+ "code": true,
+ "overrides": ["constants.json", "items.json"]
+}
