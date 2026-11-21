@@ -1,0 +1,498 @@
+{
+ "_readme": "Test fixture: the schedule arrays of the party-battle sheet (06-waves.json wave_settings), measured-derived; the generator (alforged.hunt_schedule) must reproduce at_s within 3 s and foes exactly.",
+ "wave_settings": [
+  {
+   "setting": "gentle",
+   "party": 2,
+   "waves_in_stage": 9,
+   "foes_in_stage": 22,
+   "schedule": [
+    {
+     "n": 1,
+     "at_s": 0,
+     "foes": 2
+    },
+    {
+     "n": 2,
+     "at_s": 49,
+     "foes": 2
+    },
+    {
+     "n": 3,
+     "at_s": 115,
+     "foes": 2
+    },
+    {
+     "n": 4,
+     "at_s": 160,
+     "foes": 2
+    },
+    {
+     "n": 5,
+     "at_s": 221,
+     "foes": 2
+    },
+    {
+     "n": 6,
+     "at_s": 261,
+     "foes": 3
+    },
+    {
+     "n": 7,
+     "at_s": 318,
+     "foes": 3
+    },
+    {
+     "n": 8,
+     "at_s": 355,
+     "foes": 3
+    },
+    {
+     "n": 9,
+     "at_s": 408,
+     "foes": 3
+    }
+   ]
+  },
+  {
+   "setting": "intended",
+   "party": 2,
+   "waves_in_stage": 14,
+   "foes_in_stage": 34,
+   "schedule": [
+    {
+     "n": 1,
+     "at_s": 0,
+     "foes": 2
+    },
+    {
+     "n": 2,
+     "at_s": 32,
+     "foes": 2
+    },
+    {
+     "n": 3,
+     "at_s": 63,
+     "foes": 2
+    },
+    {
+     "n": 4,
+     "at_s": 94,
+     "foes": 2
+    },
+    {
+     "n": 5,
+     "at_s": 142,
+     "foes": 2
+    },
+    {
+     "n": 6,
+     "at_s": 171,
+     "foes": 2
+    },
+    {
+     "n": 7,
+     "at_s": 199,
+     "foes": 2
+    },
+    {
+     "n": 8,
+     "at_s": 227,
+     "foes": 2
+    },
+    {
+     "n": 9,
+     "at_s": 272,
+     "foes": 3
+    },
+    {
+     "n": 10,
+     "at_s": 298,
+     "foes": 3
+    },
+    {
+     "n": 11,
+     "at_s": 324,
+     "foes": 3
+    },
+    {
+     "n": 12,
+     "at_s": 349,
+     "foes": 3
+    },
+    {
+     "n": 13,
+     "at_s": 392,
+     "foes": 3
+    },
+    {
+     "n": 14,
+     "at_s": 415,
+     "foes": 3
+    }
+   ]
+  },
+  {
+   "setting": "brutal",
+   "party": 2,
+   "waves_in_stage": 19,
+   "foes_in_stage": 46,
+   "schedule": [
+    {
+     "n": 1,
+     "at_s": 0,
+     "foes": 2
+    },
+    {
+     "n": 2,
+     "at_s": 25,
+     "foes": 2
+    },
+    {
+     "n": 3,
+     "at_s": 49,
+     "foes": 2
+    },
+    {
+     "n": 4,
+     "at_s": 73,
+     "foes": 2
+    },
+    {
+     "n": 5,
+     "at_s": 97,
+     "foes": 2
+    },
+    {
+     "n": 6,
+     "at_s": 120,
+     "foes": 2
+    },
+    {
+     "n": 7,
+     "at_s": 155,
+     "foes": 2
+    },
+    {
+     "n": 8,
+     "at_s": 177,
+     "foes": 2
+    },
+    {
+     "n": 9,
+     "at_s": 199,
+     "foes": 2
+    },
+    {
+     "n": 10,
+     "at_s": 221,
+     "foes": 2
+    },
+    {
+     "n": 11,
+     "at_s": 242,
+     "foes": 2
+    },
+    {
+     "n": 12,
+     "at_s": 264,
+     "foes": 3
+    },
+    {
+     "n": 13,
+     "at_s": 296,
+     "foes": 3
+    },
+    {
+     "n": 14,
+     "at_s": 316,
+     "foes": 3
+    },
+    {
+     "n": 15,
+     "at_s": 336,
+     "foes": 3
+    },
+    {
+     "n": 16,
+     "at_s": 356,
+     "foes": 3
+    },
+    {
+     "n": 17,
+     "at_s": 375,
+     "foes": 3
+    },
+    {
+     "n": 18,
+     "at_s": 394,
+     "foes": 3
+    },
+    {
+     "n": 19,
+     "at_s": 425,
+     "foes": 3
+    }
+   ]
+  },
+  {
+   "setting": "gentle",
+   "party": 4,
+   "waves_in_stage": 10,
+   "foes_in_stage": 34,
+   "schedule": [
+    {
+     "n": 1,
+     "at_s": 0,
+     "foes": 3
+    },
+    {
+     "n": 2,
+     "at_s": 45,
+     "foes": 3
+    },
+    {
+     "n": 3,
+     "at_s": 105,
+     "foes": 3
+    },
+    {
+     "n": 4,
+     "at_s": 146,
+     "foes": 3
+    },
+    {
+     "n": 5,
+     "at_s": 203,
+     "foes": 3
+    },
+    {
+     "n": 6,
+     "at_s": 241,
+     "foes": 3
+    },
+    {
+     "n": 7,
+     "at_s": 294,
+     "foes": 4
+    },
+    {
+     "n": 8,
+     "at_s": 328,
+     "foes": 4
+    },
+    {
+     "n": 9,
+     "at_s": 379,
+     "foes": 4
+    },
+    {
+     "n": 10,
+     "at_s": 410,
+     "foes": 4
+    }
+   ]
+  },
+  {
+   "setting": "intended",
+   "party": 4,
+   "waves_in_stage": 16,
+   "foes_in_stage": 55,
+   "schedule": [
+    {
+     "n": 1,
+     "at_s": 0,
+     "foes": 3
+    },
+    {
+     "n": 2,
+     "at_s": 29,
+     "foes": 3
+    },
+    {
+     "n": 3,
+     "at_s": 57,
+     "foes": 3
+    },
+    {
+     "n": 4,
+     "at_s": 85,
+     "foes": 3
+    },
+    {
+     "n": 5,
+     "at_s": 130,
+     "foes": 3
+    },
+    {
+     "n": 6,
+     "at_s": 156,
+     "foes": 3
+    },
+    {
+     "n": 7,
+     "at_s": 182,
+     "foes": 3
+    },
+    {
+     "n": 8,
+     "at_s": 207,
+     "foes": 3
+    },
+    {
+     "n": 9,
+     "at_s": 250,
+     "foes": 3
+    },
+    {
+     "n": 10,
+     "at_s": 274,
+     "foes": 4
+    },
+    {
+     "n": 11,
+     "at_s": 298,
+     "foes": 4
+    },
+    {
+     "n": 12,
+     "at_s": 321,
+     "foes": 4
+    },
+    {
+     "n": 13,
+     "at_s": 361,
+     "foes": 4
+    },
+    {
+     "n": 14,
+     "at_s": 383,
+     "foes": 4
+    },
+    {
+     "n": 15,
+     "at_s": 405,
+     "foes": 4
+    },
+    {
+     "n": 16,
+     "at_s": 426,
+     "foes": 4
+    }
+   ]
+  },
+  {
+   "setting": "brutal",
+   "party": 4,
+   "waves_in_stage": 21,
+   "foes_in_stage": 72,
+   "schedule": [
+    {
+     "n": 1,
+     "at_s": 0,
+     "foes": 3
+    },
+    {
+     "n": 2,
+     "at_s": 22,
+     "foes": 3
+    },
+    {
+     "n": 3,
+     "at_s": 44,
+     "foes": 3
+    },
+    {
+     "n": 4,
+     "at_s": 66,
+     "foes": 3
+    },
+    {
+     "n": 5,
+     "at_s": 87,
+     "foes": 3
+    },
+    {
+     "n": 6,
+     "at_s": 108,
+     "foes": 3
+    },
+    {
+     "n": 7,
+     "at_s": 141,
+     "foes": 3
+    },
+    {
+     "n": 8,
+     "at_s": 161,
+     "foes": 3
+    },
+    {
+     "n": 9,
+     "at_s": 182,
+     "foes": 3
+    },
+    {
+     "n": 10,
+     "at_s": 201,
+     "foes": 3
+    },
+    {
+     "n": 11,
+     "at_s": 221,
+     "foes": 3
+    },
+    {
+     "n": 12,
+     "at_s": 240,
+     "foes": 3
+    },
+    {
+     "n": 13,
+     "at_s": 271,
+     "foes": 4
+    },
+    {
+     "n": 14,
+     "at_s": 290,
+     "foes": 4
+    },
+    {
+     "n": 15,
+     "at_s": 308,
+     "foes": 4
+    },
+    {
+     "n": 16,
+     "at_s": 326,
+     "foes": 4
+    },
+    {
+     "n": 17,
+     "at_s": 344,
+     "foes": 4
+    },
+    {
+     "n": 18,
+     "at_s": 361,
+     "foes": 4
+    },
+    {
+     "n": 19,
+     "at_s": 391,
+     "foes": 4
+    },
+    {
+     "n": 20,
+     "at_s": 408,
+     "foes": 4
+    },
+    {
+     "n": 21,
+     "at_s": 424,
+     "foes": 4
+    }
+   ]
+  }
+ ]
+}

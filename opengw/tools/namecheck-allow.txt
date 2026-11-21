@@ -1,0 +1,7 @@
+# namecheck allow list (no names here but a licence's credit). A category stays unchecked until its own rename slice.
+skip items
+skip professions
+file opengw/godot/opengw-core/quests.json
+credit THIRD-PARTY.md Rurik
+Wolf
+Town Crier

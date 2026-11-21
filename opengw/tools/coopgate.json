@@ -1,0 +1,23 @@
+{
+ "actor.gd": 9,
+ "body.gd": 2,
+ "capture.gd": 3,
+ "chatlog.gd": 7,
+ "generic_skill_1.gd": 4,
+ "insignias.gd": 3,
+ "main.gd": 93,
+ "modules/bridge/bridge_node.gd": 1,
+ "modules/chests/chest_node.gd": 3,
+ "modules/devmenu/dev.gd": 62,
+ "modules/devmenu/inspect.gd": 2,
+ "modules/foes/foes.gd": 3,
+ "modules/heroes/heroes.gd": 12,
+ "party_ai.gd": 6,
+ "player.gd": 166,
+ "quest.gd": 16,
+ "roster.gd": 4,
+ "runes.gd": 3,
+ "save.gd": 87,
+ "skills.gd": 1,
+ "storage.gd": 7
+}
