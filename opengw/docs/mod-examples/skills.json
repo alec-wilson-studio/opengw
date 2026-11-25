@@ -1,0 +1,17 @@
+[
+	{"id": 9001, "run": "effects", "name": "Mending Rain", "profession": 1, "attribute": "", "energy_cost": 10, "recharge_time": 15, "used_by": "player",
+		"effects": [{"do": "timed", "to": "target", "secs": {"flat": 10}, "regen": {"flat": 2},
+			"when": [["alive", "target"], ["not", ["hostile", "target"]]]}]},
+	{"id": 9002, "run": "effects", "name": "Thorn Hex", "profession": 1, "attribute": "", "energy_cost": 5, "recharge_time": 10, "used_by": "player",
+		"effects": [{"do": "hex", "to": "target", "secs": {"flat": 15}}],
+		"hooks": [{"on": "attack_hit", "for": {"flat": 15}, "do": [{"do": "damage", "to": "hit", "amount": {"flat": 5}, "dtype": "fire"}]}]},
+	{"id": 9003, "run": "effects", "name": "Storm Brand", "profession": 1, "attribute": "", "energy_cost": 5, "recharge_time": 8, "used_by": "player",
+		"effects": [
+			{"do": "damage", "to": "target", "amount": {"flat": 10}, "dtype": "lightning"},
+			{"do": "condition", "to": "target", "id": "crippled", "secs": {"flat": 6}, "when": [["below_pct", 100]]},
+			{"do": "gain_energy", "to": "caster", "amount": {"flat": 5}}]},
+	{"id": 9004, "run": "effects", "name": "Big Boi", "profession": 1, "attribute": "", "energy_cost": 5, "recharge_time": 5, "used_by": "player",
+		"effects": [
+			{"do": "stat", "to": "caster", "stat": "body_scale", "mult": 10, "duration": {"flat": 600}, "toggle": true},
+			{"do": "stat", "to": "caster", "stat": "move_speed", "mult": 10, "duration": {"flat": 600}, "toggle": true}]}
+]
