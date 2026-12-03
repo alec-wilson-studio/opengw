@@ -1,0 +1,6 @@
+[submodule "relay"]
+	path = relay
+	url = https://github.com/alec-wilson-studio/opengw-relay.git
+[submodule "toolbox"]
+	path = toolbox
+	url = https://github.com/alec-wilson-studio/ogwtoolbox.git

@@ -68,7 +68,12 @@ Custom slash commands can also be forwarded to OpenGW via `commands.txt` beside 
 ### Running from Source
 
 ```bash
+# Engine only
 git clone https://github.com/alec-wilson-studio/opengw.git
+
+# Or full stack (includes relay/ and toolbox/ submodules)
+git clone --recursive https://github.com/alec-wilson-studio/opengw.git
+
 cd opengw/opengw/godot
 
 # Launch pointing at a local install directory
